@@ -207,7 +207,7 @@ My other projects include analyzing time series, classifying pathology image pat
   </tr>
   <tr>
     <td valign="top" width="76%">
-      <strong>2024.09 – 2025.12</strong>　香港 / Hong Kong<br>
+      <strong>2024.09 – 2025.12</strong>　香港西贡区 / Sai Kung District, Hong Kong<br>
       <a href="https://chengshu228.github.io/#experience/job/hkust"><strong>香港科技大学</strong> · The Hong Kong University of Science and Technology</a><br>
       博士后 · 多模态算法<br>
       Postdoctoral Researcher · Multimodal learning
@@ -243,7 +243,7 @@ My other projects include analyzing time series, classifying pathology image pat
   </tr>
   <tr>
     <td valign="top" width="76%">
-      <strong>2023.05 – 2024.03</strong>　香港 / Hong Kong<br>
+      <strong>2023.05 – 2024.03</strong>　香港油尖旺区 / Yau Tsim Mong District, Hong Kong<br>
       <a href="https://chengshu228.github.io/#experience/job/polyu"><strong>香港理工大学</strong> · The Hong Kong Polytechnic University</a><br>
       助理研究员 · 自然语言处理<br>
       Research Assistant · Natural language processing
@@ -279,7 +279,7 @@ My other projects include analyzing time series, classifying pathology image pat
   </tr>
   <tr>
     <td valign="top" width="76%">
-      <strong>2022.03 – 2023.04</strong>　上海 / Shanghai<br>
+      <strong>2022.03 – 2023.04</strong>　上海市杨浦区 / Yangpu District, Shanghai<br>
       <a href="https://chengshu228.github.io/#experience/job/fudan"><strong>复旦大学</strong> · Fudan University</a><br>
       博士后 · 计算机视觉<br>
       Postdoctoral Researcher · Computer vision
@@ -297,7 +297,7 @@ My other projects include analyzing time series, classifying pathology image pat
   </tr>
   <tr>
     <td valign="top" width="76%">
-      <strong>2017.11 – 2018.01</strong>　北京 / Beijing<br>
+      <strong>2017.11 – 2018.01</strong>　北京市朝阳区 / Chaoyang District, Beijing<br>
       <a href="https://chengshu228.github.io/#experience/job/cas"><strong>中国科学院</strong> · Chinese Academy of Sciences</a><br>
       数据分析实习生 · 气象时间序列<br>
       Data Analyst Intern · Weather time series
@@ -320,7 +320,7 @@ My other projects include analyzing time series, classifying pathology image pat
 <table>
   <tr>
     <td valign="top" width="63%">
-      <strong>2018.09 – 2022.01</strong>　北京 / Beijing<br>
+      <strong>2018.09 – 2022.01</strong>　北京市石景山区 / Shijingshan District, Beijing<br>
       <a href="https://chengshu228.github.io/#experience/education/phd"><strong>中国科学院大学</strong> · University of Chinese Academy of Sciences</a><br>
       博士 · 自然科学（固体地球物理学）<br>
       PhD · Natural Sciences (Solid Earth Geophysics)
