@@ -61,29 +61,29 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 | **物理仿真与迁移学习**<br>Physics simulation &amp; transfer learning | `Isaac Lab` `MuJoCo` `Sim-to-Real` `Transfer Learning` |
 | **机器人系统与部署**<br>Robotic systems &amp; deployment | `ROS 2` `DDS` `ONNX` `Linux` |
 
-## [代表项目 · Selected projects](https://chengshu228.github.io/#projects)
+## 代表项目 · Selected projects
 
 <details>
-<summary><strong>Four projects in English</strong></summary>
+<summary><strong>Four robotics projects in English</strong></summary>
 
-- [**Reception robot · Dance and balance**](https://github.com/chengshu228/g1-motion-lab) · `Zhonglu` · *Development · Dec 2026 – Present* · [Project details](https://chengshu228.github.io/projects/g1/index.html)<br>
-  **Algorithm Engineer · Motion retargeting and whole-body control** · `Isaac Lab` `PPO` `MuJoCo` `ONNX`<br>
-  I’m choreographing dances for our reception robot. I use the Unitree G1 to study balance at the start, between steps and at the end of a routine. In one MuJoCo experiment, a single policy controlled all 29 joints through a [41.2-second six-part dance](https://chengshu228.github.io/assets/g1-six.mp4). This routine has only been tested in simulation. In the [Whip evaluation](https://chengshu228.github.io/assets/whip.mp4) with threefold mid-motion perturbations, the motion ended stably in 62 of 64 trials in Isaac Lab and 56 of 64 in MuJoCo. In a separate [hardware test](https://chengshu228.github.io/articles/g1-wave/), G1 completed 50 consecutive waves using arm control alone. Its built-in controller maintained balance.<br>
-  [GitHub · g1-motion-lab](https://github.com/chengshu228/g1-motion-lab) uses synthetic traces to compare tracking error and end-of-motion fluctuations offline.
-- [**Room inspection robot · Litter detection and localization, single-arm pickup and disposal**](https://chengshu228.github.io/projects/arm/) · `Zhonglu` · *Development · Oct 2026 – Present*<br>
-  **Algorithm Engineer · Litter detection, localization, policy selection and single-arm grasping** · `RoboTwin 2.0` `VLA/WAM` `MuJoCo` `π0.5` `GR00T`<br>
-  I work on identifying and locating litter in guest-room images and using cleanup instructions to guide a single-arm grasp. I tested **19 VLA and WAM models** on the RoboTwin tasks each supported. I [compared the 12 models with complete runs](https://chengshu228.github.io/articles/robotwin/) under identical conditions and recommended policies and GPU configurations.<br>
-  To check the actual pickup sequence, I integrated **π0.5 and GR00T** into the same MuJoCo scene. I compared two camera views with simulated object motion during each grasp, transfer and release. I delivered the code, scene settings and instructions. Testing in real rooms is ongoing, and hardware pickup success rates have yet to be measured.
-- [**Reception robot · Vision and visitor intent**](https://chengshu228.github.io/projects/vision/) · `Zhonglu` · *Development · Nov 2026 – Present*<br>
-  **Algorithm Engineer · Vision and visitor intent** · `OpenCV DNN` `ONNX` `ROS 2`<br>
-  I use calibrated cameras to distinguish guests waiting for help from passersby. The far-field rule checks whether the same person stays **1.5–2.5 meters** from the robot for **more than three seconds**. I also check body orientation and reset the timer when tracking is ambiguous.
-- [**Room inspection robot · Object detection**](https://chengshu228.github.io/projects/inspect/) · `Zhonglu` · *Development · Oct 2026 – Present*<br>
-  **Algorithm Engineer · Object recognition and placement checks** · `Object detection` `Geometric checks` `ROS 2`<br>
-  I check whether shower heads are back in their holders and whether toiletries are present and correctly placed. I tested the [shower head placement rules](https://chengshu228.github.io/articles/shower-geometry/) offline on 31 manually annotated holder samples. The ROS 2 service returns “unknown” if required points are missing. I audited **630 bounding boxes for toiletries across 252 images**. With manually annotated geometry, the service classified **16/16 validation samples** and **15/15 test samples** correctly. This test covered the geometric rule alone. End-to-end performance on raw images remains unmeasured.
+1. [**Reception robot · Dance and balance**](https://github.com/chengshu228/g1-motion-lab) · `Zhonglu` · *Development · Dec 2026 – Present* · [Project details](https://chengshu228.github.io/projects/g1/index.html)<br>
+   **Algorithm Engineer · Motion retargeting and whole-body control** · `Isaac Lab` `PPO` `MuJoCo` `ONNX`<br>
+   I’m choreographing dances for our reception robot. I use the Unitree G1 to study balance at the start, between steps and at the end of a routine. In one MuJoCo experiment, a single policy controlled all 29 joints through a [41.2-second six-part dance](https://chengshu228.github.io/assets/g1-six.mp4). This routine has only been tested in simulation. In the [Whip evaluation](https://chengshu228.github.io/assets/whip.mp4) with threefold mid-motion perturbations, the motion ended stably in 62 of 64 trials in Isaac Lab and 56 of 64 in MuJoCo. In a separate [hardware test](https://chengshu228.github.io/articles/g1-wave/), G1 completed 50 consecutive waves using arm control alone. Its built-in controller maintained balance.<br>
+   [GitHub · g1-motion-lab](https://github.com/chengshu228/g1-motion-lab) uses synthetic traces to compare tracking error and end-of-motion fluctuations offline.
+2. [**Room inspection robot · Litter detection and localization, single-arm pickup and disposal**](https://chengshu228.github.io/projects/arm/index.html) · `Zhonglu` · *Development · Oct 2026 – Present*<br>
+   **Algorithm Engineer · Litter detection, localization, policy selection and single-arm grasping** · `RoboTwin 2.0` `VLA/WAM` `MuJoCo` `π0.5` `GR00T`<br>
+   I work on identifying and locating litter in guest-room images and using cleanup instructions to guide a single-arm grasp. I tested **19 VLA and WAM models** on the RoboTwin tasks each supported. I [compared the 12 models with complete runs](https://chengshu228.github.io/articles/robotwin/) under identical conditions and recommended policies and GPU configurations.<br>
+   To check the actual pickup sequence, I integrated **π0.5 and GR00T** into the same MuJoCo scene. I compared two camera views with simulated object motion during each grasp, transfer and release. I delivered the code, scene settings and instructions. Testing in real rooms is ongoing, and hardware pickup success rates have yet to be measured.
+3. [**Reception robot · Vision and visitor intent**](https://chengshu228.github.io/projects/vision/index.html) · `Zhonglu` · *Development · Nov 2026 – Present*<br>
+   **Algorithm Engineer · Vision and visitor intent** · `OpenCV DNN` `ONNX` `ROS 2`<br>
+   I use calibrated cameras to distinguish guests waiting for help from passersby. The far-field rule checks whether the same person stays **1.5–2.5 meters** from the robot for **more than three seconds**. I also check body orientation and reset the timer when tracking is ambiguous.
+4. [**Room inspection robot · Object detection**](https://chengshu228.github.io/projects/inspect/index.html) · `Zhonglu` · *Development · Oct 2026 – Present*<br>
+   **Algorithm Engineer · Object recognition and placement checks** · `Object detection` `Geometric checks` `ROS 2`<br>
+   I check whether shower heads are back in their holders and whether toiletries are present and correctly placed. I tested the [shower head placement rules](https://chengshu228.github.io/articles/shower-geometry/) offline on 31 manually annotated holder samples. The ROS 2 service returns “unknown” if required points are missing. I audited **630 bounding boxes for toiletries across 252 images**. With manually annotated geometry, the service classified **16/16 validation samples** and **15/15 test samples** correctly. This test covered the geometric rule alone. End-to-end performance on raw images remains unmeasured.
 
 </details>
 
-### [迎宾机器人｜舞蹈与平衡控制](https://github.com/chengshu228/g1-motion-lab)
+### 1. [迎宾机器人｜舞蹈与平衡控制](https://github.com/chengshu228/g1-motion-lab)
 
 `中露科技`　·　**研发时期 · 2026.12 – 至今**　·　[项目详情](https://chengshu228.github.io/projects/g1/index.html)<br>
 **算法工程师 · 动作重定向与全身控制** · `Isaac Lab` `PPO` `MuJoCo` `ONNX`
@@ -108,7 +108,7 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 [**GitHub · g1-motion-lab**](https://github.com/chengshu228/g1-motion-lab)　用合成轨迹离线比较全程跟踪误差与动作收尾时的波动。
 
-### [查房机器人｜垃圾识别与定位、单臂拾取与投放](https://chengshu228.github.io/projects/arm/)
+### 2. [查房机器人｜垃圾识别与定位、单臂拾取与投放](https://chengshu228.github.io/projects/arm/index.html)
 
 `中露科技`　·　**研发时期 · 2026.10 – 至今**<br>
 **算法工程师 · 垃圾识别与定位、模型选型及单臂抓取** · `RoboTwin 2.0` `VLA/WAM` `MuJoCo` `π0.5` `GR00T`
@@ -119,7 +119,7 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 为了验证单臂能否夹稳垃圾并送到指定位置，我在 MuJoCo 的同一场景中接入 **π0.5 和 GR00T**，对照两路相机画面与物体运动，逐步检查抓取、移动和投放。我交付了仿真代码、场景配置和操作文档。真实客房中的垃圾识别、定位与抓取仍在联调，尚未统计真机拾取成功率。
 
-### [迎宾机器人｜视觉感知与意图判断](https://chengshu228.github.io/projects/vision/)
+### 3. [迎宾机器人｜视觉感知与意图判断](https://chengshu228.github.io/projects/vision/index.html)
 
 `中露科技`　·　**研发时期 · 2026.11 – 至今**<br>
 **算法工程师 · 视觉感知与意图判断** · `OpenCV DNN` `ONNX` `ROS 2`
@@ -128,7 +128,7 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 我还使用 Qwen3-VL 和 SAM 2.1 在图像和视频中定位目标、分割物体并逐帧提取轮廓。联调时，我在**视觉测试台、ROS 2 消息和下游接收端**逐项核对同一条观测，区分识别误差和传输问题。
 
-### [查房机器人｜物品检测](https://chengshu228.github.io/projects/inspect/)
+### 4. [查房机器人｜物品检测](https://chengshu228.github.io/projects/inspect/index.html)
 
 `中露科技`　·　**研发时期 · 2026.10 – 至今**<br>
 **算法工程师 · 客房物品识别与归位判断** · `目标检测` `几何判定` `ROS 2`
