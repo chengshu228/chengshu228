@@ -23,7 +23,7 @@
 
 在香港科技大学，我主导香港创新及科技基金（ITF）资助的[智能管网项目](https://chengshu228.github.io/projects/pipes/)的算法研究，对接政府部门和合作企业。我用水力仿真数据预训练模型，再用少量现场数据微调。高层住宅现场测试中，泄漏检测 F1 达到 0.94。
 
-在南方科技大学，我微调 FinBERT，识别[招聘文本](https://chengshu228.github.io/projects/esg/)中的环境与社会信息。在香港理工大学，我研究[房地产新闻主题与股价波动](https://chengshu228.github.io/projects/finance/)的关系。在复旦大学，我按中性粒细胞密度对[病理图像块](https://chengshu228.github.io/projects/wsi/)进行分级。
+在南方科技大学，我微调 FinBERT，识别[招聘文本](https://chengshu228.github.io/projects/esg/)中的环境与社会信息。在香港理工大学，我研究[房地产新闻主题与股价波动](https://chengshu228.github.io/projects/finance/)的关系。在复旦大学做博士后期间，我按中性粒细胞密度对[病理图像块](https://chengshu228.github.io/projects/wsi/)进行分级，也研究了如何[从质谱推断分子结构](https://chengshu228.github.io/index.html#papers/at/spectra)。
 
 在中国科学院大学读博期间，我研究[太阳黑子、泉流量和地震序列](https://chengshu228.github.io/index.html#papers/study/thesis)，也用卷积网络识别[二维渗流](https://chengshu228.github.io/projects/lattice/)的临界状态。从博士阶段至今，我积累了 8 年以上机器学习研究与工程实践经验。
 
@@ -40,7 +40,7 @@ I study vision-language-action (VLA) models, world action models (WAMs) and worl
 
 At HKUST, I led algorithm research on a [smart water network project](https://chengshu228.github.io/projects/pipes/) funded by Hong Kong’s Innovation and Technology Fund (ITF) and worked with government and industry partners. I pretrained a leak detector on hydraulic simulations and fine-tuned it on a small set of field observations. It achieved an F1 score of 0.94 in a high-rise residential building.
 
-At Southern University of Science and Technology, I fine-tuned FinBERT to identify environmental and social information in [job postings](https://chengshu228.github.io/projects/esg/). At The Hong Kong Polytechnic University, I studied how [real estate news topics](https://chengshu228.github.io/projects/finance/) related to stock price movements. At Fudan University, I graded [pathology image patches](https://chengshu228.github.io/projects/wsi/) by neutrophil density.
+At Southern University of Science and Technology, I fine-tuned FinBERT to identify environmental and social information in [job postings](https://chengshu228.github.io/projects/esg/). At The Hong Kong Polytechnic University, I studied how [real estate news topics](https://chengshu228.github.io/projects/finance/) related to stock price movements. As a postdoctoral researcher at Fudan University, I graded [pathology image patches](https://chengshu228.github.io/projects/wsi/) by neutrophil density and studied how to [infer molecular structures from mass spectra](https://chengshu228.github.io/index.html#papers/at/spectra).
 
 During my PhD at the University of Chinese Academy of Sciences, I studied [sunspot, spring discharge and earthquake records](https://chengshu228.github.io/index.html#papers/study/thesis) and used convolutional networks to identify phase transitions in [two-dimensional percolation](https://chengshu228.github.io/projects/lattice/). Including my doctoral work, I have over eight years of experience in machine learning research and engineering.
 
@@ -144,10 +144,9 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 | 项目 · Project | 研发时期 / 阶段 · Period / milestone | 归属 · Affiliation |
 | :--- | :--- | :---: |
 | [**GitHub 个人网站维护**<br>Maintaining my personal website on GitHub](https://github.com/chengshu228/chengshu228.github.io)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/page/index.html) | **研发时期 · 2024.02 – 至今**<br>*Development · Feb 2024 – Present* | `个人项目`<br>`Personal project` |
-| [**从质谱推断分子结构**<br>From mass spectra to molecular structures](https://github.com/chengshu228/MassSpectra)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/spectra/index.html)<br>[Transformer](https://github.com/chengshu228/MassSpectra/tree/transformer) · [Seq2Seq](https://github.com/chengshu228/MassSpectra/tree/seq2seq) | **模型开发 · 2022.07**<br>*Model development · Jul 2022* | `个人项目`<br>`Personal project` |
 | [**用自然语言处理分析公众评论**<br>Studying public comments with NLP](https://github.com/chengshu228/Computational_Communication_NLP)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/nlp/index.html) | **代码公开 · 2022.07**<br>*Code released · Jul 2022* | `个人项目`<br>`Personal project` |
 
-[全部 7 个工程项目 · All 7 engineering projects](https://chengshu228.github.io/#projects) &nbsp; · &nbsp; [学术成果 · Publications](https://chengshu228.github.io/#papers/publications)
+[全部 6 个工程项目 · All 6 engineering projects](https://chengshu228.github.io/#projects) &nbsp; · &nbsp; [学术成果 · Publications](https://chengshu228.github.io/#papers/publications)
 
 ## [技术文章 · Technical writing](https://chengshu228.github.io/#articles)
 
@@ -280,8 +279,8 @@ To shortlist policies for single-arm litter pickup, I compared **19 VLA/WAM mode
     <td valign="top" width="76%">
       <strong>2022.03 – 2023.04</strong>　上海市杨浦区 / Yangpu District, Shanghai<br>
       <a href="https://chengshu228.github.io/#experience/job/fudan"><strong>复旦大学</strong> · Fudan University</a><br>
-      博士后 · 计算机视觉<br>
-      Postdoctoral Researcher · Computer vision
+      博士后 · 计算机视觉、医学影像分析与质谱建模<br>
+      Postdoctoral Researcher · Computer vision, medical imaging and mass spectral modeling
     </td>
     <td align="right" valign="top">
       <code>任职</code><br>
@@ -290,8 +289,8 @@ To shortlist policies for single-arm litter pickup, I compared **19 VLA/WAM mode
   </tr>
   <tr>
     <td colspan="2">
-      开发全视野病理切片分析系统，按中性粒细胞密度对 5 万余个图像块进行三级分类。<br>
-      I developed a whole-slide imaging system that classified over 50,000 pathology image patches into three grades by neutrophil density.
+      开发全视野病理切片分析系统，按中性粒细胞密度对 5 万余个图像块进行三级分类。另用 Seq2Seq 和 Transformer 从质谱生成候选分子结构。<br>
+      I developed a whole-slide imaging system that classified over 50,000 pathology image patches into three grades by neutrophil density. I also used Seq2Seq and Transformer models to generate candidate molecular structures from mass spectra.
     </td>
   </tr>
   <tr>
@@ -424,7 +423,9 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 
 #### 复旦大学 · Fudan University
 
-**2022.03 – 2023.04**　·　`参与人` / Contributor　·　项目类别 / Category　国家级项目 / National research project
+**2022.03 – 2023.04**　·　`博士后研究员` / Postdoctoral Researcher
+
+`参与人` / Contributor　·　项目类别 / Category　国家级项目 / National research project
 
 **基于迁移学习的全视野病理切片（WSI）图像块分类**<br>
 *Transfer learning for classifying patches from whole-slide pathology images*
@@ -438,6 +439,21 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 - **Patch-level grading**　To preserve regional differences within each slide, I graded **more than 50,000 pathology image patches** by neutrophil density. The model achieved **96% accuracy** on the three-class patch task. The evaluation covered individual patches only. It did not measure diagnostic accuracy for whole slides or patients.
 
 [研究详情 / Research details](https://chengshu228.github.io/projects/wsi/)　·　[图像块分级示例 / Patch grading example](https://chengshu228.github.io/articles/wsi-map/)
+
+**2022.07**　·　`模型开发` / Model development
+
+**从质谱推断分子结构**<br>
+*From mass spectra to molecular structures*
+
+**关键词 / Keywords**　`质谱 / Mass spectrometry` `分子结构 / Molecular structure` `SMILES` `Seq2Seq` `Transformer`
+
+- **从谱峰到分子结构**　我将每条质谱与对应分子的 **SMILES 字符串**配对，用这些样本训练 **Seq2Seq 和 Transformer**。两种模型都能根据谱峰序列逐个生成 SMILES 符号，给出候选分子结构。
+- **研究成果**　我公开了两套模型的数据预处理、训练和推理代码，可分别查看谱峰如何编码、候选结构如何生成。分子鉴定准确率仍需实验验证。
+
+- **From peaks to structures**　I paired each mass spectrum with the **SMILES string** for the corresponding molecule. I trained **Seq2Seq and Transformer** models to read the sequence of peaks and generate candidate structures one SMILES token at a time.
+- **Research outputs**　I released preprocessing, training and inference code for both models so that others can examine how they encode peaks and generate candidate structures. Molecular identification accuracy still requires experimental validation.
+
+[研究详情 / Research details](https://chengshu228.github.io/index.html#papers/study/spectra)　·　[研究代码 / Research code](https://github.com/chengshu228/MassSpectra)　·　[Transformer 分支 / Transformer branch](https://github.com/chengshu228/MassSpectra/tree/transformer)　·　[Seq2Seq 分支 / Seq2Seq branch](https://github.com/chengshu228/MassSpectra/tree/seq2seq)
 
 #### 中国科学院大学 · University of Chinese Academy of Sciences
 
@@ -853,6 +869,9 @@ The citation follows the December 2021 title page. The degree was awarded in 202
 
 #### 研究代码 · Research code
 
+- [**质谱与分子结构 · Mass spectra and molecular structures**](https://github.com/chengshu228/MassSpectra) · [复旦博士后研究 · Postdoctoral research at Fudan](https://chengshu228.github.io/index.html#papers/at/spectra)<br>
+  用 Seq2Seq 和 Transformer 从谱峰序列生成候选分子的 SMILES 字符串。<br>
+  I used Seq2Seq and Transformer models to generate candidate SMILES strings from spectral peaks.
 - [**太阳活动 · Solar activity**](https://github.com/chengshu228/Sunspot_ANN) · [论文详情 · Paper details](https://chengshu228.github.io/papers/sun/)<br>
   分析 300 多年的太阳黑子观测数据，按 13 个纬度带重建蝴蝶图。<br>
   I used over 300 years of sunspot observations to reconstruct the solar butterfly diagram across 13 latitude bands.
