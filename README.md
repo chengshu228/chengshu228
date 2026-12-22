@@ -143,10 +143,9 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 | 项目 · Project | 研发时期 / 阶段 · Period / milestone | 归属 · Affiliation |
 | :--- | :--- | :---: |
-| [**GitHub 个人网站维护**<br>Maintaining my personal website on GitHub](https://github.com/chengshu228/chengshu228.github.io)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/page/index.html) | **研发时期 · 2024.02 – 至今**<br>*Development · Feb 2024 – Present* | `个人项目`<br>`Personal project` |
 | [**用自然语言处理分析公众评论**<br>Studying public comments with NLP](https://github.com/chengshu228/Computational_Communication_NLP)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/nlp/index.html) | **代码公开 · 2022.07**<br>*Code released · Jul 2022* | `个人项目`<br>`Personal project` |
 
-[全部 6 个工程项目 · All 6 engineering projects](https://chengshu228.github.io/#projects) &nbsp; · &nbsp; [学术成果 · Publications](https://chengshu228.github.io/#papers/publications)
+[全部 5 个工程项目 · All 5 engineering projects](https://chengshu228.github.io/#projects) &nbsp; · &nbsp; [学术成果 · Publications](https://chengshu228.github.io/#papers/publications)
 
 ## [技术文章 · Technical writing](https://chengshu228.github.io/#articles)
 
@@ -891,5 +890,5 @@ The citation follows the December 2021 title page. The degree was awarded in 202
 ---
 
 <p align="center">
-  <a href="https://github.com/chengshu228/chengshu228.github.io">网站源码 · Website source</a> &nbsp; · &nbsp; <a href="mailto:cheng.shu228@mail.com">Email</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/shu-cheng-06986b335/">LinkedIn</a>
+  <a href="https://chengshu228.github.io/#about/site">关于本站 · About this site</a> &nbsp; · &nbsp; <a href="https://github.com/chengshu228/chengshu228.github.io">网站源码 · Website source</a> &nbsp; · &nbsp; <a href="mailto:cheng.shu228@mail.com">Email</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/shu-cheng-06986b335/">LinkedIn</a>
 </p>
