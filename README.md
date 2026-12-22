@@ -368,8 +368,17 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
   <tr>
     <td valign="top" width="76%">
       <strong>2026</strong> · 第一作者 / First author<br>
-      <a href="https://chengshu228.github.io/papers/review/"><strong>供水管网智能泄漏检测的挑战与研究方向</strong><br>AI for leak detection in water distribution systems</a><br>
-      <em>Journal of Pipeline Systems Engineering and Practice</em><br><a href="https://github.com/chengshu228/Challenges-in-Leak-Detection">8 张文献附表 / 8 supplementary tables</a>
+      <a href="https://chengshu228.github.io/papers/review/"><strong>供水管网智能泄漏检测的挑战与研究方向</strong><br>AI-Based Leak Detection in Water Distribution Systems: A Review of Challenges and Future Directions</a><br>
+      Shu Cheng &amp; Moez Louati<br>
+      <em>Journal of Pipeline Systems Engineering and Practice</em><br>
+      DOI <code>10.1061/JPSEA2/PSENG-2298</code><br>
+      综述纳入 179 篇研究，分析现场数据稀缺、噪声和多源不确定性如何影响管网泄漏检测。<br>
+      We reviewed 179 studies to examine how scarce field data, noise and multiple sources of uncertainty affect leak detection.<br>
+      <a href="https://github.com/chengshu228/Challenges-in-Leak-Detection">8 张文献附表 / 8 supplementary tables</a> · <a href="https://scholar.google.com/scholar?q=%22AI-Based%20Leak%20Detection%20in%20Water%20Distribution%20Systems%3A%20A%20Review%20of%20Challenges%20and%20Future%20Directions%22">Google Scholar</a> · <a href="https://search.crossref.org/search/works?q=10.1061%2FJPSEA2%2FPSENG-2298">Crossref</a>
+      <details><summary>引用格式 · Cite this paper</summary>
+        <p>Cheng, S., &amp; Louati, M. (in press). AI-based leak detection in water distribution systems: A review of challenges and future directions. <em>Journal of Pipeline Systems Engineering and Practice</em>. https://doi.org/10.1061/JPSEA2/PSENG-2298</p>
+        <a href="https://chengshu228.github.io/papers/review/">复制 APA、BibTeX 或 DOI · Copy APA, BibTeX or DOI</a>
+      </details>
     </td>
     <td align="right" valign="top">
       <code>已录用</code><br>
