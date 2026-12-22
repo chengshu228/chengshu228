@@ -79,7 +79,7 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 - [**Smart water networks**](https://chengshu228.github.io/projects/pipes/) · *Development · Sep 2024 – Dec 2025*<br>
   A leak detector pretrained on hydraulic simulations and fine-tuned on field data achieved an F1 score of 0.94 in a high-rise residential building.
 - [**Fault inversion**](https://github.com/chengshu228/Fault_Inverse_CNN) and [**seismic catalogs**](https://github.com/chengshu228/Earthquake_LSTM) · *Code updates · Jul 2022 – Oct 2022* · [Project details](https://chengshu228.github.io/projects/fault/index.html)<br>
-  I used CNNs to infer fault parameters from station displacements and LSTMs to model historical earthquake sequences.
+  I wrote both codebases myself. I used CNNs to infer fault parameters from station displacements and LSTMs to analyze historical earthquake sequences in Southern California, Japan, and the Sichuan–Yunnan region.
 
 </details>
 
@@ -141,7 +141,7 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 **代码更新 · 2022.07 – 2022.10**　·　[项目详情](https://chengshu228.github.io/projects/fault/index.html)
 
-我用[卷积神经网络](https://github.com/chengshu228/Fault_Inverse_CNN)研究测站位移与断层参数之间的关系，并用 [LSTM](https://github.com/chengshu228/Earthquake_LSTM) 分析南加州、日本和川滇地区的历史地震序列。
+断层反演和地震序列分析两套代码均由我独立编写。我用[卷积神经网络](https://github.com/chengshu228/Fault_Inverse_CNN)从测站位移反演断层参数，并用 [LSTM](https://github.com/chengshu228/Earthquake_LSTM) 分析南加州、日本和川滇地区的历史地震序列。
 
 ## 其他项目 · More projects
 
