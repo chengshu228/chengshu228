@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 410" width="900" height="410" role="img" aria-labelledby="name job">
   <title id="name">程术 · Shu Cheng</title>
-  <desc id="job">Robotics and embodied AI engineer · PhD in geophysics · chengshu228.github.io</desc>
+  <desc id="job">Robotics and embodied AI engineer · PhD from the University of Chinese Academy of Sciences · chengshu228.github.io</desc>
   <defs>
     <clipPath id="frame"><rect width="900" height="410" rx="18"/></clipPath>
     <linearGradient id="shade"><stop stop-color="#030916"/><stop offset=".40" stop-color="#030916" stop-opacity=".81"/><stop offset=".65" stop-color="#030916" stop-opacity="0"/></linearGradient>
@@ -19,8 +19,9 @@
       <circle cx="79.7" cy="56" r="5" fill="#7FCAFF"/>
     </svg>
     <text x="135" y="88" font-size="30" fill="#89c5ff" font-weight="650" letter-spacing="3.5">ROBOTICS</text>
-    <text x="46" y="226" font-size="104" font-weight="750" fill="white">程术</text>
-    <text x="52" y="294" font-size="58" letter-spacing="-1.7" font-weight="550" fill="#dce9ff">Shu Cheng</text>
-    <text x="51" y="359" font-size="39" fill="#d5e8ff" font-weight="500">具身智能算法工程师</text>
+    <text x="46" y="206" font-size="96" font-weight="750" fill="white">程术</text>
+    <text x="52" y="267" font-size="54" letter-spacing="-1.7" font-weight="550" fill="#dce9ff">Shu Cheng</text>
+    <text x="51" y="322" font-size="38" fill="#d5e8ff" font-weight="500">具身智能算法工程师</text>
+    <text x="51" y="373" font-size="38" fill="#d5e8ff" font-weight="500">中国科学院大学博士</text>
   </g>
 </svg>
