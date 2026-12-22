@@ -66,7 +66,7 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 <details>
 <summary><strong>Four projects in English</strong></summary>
 
-- [**Reception robot · Dance and balance (Unitree G1)**](https://github.com/chengshu228/g1-motion-lab) · `Zhonglu` · *Development · Dec 2026 – Present* · [Project details](https://chengshu228.github.io/projects/g1/index.html)<br>
+- [**Reception robot · Dance and balance**](https://github.com/chengshu228/g1-motion-lab) · `Zhonglu` · *Development · Dec 2026 – Present* · [Project details](https://chengshu228.github.io/projects/g1/index.html)<br>
   **Algorithm Engineer · Motion retargeting and whole-body control** · `Isaac Lab` `PPO` `MuJoCo` `ONNX`<br>
   I’m choreographing dances for our reception robot. I use the Unitree G1 to study balance at the start, between steps and at the end of a routine. In one MuJoCo experiment, a single policy controlled all 29 joints through a [41.2-second six-part dance](https://chengshu228.github.io/assets/g1-six.mp4). This routine has only been tested in simulation. In the [Whip evaluation](https://chengshu228.github.io/assets/whip.mp4) with threefold mid-motion perturbations, the motion ended stably in 62 of 64 trials in Isaac Lab and 56 of 64 in MuJoCo. In a separate [hardware test](https://chengshu228.github.io/articles/g1-wave/), G1 completed 50 consecutive waves using arm control alone. Its built-in controller maintained balance.<br>
   [GitHub · g1-motion-lab](https://github.com/chengshu228/g1-motion-lab) uses synthetic traces to compare tracking error and end-of-motion fluctuations offline.
@@ -83,7 +83,7 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 </details>
 
-### [迎宾机器人｜舞蹈与平衡控制（宇树 G1）](https://github.com/chengshu228/g1-motion-lab)
+### [迎宾机器人｜舞蹈与平衡控制](https://github.com/chengshu228/g1-motion-lab)
 
 `中露科技`　·　**研发时期 · 2026.12 – 至今**　·　[项目详情](https://chengshu228.github.io/projects/g1/index.html)<br>
 **算法工程师 · 动作重定向与全身控制** · `Isaac Lab` `PPO` `MuJoCo` `ONNX`
