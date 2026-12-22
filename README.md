@@ -283,28 +283,168 @@ My other projects include analyzing time series, classifying pathology image pat
   </tr>
 </table>
 
-<details>
-<summary><strong>学术研究 · Research</strong></summary>
+## [学术研究 · Research](https://chengshu228.github.io/#papers)
 
-我在云南大学学习计量经济学与多因素分析。博士期间，我师从石耀霖院士，研究多尺度时间序列，参与了两项国家自然科学基金联合项目。
+我在云南大学学习计量经济学与多因素分析。博士期间，我师从石耀霖院士，研究多尺度时间序列，参与了两项国家自然科学基金联合项目。后来，我把机器学习方法用于高层建筑供水管网的泄漏检测。
 
-At Yunnan University, I studied econometrics and multivariable analysis. During my PhD, I worked with Prof. Yaolin Shi on multiscale time series and contributed to two joint projects funded by the National Natural Science Foundation of China.
+At Yunnan University, I studied econometrics and multivariable analysis. During my PhD, I studied multiscale time series under Prof. Yaolin Shi and contributed to two joint projects funded by the National Natural Science Foundation of China. I later applied machine learning to detect leaks in high-rise water systems.
 
-**博士论文 · Doctoral dissertation**
+<table>
+  <tr>
+    <td valign="top" width="76%">
+      <strong>2026</strong> · 第一作者 / First author<br>
+      <a href="https://chengshu228.github.io/papers/review/"><strong>供水管网智能泄漏检测的挑战与研究方向</strong><br>AI for leak detection in water distribution systems</a><br>
+      <em>Journal of Pipeline Systems Engineering and Practice</em><br><a href="https://github.com/chengshu228/Challenges-in-Leak-Detection">8 张文献附表 / 8 supplementary tables</a>
+    </td>
+    <td align="right" valign="top">
+      <code>已录用</code><br>
+      <code>Accepted</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="76%">
+      <strong>2026</strong> · 第一作者 / First author<br>
+      <a href="https://chengshu228.github.io/papers/transfer/"><strong>从水力仿真到高层建筑现场的泄漏检测</strong><br>Transferring leak detectors from simulation to high-rise buildings</a><br>
+      迁移学习 / Transfer learning
+    </td>
+    <td align="right" valign="top">
+      <code>在审</code><br>
+      <code>Under review</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="76%">
+      <strong>2026</strong> · 第一作者 / First author<br>
+      <a href="https://chengshu228.github.io/papers/fusion/"><strong>压力信号能否独立完成高层建筑泄漏检测？</strong><br>How far can pressure alone go in leak detection?</a><br>
+      多模态感知 / Multimodal sensing
+    </td>
+    <td align="right" valign="top">
+      <code>在审</code><br>
+      <code>Under review</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="76%">
+      <strong>2026</strong> · 参与研发 / Research contributor<br>
+      <a href="https://chengshu228.github.io/papers/patent/"><strong>用于检测住宅楼供水管网泄漏的系统及方法</strong><br>System and method for detecting leaks in residential water networks</a><br>
+      发明专利申请号 / Application no. 202610610104.7
+    </td>
+    <td align="right" valign="top">
+      <code>专利申请</code><br>
+      <code>Patent application</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="76%">
+      <strong>2026</strong> · 共同第一作者 / Co-first author<br>
+      <a href="https://chengshu228.github.io/papers/percolation/"><strong>二维渗流模型与临界状态识别</strong><br>Machine Learning Percolation Model</a><br>
+      <a href="https://arxiv.org/abs/2101.08928">2021 年预印本 / 2021 preprint</a>
+    </td>
+    <td align="right" valign="top">
+      <code>在审</code><br>
+      <code>Under review</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="76%">
+      <strong>2025.03</strong> · 合作作者 / Co-author<br>
+      <a href="https://chengshu228.github.io/papers/california/"><strong>基于 LSTM 神经网络的南加州中期地震预测</strong><br>Medium-term prediction of earthquakes in Southern California using LSTM neural network</a><br>
+      <em>中国科学院大学学报 / Journal of University of Chinese Academy of Sciences</em> 42(2), 199–208
+    </td>
+    <td align="right" valign="top">
+      <code>已发表</code><br>
+      <code>Published</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="76%">
+      <strong>2025</strong> · 第一作者 / First author<br>
+      <a href="https://chengshu228.github.io/papers/iahr-sg/"><strong>基于机器学习的建筑供水管道泄漏检测</strong><br>Machine Learning for Building Water Pipeline Leak Detection</a><br>
+      第 41 届 IAHR 世界大会 · 新加坡<br>41st IAHR World Congress · Singapore
+    </td>
+    <td align="right" valign="top">
+      <code>会议</code><br>
+      <code>Conference</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="76%">
+      <strong>2025</strong> · 第一作者 / First author<br>
+      <a href="https://chengshu228.github.io/papers/iahr-br/"><strong>高层建筑供水系统的物理约束混合学习与泄漏诊断</strong><br>Physics-Informed Hybrid Learning for Predictive Leak Diagnostics in High-Rise Water Systems</a><br>
+      IAHR 瞬变流国际会议 · 巴西<br>International IAHR Meeting on Transient Flows · Brazil
+    </td>
+    <td align="right" valign="top">
+      <code>会议</code><br>
+      <code>Conference</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="76%">
+      <strong>2022.09</strong> · 第一作者 / First author<br>
+      <a href="https://chengshu228.github.io/papers/sun/"><strong>基于神经网络预测太阳黑子变化</strong><br>Predicting sunspot variations through neural network</a><br>
+      <em>中国科学院大学学报 / Journal of University of Chinese Academy of Sciences</em> 39(5), 615–626
+    </td>
+    <td align="right" valign="top">
+      <code>已发表</code><br>
+      <code>Published</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="76%">
+      <strong>2022.01</strong> · 合作作者 / Co-author<br>
+      <a href="https://chengshu228.github.io/papers/sichuan/"><strong>长短时记忆神经网络在中期地震预报中的探索——以川滇地区为例</strong><br>Exploring intermediate-term earthquake forecasting in Sichuan and Yunnan with LSTMs</a><br>
+      <em>地球物理学报 / Chinese Journal of Geophysics</em> 65(1), 12–25
+    </td>
+    <td align="right" valign="top">
+      <code>已发表</code><br>
+      <code>Published</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="76%">
+      <strong>2022.01</strong> · 合作作者 / Co-author<br>
+      <a href="https://chengshu228.github.io/papers/wenchuan/"><strong>运用 LSTM 神经网络对川滇地区的地震中期预报——回溯性预测 2008 年汶川 Ms 8.0 地震的探索</strong><br>A retrospective LSTM study of the 2008 Wenchuan earthquake</a><br>
+      <em>中国科学院大学学报 / Journal of University of Chinese Academy of Sciences</em> 39(1)
+    </td>
+    <td align="right" valign="top">
+      <code>已发表</code><br>
+      <code>Published</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="76%">
+      <strong>2021</strong> · 第一作者 / First author<br>
+      <a href="https://chengshu228.github.io/papers/karst/"><strong>华北岩溶泉流量波动的机器学习预测</strong><br>Machine Learning for Predicting Discharge Fluctuation of a Karst Spring in North China</a><br>
+      <em>Acta Geophysica 69, 257–270</em>
+    </td>
+    <td align="right" valign="top">
+      <code>已发表</code><br>
+      <code>Published</code>
+    </td>
+  </tr>
+</table>
+
+### 博士论文 · Doctoral dissertation
 
 [《基于机器学习的时间序列分析：以太阳黑子、泉流量和地震预报为例》](https://chengshu228.github.io/projects/thesis/)<br>
 *Time series analysis based on machine learning: The cases of sunspot, spring discharge and earthquake prediction*
 
-我在论文里比较了三类时间序列，研究预测太阳活动、泉流量和地震序列分别需要多长的观测历史。
+预测太阳活动、泉流量和地震活动，分别需要多长的观测历史？我在博士论文中比较了不同观测窗口和预测时长下的模型表现。
 
-- [太阳活动](https://github.com/chengshu228/Sunspot_ANN)　分析 300 多年的观测，并用 13 个纬度带重建太阳黑子蝴蝶图。
-- [泉流量预测](https://github.com/chengshu228/Spring_LSTM)　基于 32 年降水与流量数据，比较多层感知机、LSTM 和支持向量回归。
-- [地震目录](https://github.com/chengshu228/Earthquake_LSTM)　对历史地震序列开展回溯检验。
-- [二维渗流](https://github.com/chengshu228/Percolation_Model_ML)　比较四种 CNN 架构，用变分自编码器生成扰动样本，研究临界状态识别。
+How much historical data do we need to forecast solar activity, spring discharge and seismic activity? I compared model performance across different observation windows and forecast horizons.
 
-2025 年，我在新加坡和巴西的 IAHR 会议展示管网研究。2026 年，第一作者泄漏检测综述获 *Journal of Pipeline Systems Engineering and Practice* 录用。我还参与了住宅楼供水管网泄漏检测的发明专利申请。
+[博士论文 LaTeX 源码 · Dissertation source](https://github.com/chengshu228/phd-thesis)
 
-</details>
+### 研究代码 · Research code
+
+- [**太阳活动 · Solar activity**](https://github.com/chengshu228/Sunspot_ANN)　分析 300 多年的太阳黑子观测数据，按 13 个纬度带重建蝴蝶图。<br>
+  I used over 300 years of sunspot observations to reconstruct the solar butterfly diagram across 13 latitude bands.
+- [**泉流量预测 · Spring discharge forecasting**](https://github.com/chengshu228/Spring_LSTM)　利用 32 年降水和泉流量记录，比较多层感知机、LSTM 和支持向量回归。<br>
+  I used 32 years of rainfall and discharge records to compare a multilayer perceptron, an LSTM and support vector regression.
+- [**地震目录 · Earthquake catalogs**](https://github.com/chengshu228/Earthquake_LSTM)　基于历史地震目录回溯检验 LSTM 的预测表现。<br>
+  I tested an LSTM retrospectively using historical earthquake catalogs.
+- [**二维渗流 · 2D percolation**](https://github.com/chengshu228/Percolation_Model_ML)　比较四种卷积网络，并用变分自编码器生成扰动样本，研究渗流临界状态的识别。<br>
+  I compared four CNN architectures and used a variational autoencoder to generate perturbed samples for identifying the percolation threshold.
 
 ---
 
