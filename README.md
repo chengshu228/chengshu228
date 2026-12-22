@@ -33,6 +33,19 @@ At HKUST, I led algorithm research and coordinated with government and industry 
 
 </details>
 
+## [核心技术 · Core technologies](https://chengshu228.github.io/#expertise)
+
+| 技术方向 · Focus area | 关键技术 · Technologies |
+| :--- | :--- |
+| **具身智能基础模型**<br>Foundation models for embodied AI | `VLA` `WAM` `World Model` `VLM` |
+| **机器人学习**<br>Robot learning | `Reinforcement Learning` `Imitation Learning` `Motion Tracking` |
+| **模型评测与选型**<br>Model evaluation &amp; selection | `RoboTwin 2.0` `Policy Evaluation` `Generalization` `GPU Profiling` |
+| **运动控制**<br>Motion control | `Motion Retargeting` `Whole-Body Control` `Sim-to-Sim` |
+| **机器人视觉感知**<br>Robot vision | `Object Detection` `Instance Segmentation` `Pose Estimation` `YOLO` |
+| **多模态感知与理解**<br>Multimodal perception &amp; understanding | `Qwen3-VL` `SAM 2.1` `Sensor Fusion` |
+| **物理仿真与迁移学习**<br>Physics simulation &amp; transfer learning | `Isaac Lab` `MuJoCo` `Sim-to-Real` `Transfer Learning` |
+| **机器人系统与部署**<br>Robotic systems &amp; deployment | `ROS 2` `DDS` `ONNX` `Linux` |
+
 ## 机器人项目 · Robotics
 
 ### [RoboTwin 2.0 · 双臂操作策略评测](https://chengshu228.github.io/projects/robotwin/)
