@@ -71,9 +71,9 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
   I’m choreographing dances for our reception robot. I use the Unitree G1 to study balance at the start, between steps and at the end of a routine. In one MuJoCo experiment, a single policy controlled all 29 joints through a [41.2-second six-part dance](https://chengshu228.github.io/assets/g1-six.mp4). This routine has only been tested in simulation. In the [Whip evaluation](https://chengshu228.github.io/assets/whip.mp4) with threefold mid-motion perturbations, the motion ended stably in 62 of 64 trials in Isaac Lab and 56 of 64 in MuJoCo. In a separate [hardware test](https://chengshu228.github.io/articles/g1-wave/), G1 completed 50 consecutive waves using arm control alone. Its built-in controller maintained balance.<br>
   [GitHub · g1-motion-lab](https://github.com/chengshu228/g1-motion-lab) uses synthetic traces to compare tracking error and end-of-motion fluctuations offline.
 - [**Room inspection robot · Single-arm litter pickup and disposal**](https://chengshu228.github.io/projects/arm/) · `Zhonglu` · *Development · Oct 2026 – Present*<br>
-  **Algorithm Engineer · Litter detection, localization and single-arm grasping** · `MuJoCo` `π0.5` `GR00T` `Dual-camera rendering`<br>
-  I work on **litter detection and localization** in guest-room images. I am studying how a vision-language-action (VLA) model can use the target location and cleanup instruction to guide a single-arm grasp.<br>
-  I integrated a controller and the **π0.5 and GR00T** policies in MuJoCo to simulate **single-arm litter pickup and disposal**. I checked each grasp, transfer and release against two camera views and delivered reusable simulation code, scene configurations and instructions. I’m still testing perception and grasping together in real rooms. Hardware pickup success rates have yet to be measured.
+  **Algorithm Engineer · Litter detection, localization, policy selection and single-arm grasping** · `RoboTwin 2.0` `VLA/WAM` `MuJoCo` `π0.5` `GR00T`<br>
+  I work on identifying and locating litter in guest-room images and using cleanup instructions to guide a single-arm grasp. I tested **19 VLA and WAM models** on the RoboTwin tasks each supported. I [compared the 12 models with complete runs](https://chengshu228.github.io/articles/robotwin/) under identical conditions and recommended policies and GPU configurations.<br>
+  To check the actual pickup sequence, I integrated **π0.5 and GR00T** into the same MuJoCo scene. I compared two camera views with simulated object motion during each grasp, transfer and release. I delivered the code, scene settings and instructions. Testing in real rooms is ongoing, and hardware pickup success rates have yet to be measured.
 - [**Reception robot · Vision and visitor intent**](https://chengshu228.github.io/projects/vision/) · `Zhonglu` · *Development · Nov 2026 – Present*<br>
   **Algorithm Engineer · Vision and visitor intent** · `OpenCV DNN` `ONNX` `ROS 2`<br>
   I use calibrated cameras to distinguish guests waiting for help from passersby. The far-field rule checks whether the same person stays **1.5–2.5 meters** from the robot for **more than three seconds**. I also check body orientation and reset the timer when tracking is ambiguous.
@@ -111,13 +111,13 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 ### [查房机器人 · 单臂垃圾拾取与投放](https://chengshu228.github.io/projects/arm/)
 
 `中露科技`　·　**研发时期 · 2026.10 – 至今**<br>
-**算法工程师 · 垃圾识别、定位与单臂抓取** · `MuJoCo` `π0.5` `GR00T` `双相机渲染`
+**算法工程师 · 垃圾识别与定位、模型选型及单臂抓取** · `RoboTwin 2.0` `VLA/WAM` `MuJoCo` `π0.5` `GR00T`
 
-我负责查房机器人的**垃圾识别与定位**。机器人要先判断客房图像中哪些物品需要清理，再确定目标在画面中的位置。我正在研究如何让视觉语言动作模型（VLA）结合目标位置和清理指令生成单臂抓取动作。
+我负责查房机器人的**垃圾识别与定位**，研究如何结合客房图像中的目标位置和清理指令生成单臂抓取动作。
 
-我在 MuJoCo 中搭建了**单臂垃圾拾取与投放**场景，接入控制器和 **π0.5、GR00T** 两种策略。我对照两路相机画面和仿真中的物体运动，逐步检查机械臂能否抓住垃圾、移动到投放位置并松开夹爪。
+我用覆盖 50 项通用操作任务的 RoboTwin 2.0 筛选策略，按各模型支持的任务实测了 **19 个 VLA/WAM 模型**。我对比了[同等条件下完成整轮评测的 12 个模型](https://chengshu228.github.io/articles/robotwin/)，把部分任务的结果单列，整理出选型报告和 GPU 配置建议。
 
-我交付了可复用的仿真代码、场景配置和操作文档，方便在相同条件下复测两种策略。在真实客房中，我仍在联调垃圾识别、定位和单臂抓取，尚未统计真机拾取成功率。
+为了验证单臂能否夹稳垃圾并送到指定位置，我在 MuJoCo 的同一场景中接入 **π0.5 和 GR00T**，对照两路相机画面与物体运动，逐步检查抓取、移动和投放。我交付了仿真代码、场景配置和操作文档。真实客房中的垃圾识别、定位与抓取仍在联调，尚未统计真机拾取成功率。
 
 ### [迎宾机器人 · 视觉感知与意图判断](https://chengshu228.github.io/projects/vision/)
 
