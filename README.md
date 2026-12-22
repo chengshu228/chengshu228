@@ -66,7 +66,7 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 <details>
 <summary><strong>Four projects in English</strong></summary>
 
-- [**Reception robot · Dance and balance · Unitree G1**](https://github.com/chengshu228/g1-motion-lab) · `Zhonglu` · *Development · Dec 2026 – Present* · [Project details](https://chengshu228.github.io/projects/g1/index.html)<br>
+- [**Reception robot · Dance and balance (Unitree G1)**](https://github.com/chengshu228/g1-motion-lab) · `Zhonglu` · *Development · Dec 2026 – Present* · [Project details](https://chengshu228.github.io/projects/g1/index.html)<br>
   **Algorithm Engineer · Motion retargeting and whole-body control** · `Isaac Lab` `PPO` `MuJoCo` `ONNX`<br>
   I’m choreographing dances for our reception robot. I use the Unitree G1 to study balance at the start, between steps and at the end of a routine. In one MuJoCo experiment, a single policy controlled all 29 joints through a [41.2-second six-part dance](https://chengshu228.github.io/assets/g1-six.mp4). This routine has only been tested in simulation. In the [Whip evaluation](https://chengshu228.github.io/assets/whip.mp4) with threefold mid-motion perturbations, the motion ended stably in 62 of 64 trials in Isaac Lab and 56 of 64 in MuJoCo. In a separate [hardware test](https://chengshu228.github.io/articles/g1-wave/), G1 completed 50 consecutive waves using arm control alone. Its built-in controller maintained balance.<br>
   [GitHub · g1-motion-lab](https://github.com/chengshu228/g1-motion-lab) uses synthetic traces to compare tracking error and end-of-motion fluctuations offline.
@@ -83,7 +83,7 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 </details>
 
-### [迎宾机器人 · 舞蹈与平衡控制 · 宇树 G1](https://github.com/chengshu228/g1-motion-lab)
+### [迎宾机器人｜舞蹈与平衡控制（宇树 G1）](https://github.com/chengshu228/g1-motion-lab)
 
 `中露科技`　·　**研发时期 · 2026.12 – 至今**　·　[项目详情](https://chengshu228.github.io/projects/g1/index.html)<br>
 **算法工程师 · 动作重定向与全身控制** · `Isaac Lab` `PPO` `MuJoCo` `ONNX`
@@ -119,7 +119,7 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 为了验证单臂能否夹稳垃圾并送到指定位置，我在 MuJoCo 的同一场景中接入 **π0.5 和 GR00T**，对照两路相机画面与物体运动，逐步检查抓取、移动和投放。我交付了仿真代码、场景配置和操作文档。真实客房中的垃圾识别、定位与抓取仍在联调，尚未统计真机拾取成功率。
 
-### [迎宾机器人 · 视觉感知与意图判断](https://chengshu228.github.io/projects/vision/)
+### [迎宾机器人｜视觉感知与意图判断](https://chengshu228.github.io/projects/vision/)
 
 `中露科技`　·　**研发时期 · 2026.11 – 至今**<br>
 **算法工程师 · 视觉感知与意图判断** · `OpenCV DNN` `ONNX` `ROS 2`
@@ -128,7 +128,7 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 我还使用 Qwen3-VL 和 SAM 2.1 在图像和视频中定位目标、分割物体并逐帧提取轮廓。联调时，我在**视觉测试台、ROS 2 消息和下游接收端**逐项核对同一条观测，区分识别误差和传输问题。
 
-### [查房机器人 · 物品检测](https://chengshu228.github.io/projects/inspect/)
+### [查房机器人｜物品检测](https://chengshu228.github.io/projects/inspect/)
 
 `中露科技`　·　**研发时期 · 2026.10 – 至今**<br>
 **算法工程师 · 客房物品识别与归位判断** · `目标检测` `几何判定` `ROS 2`
