@@ -12,33 +12,41 @@
   <a href="https://chengshu228.github.io/#papers">学术研究</a> &nbsp; · &nbsp; <a href="https://chengshu228.github.io/#articles">技术文章</a> &nbsp; · &nbsp; <a href="https://chengshu228.github.io/#about">关于我</a>
 </p>
 
-我在上海研发服务机器人，博士后经历覆盖香港科技大学、复旦大学等高校。从博士阶段至今，我积累了 8 年以上机器学习研究与工程实践经验。
+我是一名具身智能算法工程师，现于上海从事机器人算法研发。博士毕业于中国科学院大学，曾在香港科技大学、香港理工大学和复旦大学从事科学研究。
 
-现在专注具身智能，主要方向是 VLA、WAM 和世界模型。我独立搭建了一套覆盖 50 项操作任务的 [RoboTwin 2.0](https://github.com/chengshu228/robotwin-eval-kit) 评测环境，部署并比较了 19 个模型的任务成功率、跨场景泛化能力和 GPU 需求。仿真方面，我用 MuJoCo 和 Isaac Lab 验证机械臂操作与人形机器人运动控制策略。落地方面，通过 ROS 2 把视觉算法部署到商用机器人上。
+我正在为我们的迎宾机器人编排舞蹈，用 Isaac Lab 训练运动控制策略，让它在起舞、转身换步和收尾时保持平衡。宇树 G1 的[六段连跳](https://chengshu228.github.io/assets/g1-six.mp4)是其中一项 MuJoCo 仿真试验。
+
+我研究 VLA、WAM 和世界模型。为评估操作策略，我独立搭建了覆盖 50 项操作任务的 [RoboTwin 2.0](https://github.com/chengshu228/robotwin-eval-kit) 评测环境，部署并比较了 19 个模型的成功率、跨场景泛化能力和 GPU 需求。我还在 MuJoCo 中接入 π0.5 和 GR00T，验证马桶盖开合、垃圾拾取与投放，并通过 ROS 2 将视觉算法部署到商用机器人上。
 
 <details>
-<summary><strong>更多研究经历 · 香港科技大学与跨领域项目</strong></summary>
+<summary><strong>更多研究经历 · 从中国科学院大学到香港科技大学</strong></summary>
 
-此前在香港科技大学，我主导了香港创新及科技基金（ITF）资助的[智能管网项目](https://chengshu228.github.io/projects/pipes/)的算法研究，并对接政府部门和合作企业。核心思路是用水力仿真数据预训练、少量现场数据微调，在高层住宅现场测试中泄漏检测 F1 达到 0.94。这套仿真到真实的迁移思路，与机器人领域的 Sim-to-Real 是相通的。
+从博士阶段至今，我积累了 8 年以上机器学习研究与工程实践经验。在中国科学院大学，我研究[太阳黑子、泉流量和地震序列](https://chengshu228.github.io/projects/thesis/)，也用卷积网络识别[二维渗流](https://chengshu228.github.io/projects/lattice/)的临界状态。
 
-我还做过时间序列分析、病理图像块分类、非结构化文本处理和大语言模型微调等项目。
+在复旦大学，我按中性粒细胞密度对[病理图像块](https://chengshu228.github.io/projects/wsi/)进行分级。随后，我在香港理工大学研究[房地产新闻主题与股价波动](https://chengshu228.github.io/projects/finance/)的关系，在南方科技大学微调 FinBERT，识别[招聘文本](https://chengshu228.github.io/projects/esg/)中的环境与社会信息。
+
+在香港科技大学，我主导香港创新及科技基金（ITF）资助的[智能管网项目](https://chengshu228.github.io/projects/pipes/)的算法研究，对接政府部门和合作企业。我用水力仿真数据预训练模型，再用少量现场数据微调。高层住宅现场测试中，泄漏检测 F1 达到 0.94。
 
 </details>
 
 <details>
 <summary><strong>Research &amp; engineering in English</strong></summary>
 
-I develop service robots in Shanghai. My postdoctoral research included work at the Hong Kong University of Science and Technology (HKUST) and Fudan University. Since starting my PhD, I’ve gained over eight years of experience in machine learning research and engineering.
+I’m an embodied AI engineer developing robotics algorithms in Shanghai. I earned my PhD at the University of Chinese Academy of Sciences and conducted research at the Hong Kong University of Science and Technology (HKUST), The Hong Kong Polytechnic University and Fudan University.
 
-I focus on embodied AI, especially vision-language-action (VLA) models, world action models (WAMs) and world models. I independently set up a [RoboTwin 2.0](https://github.com/chengshu228/robotwin-eval-kit) benchmark covering 50 manipulation tasks. I deployed 19 models and compared their task success rates, generalization across scenes and GPU requirements. I use MuJoCo and Isaac Lab to test robotic arm manipulation and humanoid motion control policies, and ROS 2 to deploy computer vision algorithms on commercial robots.
+I’m choreographing dances for our reception robot. I train motion policies in Isaac Lab to help it balance as it starts, turns, changes steps and stops. In one experiment, I simulated a [six-part dance](https://chengshu228.github.io/assets/g1-six.mp4) on the Unitree G1 in MuJoCo.
 
-At HKUST, I led algorithm research for a [smart water network project](https://chengshu228.github.io/projects/pipes/) funded by Hong Kong’s Innovation and Technology Fund (ITF) and worked with government agencies and industry partners. I pretrained a leak detection model on hydraulic simulation data and fine-tuned it with a small amount of field data. It achieved an F1 score of 0.94 in field tests at a high-rise residential building. The same principle underlies sim-to-real transfer in robotics.
+I study vision-language-action (VLA) models, world action models (WAMs) and world models. I built a 50-task [RoboTwin 2.0](https://github.com/chengshu228/robotwin-eval-kit) benchmark to compare 19 models on task success, generalization across scenes and GPU use. In MuJoCo, I tested π0.5 and GR00T on two tasks, opening and closing a toilet lid and picking up and disposing of litter. I use ROS 2 to deploy vision algorithms on commercial robots.
 
-My other projects include analyzing time series, classifying pathology image patches, processing unstructured text and fine-tuning large language models.
+I have over eight years of experience in machine learning research and engineering, including my doctoral work at UCAS. There I studied [sunspot, spring discharge and earthquake records](https://chengshu228.github.io/projects/thesis/) and used convolutional networks to identify phase transitions in [two-dimensional percolation](https://chengshu228.github.io/projects/lattice/).
+
+At Fudan University, I graded [pathology image patches](https://chengshu228.github.io/projects/wsi/) by neutrophil density. At The Hong Kong Polytechnic University, I studied how [real estate news topics](https://chengshu228.github.io/projects/finance/) related to stock price movements. At Southern University of Science and Technology, I fine-tuned FinBERT to identify environmental and social information in [job postings](https://chengshu228.github.io/projects/esg/).
+
+At HKUST, I led algorithm research on a [smart water network project](https://chengshu228.github.io/projects/pipes/) funded by Hong Kong’s Innovation and Technology Fund (ITF) and worked with government and industry partners. I pretrained a leak detector on hydraulic simulations and fine-tuned it on a small set of field observations. It achieved an F1 score of 0.94 in a high-rise residential building.
 
 </details>
 
-[**RoboTwin 评测方法**](https://github.com/chengshu228/robotwin-eval-kit)　·　[**G1 机器人舞蹈**](https://github.com/chengshu228/g1-motion-lab)　·　[**真机挥手实测**](https://chengshu228.github.io/articles/g1-wave/)
+[**RoboTwin 评测方法**](https://github.com/chengshu228/robotwin-eval-kit)　·　[**迎宾机器人舞蹈试验**](https://chengshu228.github.io/projects/g1/)　·　[**真机挥手实测**](https://chengshu228.github.io/articles/g1-wave/)
 
 ## [核心技术 · Core technologies](https://chengshu228.github.io/#expertise)
 
@@ -61,11 +69,11 @@ My other projects include analyzing time series, classifying pathology image pat
 - [**RoboTwin 2.0**](https://github.com/chengshu228/robotwin-eval-kit) · *Development · Oct 2026 – Present* · [Project details](https://chengshu228.github.io/projects/robotwin/index.html)<br>
   I compared 19 VLA/WAM models across a 50-task suite. A full run covers 1,000 episodes. I reported partial runs and published results separately.<br>
   [GitHub · robotwin-eval-kit](https://github.com/chengshu228/robotwin-eval-kit) uses synthetic episodes to show how missing runs affect success-rate comparisons.
-- [**Unitree G1 robot dance and whole-body control**](https://github.com/chengshu228/g1-motion-lab) · *Development · Dec 2026 – Present* · [Project details](https://chengshu228.github.io/projects/g1/index.html)<br>
-  I’m developing dance routines for hotel receptions, with a focus on balance as G1 starts, changes steps and stops. One milestone is a [41.2-second six-part dance](https://chengshu228.github.io/assets/g1-six.mp4) in MuJoCo. A single policy controlled all 29 joints. This routine has only been tested in simulation. In the [Whip evaluation](https://chengshu228.github.io/assets/whip.mp4) with threefold mid-motion perturbations, the motion ended stably in 62 of 64 trials in Isaac Lab and 56 of 64 in MuJoCo. In a separate [hardware test](https://chengshu228.github.io/articles/g1-wave/), G1 completed 50 consecutive waves using arm control alone. Its built-in controller maintained balance.<br>
+- [**Dance and whole-body control for our reception robot (Unitree G1)**](https://github.com/chengshu228/g1-motion-lab) · *Development · Dec 2026 – Present* · [Project details](https://chengshu228.github.io/projects/g1/index.html)<br>
+  I’m choreographing dances for our reception robot. I use the Unitree G1 to study balance at the start, between steps and at the end of a routine. In one MuJoCo experiment, a single policy controlled all 29 joints through a [41.2-second six-part dance](https://chengshu228.github.io/assets/g1-six.mp4). This routine has only been tested in simulation. In the [Whip evaluation](https://chengshu228.github.io/assets/whip.mp4) with threefold mid-motion perturbations, the motion ended stably in 62 of 64 trials in Isaac Lab and 56 of 64 in MuJoCo. In a separate [hardware test](https://chengshu228.github.io/articles/g1-wave/), G1 completed 50 consecutive waves using arm control alone. Its built-in controller maintained balance.<br>
   [GitHub · g1-motion-lab](https://github.com/chengshu228/g1-motion-lab) uses synthetic traces to compare tracking error and end-of-motion fluctuations offline.
 - [**Robot arm manipulation**](https://chengshu228.github.io/projects/arm/) · *Development · Oct 2026 – Present*<br>
-  I tested a controller and the π0.5 policy in two MuJoCo scenes for opening lids and picking up and placing objects.
+  I integrated a controller and the π0.5 and GR00T policies in MuJoCo to open and close a toilet lid and to pick up and dispose of litter. I verified contact dynamics and rendering from both cameras.
 - [**Reception robot**](https://chengshu228.github.io/projects/vision/) · *Development · Nov 2026 – Present*<br>
   I used camera calibration, body orientation and dwell time to distinguish visitors waiting for help from people walking past.
 - [**Smart water networks**](https://chengshu228.github.io/projects/pipes/) · *Development · Sep 2024 – Dec 2025*<br>
@@ -85,15 +93,15 @@ My other projects include analyzing time series, classifying pathology image pat
 
 [**GitHub · robotwin-eval-kit**](https://github.com/chengshu228/robotwin-eval-kit)　用合成数据演示缺失回合如何影响成功率比较。
 
-### [宇树 G1 机器人舞蹈与全身运动控制](https://github.com/chengshu228/g1-motion-lab)
+### [迎宾机器人舞蹈与全身运动控制 · 宇树 G1](https://github.com/chengshu228/g1-motion-lab)
 
 **研发时期 · 2026.12 – 至今**　·　[项目详情](https://chengshu228.github.io/projects/g1/index.html)
 
-我正在为酒店迎宾表演开发 G1 的舞蹈动作。我把单目视频中的人体动作映射到机器人的 **29 个关节**，用强化学习训练跟踪策略，重点解决起舞、转身换步和收势时的平衡问题。
+我正在为我们的迎宾机器人编排舞蹈，用宇树 G1 测试不同舞步之间的衔接。我把单目视频中的人体动作映射到机器人的 **29 个关节**，用强化学习训练跟踪策略，重点解决起舞、转身换步和收势时的平衡问题。
 
-**阶段性成果 · [六段连跳仿真](https://chengshu228.github.io/assets/g1-six.mp4)**　同一套策略让 G1 从站立起步，连续完成六段舞步并回到站姿，全程 **41.2 秒**。这段舞蹈目前只在 MuJoCo 中验证。[查看九种工况下的测试结果](https://chengshu228.github.io/projects/g1/)
+[**六段连跳**](https://chengshu228.github.io/assets/g1-six.mp4)是其中一项 MuJoCo 仿真试验。我用同一套策略让 G1 从站立起步，连续完成六段舞步并回到站姿，全程 **41.2 秒**。这段舞蹈尚未在真机上验证。[查看九种工况下的测试结果](https://chengshu228.github.io/projects/g1/)
 
-**阶段性成果 · [Whip 舞段跨仿真验证](https://chengshu228.github.io/assets/whip.mp4)**　我根据支撑脚设计过渡动作，在训练时随机改变质量、摩擦和关节参数，改善起步和收尾的稳定性。
+在另一项 [**Whip 舞段跨仿真试验**](https://chengshu228.github.io/assets/whip.mp4)中，我根据支撑脚设计过渡动作，在训练时随机改变质量、摩擦和关节参数，改善起步和收尾的稳定性。
 
 我分别测试轻微起步扰动和两种强度的中途扰动。每组 **64 次仿真**，下表记录原策略 → 优化后策略的稳定收尾次数。
 
@@ -109,11 +117,11 @@ My other projects include analyzing time series, classifying pathology image pat
 
 [**GitHub · g1-motion-lab**](https://github.com/chengshu228/g1-motion-lab)　用合成轨迹离线比较全程跟踪误差与动作收尾时的波动。
 
-### [机械臂仿真 · 开盖与取放](https://chengshu228.github.io/projects/arm/)
+### [机械臂仿真 · 马桶盖开合与垃圾拾取投放](https://chengshu228.github.io/projects/arm/)
 
 **研发时期 · 2026.10 – 至今**
 
-我在 MuJoCo 中搭建了开盖和物品取放两个场景，验证物体接触和双相机渲染，接入控制器与 π0.5 策略，整理可重复运行的场景配置。
+我在 MuJoCo 中搭建了马桶盖开合、垃圾拾取与投放两类场景，接入控制器与 π0.5、GR00T 策略，验证物体接触和双相机渲染，并整理了可重复运行的场景配置。
 
 ### [迎宾机器人 · 什么时候该打招呼？](https://chengshu228.github.io/projects/vision/)
 
