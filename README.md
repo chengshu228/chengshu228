@@ -66,34 +66,31 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 <details>
 <summary><strong>Six projects in English</strong></summary>
 
-- [**RoboTwin 2.0**](https://github.com/chengshu228/robotwin-eval-kit) · `Zhonglu` · *Development · Oct 2026 – Present* · [Project details](https://chengshu228.github.io/projects/robotwin/index.html)<br>
-  I compared 19 VLA/WAM models across a 50-task suite. A full run covers 1,000 episodes. I reported partial runs and published results separately.<br>
-  [GitHub · robotwin-eval-kit](https://github.com/chengshu228/robotwin-eval-kit) uses synthetic episodes to show how missing runs affect success-rate comparisons.
-- [**Dance and whole-body control for our reception robot (Unitree G1)**](https://github.com/chengshu228/g1-motion-lab) · `Zhonglu` · *Development · Dec 2026 – Present* · [Project details](https://chengshu228.github.io/projects/g1/index.html)<br>
+- [**Reception robot · Vision and visitor intent**](https://chengshu228.github.io/projects/vision/) · `Zhonglu` · *Development · Nov 2026 – Present*<br>
+  I use calibrated cameras to distinguish guests waiting for help from passersby. The far-field rule checks whether the same person stays 1.5–2.5 meters from the robot for more than three seconds. I also check body orientation and reset the timer when tracking is ambiguous.
+- [**Reception robot · Dance and balance · Unitree G1**](https://github.com/chengshu228/g1-motion-lab) · `Zhonglu` · *Development · Dec 2026 – Present* · [Project details](https://chengshu228.github.io/projects/g1/index.html)<br>
   I’m choreographing dances for our reception robot. I use the Unitree G1 to study balance at the start, between steps and at the end of a routine. In one MuJoCo experiment, a single policy controlled all 29 joints through a [41.2-second six-part dance](https://chengshu228.github.io/assets/g1-six.mp4). This routine has only been tested in simulation. In the [Whip evaluation](https://chengshu228.github.io/assets/whip.mp4) with threefold mid-motion perturbations, the motion ended stably in 62 of 64 trials in Isaac Lab and 56 of 64 in MuJoCo. In a separate [hardware test](https://chengshu228.github.io/articles/g1-wave/), G1 completed 50 consecutive waves using arm control alone. Its built-in controller maintained balance.<br>
   [GitHub · g1-motion-lab](https://github.com/chengshu228/g1-motion-lab) uses synthetic traces to compare tracking error and end-of-motion fluctuations offline.
-- [**Robot arm manipulation**](https://chengshu228.github.io/projects/arm/) · `Zhonglu` · *Development · Oct 2026 – Present*<br>
-  I integrated a controller and the π0.5 and GR00T policies in MuJoCo to open and close a toilet lid and to pick up and dispose of litter. I verified contact dynamics and rendering from both cameras.
-- [**Reception robot**](https://chengshu228.github.io/projects/vision/) · `Zhonglu` · *Development · Nov 2026 – Present*<br>
-  I used camera calibration, body orientation and dwell time to distinguish visitors waiting for help from people walking past.
-- [**Smart water networks**](https://chengshu228.github.io/projects/pipes/) · `HKUST` · *Development · Sep 2024 – Dec 2025*<br>
-  A leak detector pretrained on hydraulic simulations and fine-tuned on field data achieved an F1 score of 0.94 in a high-rise residential building.
-- [**Fault inversion**](https://github.com/chengshu228/Fault_Inverse_CNN) and [**seismic catalogs**](https://github.com/chengshu228/Earthquake_LSTM) · `Personal project` · *Code updates · Jul 2022 – Oct 2022* · [Project details](https://chengshu228.github.io/projects/fault/index.html)<br>
+- [**Room inspection robot · Visual checks**](https://chengshu228.github.io/projects/inspect/) · `Zhonglu` · *Development · Oct 2026 – Present*<br>
+  I check whether shower heads are back in their holders and whether toiletries are present and correctly placed. I tested the [shower head placement rules](https://chengshu228.github.io/articles/shower-geometry/) offline on 31 manually annotated holder samples. The ROS 2 service returns “unknown” if required points are missing.
+- [**Room inspection robot · Litter pickup with a robotic arm**](https://chengshu228.github.io/projects/arm/) · `Zhonglu` · *Development · Oct 2026 – Present*<br>
+  I simulated a robotic arm picking up, moving and releasing litter in MuJoCo. I integrated a controller and the π0.5 and GR00T policies, checked both camera views and also tested toilet lid opening and closing. I’m still evaluating how well vision and arm control work together in real rooms.
+- [**Leak detection in high-rise buildings**](https://chengshu228.github.io/projects/pipes/) · `HKUST` · *Development · Sep 2024 – Dec 2025*<br>
+  For the ITF smart water network project at HKUST, I pretrained a leak detector on hydraulic simulations and fine-tuned it on field data. It achieved an F1 score of 0.94 in a high-rise residential building.
+- [**Fault inversion**](https://github.com/chengshu228/Fault_Inverse_CNN) and [**earthquake sequence modeling**](https://github.com/chengshu228/Earthquake_LSTM) · `Personal project` · *Code updates · Jul 2022 – Oct 2022* · [Project details](https://chengshu228.github.io/projects/fault/index.html)<br>
   I wrote both codebases myself. I used CNNs to infer fault parameters from station displacements and LSTMs to analyze historical earthquake sequences in Southern California, Japan, and the Sichuan–Yunnan region.
 
 </details>
 
-### [RoboTwin 2.0 · 双臂操作策略评测](https://github.com/chengshu228/robotwin-eval-kit)
+### [迎宾机器人 · 视觉感知与意图判断](https://chengshu228.github.io/projects/vision/)
 
-`中露科技`　·　**研发时期 · 2026.10 – 至今**　·　[项目详情](https://chengshu228.github.io/projects/robotwin/index.html)
+`中露科技`　·　**研发时期 · 2026.11 – 至今**
 
-我对比了 **19 个 VLA/WAM 模型**的任务成功率、跨场景表现和 GPU 需求，整理成选型报告。候选模型包括 π0.5、VLAct、OpenWAM、SmolVLA、FastWAM、Efficient-WAM 和 Zero-WAM。
+我结合相机标定、人体朝向和停留时间，区分路过的行人和等候的访客。远场判定要求访客在 **1.5–2.5 米**范围内连续停留**超过 3 秒**。遇到漏检、跟踪歧义或时间戳异常时，系统重新计时，避免把两个人的停留时间相加。
 
-一轮完整评测包含 **1,000 回合**，即 50 项任务 × 2 种场景（标准、随机化）× 各 10 回合。部分模型只公开了少数任务的权重。我将完整评测、部分任务实测和论文报告的结果分开统计，并注明各自覆盖的任务数和回合数。
+我还使用 Qwen3-VL 和 SAM 2.1 在图像和视频中定位目标、分割物体并逐帧提取轮廓。联调时，我在视觉测试台、ROS 2 消息和下游接收端逐项核对同一条观测，区分识别误差和传输问题。
 
-[**GitHub · robotwin-eval-kit**](https://github.com/chengshu228/robotwin-eval-kit)　用合成数据演示缺失回合如何影响成功率比较。
-
-### [迎宾机器人舞蹈与全身运动控制 · 宇树 G1](https://github.com/chengshu228/g1-motion-lab)
+### [迎宾机器人 · 舞蹈与平衡控制 · 宇树 G1](https://github.com/chengshu228/g1-motion-lab)
 
 `中露科技`　·　**研发时期 · 2026.12 – 至今**　·　[项目详情](https://chengshu228.github.io/projects/g1/index.html)
 
@@ -117,25 +114,27 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 [**GitHub · g1-motion-lab**](https://github.com/chengshu228/g1-motion-lab)　用合成轨迹离线比较全程跟踪误差与动作收尾时的波动。
 
-### [机械臂仿真 · 马桶盖开合与垃圾拾取投放](https://chengshu228.github.io/projects/arm/)
+### [查房机器人 · 客房物品视觉检查](https://chengshu228.github.io/projects/inspect/)
 
 `中露科技`　·　**研发时期 · 2026.10 – 至今**
 
-我在 MuJoCo 中搭建了马桶盖开合、垃圾拾取与投放两类场景，接入控制器与 π0.5、GR00T 策略，验证物体接触和双相机渲染，并整理了可重复运行的场景配置。
+我负责识别客房物品，检查花洒是否归位，并按房型核对洗护用品的数量和摆放位置。我还在研究如何从客房图像中识别和定位待清理的垃圾。
 
-### [迎宾机器人 · 什么时候该打招呼？](https://chengshu228.github.io/projects/vision/)
+判断[花洒是否归位](https://chengshu228.github.io/articles/shower-geometry/)时，我检查手柄与支架的夹角、交点位置和交点到手柄的距离。我把几何规则封装为 ROS 2 服务，用 **31 个手工标注的支架样本**做了离线验证。缺少有效标注时，服务返回“未知”。
 
-`中露科技`　·　**研发时期 · 2026.11 – 至今**
+### [查房机器人 · 机械臂拾取与投放垃圾](https://chengshu228.github.io/projects/arm/)
 
-我结合相机标定、人体朝向和停留时间，区分路过的行人和等候的访客。远场判定要求访客在 **1.5–2.5 米**范围内连续停留**超过 3 秒**。遇到漏检、跟踪歧义或时间戳异常时，系统重新计时，避免把两个人的停留时间相加。
+`中露科技`　·　**研发时期 · 2026.10 – 至今**
 
-我还使用 Qwen3-VL 和 SAM 2.1 在图像和视频中定位目标、分割物体并逐帧提取轮廓。联调时，我在视觉测试台、ROS 2 消息和下游接收端逐项核对同一条观测，区分识别误差和传输问题。
+我在 MuJoCo 中搭建了垃圾拾取与投放场景，接入控制器和 **π0.5、GR00T** 两种策略。我对照两路相机画面和仿真中的物体运动，逐步检查机械臂能否抓住垃圾、移动到投放位置并松开夹爪。
+
+我还搭建了马桶盖开合场景，验证机械臂与盖体的接触和转动。真实客房中的垃圾定位与机械臂协同仍在验证。
 
 ### [高层住宅供水管网泄漏检测](https://chengshu228.github.io/projects/pipes/)
 
 `香港科技大学`　·　**研发时期 · 2024.09 – 2025.12**
 
-我用水力仿真数据预训练 1D-CNN，再用少量现场标注数据微调。高层住宅现场测试中，泄漏检测 **F1 达到 0.94**。在另一组[关阀实验](https://chengshu228.github.io/papers/fusion/)中，仅用压力信号的 F1 为 0.9851，加入流量信号后升至 0.9924。这个差值可以帮助判断增设流量传感器是否值得。
+在香港 ITF 智能管网项目中，我用水力仿真数据预训练 1D-CNN，再用少量现场标注数据微调。高层住宅现场测试中，泄漏检测 **F1 达到 0.94**。在另一组[关阀实验](https://chengshu228.github.io/papers/fusion/)中，仅用压力信号的 F1 为 0.9851，加入流量信号后升至 0.9924。这个差值可以帮助判断增设流量传感器是否值得。
 
 ### [断层反演](https://github.com/chengshu228/Fault_Inverse_CNN)与[地震序列建模](https://github.com/chengshu228/Earthquake_LSTM)
 
@@ -145,10 +144,13 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 ## 其他项目 · More projects
 
-- [**查房机器人 · 花洒归位判定**](https://chengshu228.github.io/projects/inspect/) · `中露科技` · **研发时期 · 2026.10 – 至今**<br>
-  我把手柄与支架的相对位置拆成三项几何检查，分别判断夹角、交点位置和交点到手柄的距离。判定逻辑封装为 ROS 2 服务，用 **31 个支架样本**离线回放。缺少有效标注时，服务返回“未知”。<br>
-  *Room inspection robot · Shower-head placement* · `Zhonglu` · *Development · Oct 2026 – Present*<br>
-  I checked the angle, intersection and distance between a shower handle and its holder. I replayed 31 samples offline and returned “unknown” when annotations were missing.
+- [**查房机器人 · RoboTwin 2.0 双臂操作策略评测**](https://github.com/chengshu228/robotwin-eval-kit) · `中露科技` · **研发时期 · 2026.10 – 至今** · [项目详情](https://chengshu228.github.io/projects/robotwin/index.html)<br>
+  我对比了 **19 个 VLA/WAM 模型**的任务成功率、跨场景表现和 GPU 需求，整理成选型报告。候选模型包括 π0.5、VLAct、OpenWAM、SmolVLA、FastWAM、Efficient-WAM 和 Zero-WAM。<br>
+  一轮完整评测包含 **1,000 回合**，即 50 项任务 × 2 种场景（标准、随机化）× 各 10 回合。部分模型只公开了少数任务的权重。我将完整评测、部分任务实测和论文报告的结果分开统计，并注明各自覆盖的任务数和回合数。<br>
+  [**GitHub · robotwin-eval-kit**](https://github.com/chengshu228/robotwin-eval-kit)　用合成数据演示缺失回合如何影响成功率比较。<br>
+  *Room inspection robot · RoboTwin 2.0 policy evaluation* · `Zhonglu` · *Development · Oct 2026 – Present*<br>
+  I compared 19 VLA/WAM models across a 50-task suite. A full run covers 1,000 episodes. I reported partial runs and published results separately.<br>
+  [GitHub · robotwin-eval-kit](https://github.com/chengshu228/robotwin-eval-kit) uses synthetic episodes to show how missing runs affect success-rate comparisons.
 - [**病理视觉**](https://chengshu228.github.io/projects/wsi/) · `复旦大学` · **研发时期 · 2022.03 – 2023.04**<br>
   我用迁移学习按中性粒细胞密度对 **5 万余个病理图像块**进行三级分类，图像块分类准确率为 **96%**。<br>
   *Pathology images* · `Fudan University` · *Development · Mar 2022 – Apr 2023*<br>
