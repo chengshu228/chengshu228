@@ -25,7 +25,7 @@
 
 在南方科技大学，我微调 FinBERT，识别[招聘文本](https://chengshu228.github.io/projects/esg/)中的环境与社会信息。在香港理工大学，我研究[房地产新闻主题与股价波动](https://chengshu228.github.io/projects/finance/)的关系。在复旦大学，我按中性粒细胞密度对[病理图像块](https://chengshu228.github.io/projects/wsi/)进行分级。
 
-在中国科学院大学读博期间，我研究[太阳黑子、泉流量和地震序列](https://chengshu228.github.io/projects/thesis/)，也用卷积网络识别[二维渗流](https://chengshu228.github.io/projects/lattice/)的临界状态。从博士阶段至今，我积累了 8 年以上机器学习研究与工程实践经验。
+在中国科学院大学读博期间，我研究[太阳黑子、泉流量和地震序列](https://chengshu228.github.io/index.html#papers/study/thesis)，也用卷积网络识别[二维渗流](https://chengshu228.github.io/projects/lattice/)的临界状态。从博士阶段至今，我积累了 8 年以上机器学习研究与工程实践经验。
 
 </details>
 
@@ -42,7 +42,7 @@ At HKUST, I led algorithm research on a [smart water network project](https://ch
 
 At Southern University of Science and Technology, I fine-tuned FinBERT to identify environmental and social information in [job postings](https://chengshu228.github.io/projects/esg/). At The Hong Kong Polytechnic University, I studied how [real estate news topics](https://chengshu228.github.io/projects/finance/) related to stock price movements. At Fudan University, I graded [pathology image patches](https://chengshu228.github.io/projects/wsi/) by neutrophil density.
 
-During my PhD at the University of Chinese Academy of Sciences, I studied [sunspot, spring discharge and earthquake records](https://chengshu228.github.io/projects/thesis/) and used convolutional networks to identify phase transitions in [two-dimensional percolation](https://chengshu228.github.io/projects/lattice/). Including my doctoral work, I have over eight years of experience in machine learning research and engineering.
+During my PhD at the University of Chinese Academy of Sciences, I studied [sunspot, spring discharge and earthquake records](https://chengshu228.github.io/index.html#papers/study/thesis) and used convolutional networks to identify phase transitions in [two-dimensional percolation](https://chengshu228.github.io/projects/lattice/). Including my doctoral work, I have over eight years of experience in machine learning research and engineering.
 
 </details>
 
@@ -144,13 +144,12 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 | 项目 · Project | 研发时期 / 阶段 · Period / milestone | 归属 · Affiliation |
 | :--- | :--- | :---: |
 | [**GitHub 个人网站维护**<br>Maintaining my personal website on GitHub](https://github.com/chengshu228/chengshu228.github.io)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/page/index.html) | **研发时期 · 2024.02 – 至今**<br>*Development · Feb 2024 – Present* | `个人项目`<br>`Personal project` |
-| [**公开博士论文的 LaTeX 源码**<br>Publishing the source of my dissertation](https://github.com/chengshu228/phd-thesis)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/thesis/index.html) | **源码公开 · 2023.06**<br>*Source released · Jun 2023* | `个人项目`<br>`Personal project` |
 | [**从质谱推断分子结构**<br>From mass spectra to molecular structures](https://github.com/chengshu228/MassSpectra)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/spectra/index.html)<br>[Transformer](https://github.com/chengshu228/MassSpectra/tree/transformer) · [Seq2Seq](https://github.com/chengshu228/MassSpectra/tree/seq2seq) | **模型开发 · 2022.07**<br>*Model development · Jul 2022* | `个人项目`<br>`Personal project` |
 | [**断层反演**](https://github.com/chengshu228/Fault_Inverse_CNN)与[**地震序列建模**](https://github.com/chengshu228/Earthquake_LSTM)<br>[Fault inversion](https://github.com/chengshu228/Fault_Inverse_CNN) and [earthquake sequence modeling](https://github.com/chengshu228/Earthquake_LSTM)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/fault/index.html) | **代码更新 · 2022.07 – 2022.10**<br>*Code updates · Jul 2022 – Oct 2022* | `个人项目`<br>`Personal project` |
 | [**龙子祠泉流量预测**<br>Forecasting Longzici Spring discharge](https://github.com/chengshu228/Spring_LSTM)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/spring/index.html) | **代码归档 · 2022.07**<br>*Code archived · Jul 2022* | `个人项目`<br>`Personal project` |
 | [**用自然语言处理分析公众评论**<br>Studying public comments with NLP](https://github.com/chengshu228/Computational_Communication_NLP)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/nlp/index.html) | **代码公开 · 2022.07**<br>*Code released · Jul 2022* | `个人项目`<br>`Personal project` |
 
-[全部 10 个工程项目 · All 10 engineering projects](https://chengshu228.github.io/#projects) &nbsp; · &nbsp; [学术成果 · Publications](https://chengshu228.github.io/#papers/publications) &nbsp; · &nbsp; [博士论文源码](https://github.com/chengshu228/phd-thesis)
+[全部 9 个工程项目 · All 9 engineering projects](https://chengshu228.github.io/#projects) &nbsp; · &nbsp; [学术成果 · Publications](https://chengshu228.github.io/#papers/publications)
 
 ## [技术文章 · Technical writing](https://chengshu228.github.io/#articles)
 
@@ -433,6 +432,19 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 [研究详情 / Research details](https://chengshu228.github.io/projects/wsi/)　·　[图像块分级示例 / Patch grading example](https://chengshu228.github.io/articles/wsi-map/)
 
 #### 中国科学院大学 · University of Chinese Academy of Sciences
+
+**2018.09 – 2022.01**　·　`博士研究生` / PhD student　·　固体地球物理学 / Solid Earth Geophysics
+
+**博士论文 · 自然时间序列的机器学习建模**<br>
+*Doctoral dissertation · Machine learning for natural time series*
+
+- **时间序列预测**　博士期间，我以**太阳黑子、泉流量和地震目录**为例，比较不同长度的观测记录对预测结果的影响。在龙子祠泉，仅用上一个月的流量就能较好地预测下一个月的流量。南加州地震目录的回溯检验则显示，部分模型在训练集上误差很小，在测试集上却出现明显偏差。
+- **论文与源码**　博士论文题名页署期为 **2021 年 12 月**，我于 2022 年获博士学位。**2023 年 6 月**，我公开了论文的 LaTeX 源码，包含研究方法、实验分析与图表。
+
+- **Time-series forecasting**　During my PhD, I studied how much historical data models needed to forecast **sunspot activity, spring discharge and earthquakes**. At Longzici Spring, one month of discharge data was enough for a useful forecast of the following month. In retrospective tests on Southern California earthquake records, some models showed much larger errors on held-out data than on the training set.
+- **Dissertation and source**　My dissertation is dated **December 2021**. I received my PhD in 2022 and released the **LaTeX source in June 2023**, including the methods, experimental analyses and figures.
+
+[论文详情与引用 / Dissertation and citation](https://chengshu228.github.io/index.html#papers/study/thesis)　·　[博士论文 LaTeX 源码 / Dissertation LaTeX source](https://github.com/chengshu228/phd-thesis)
 
 **2020.01 – 2020.12**　·　`核心参与人` / Core contributor　·　项目类别 / Category　其他 / Other
 
@@ -788,12 +800,12 @@ The combined LSTM and one-dimensional CNN performed slightly better than either 
 引用按论文题名页署期（2021 年 12 月）。2022 年获博士学位，2023 年 6 月公开 LaTeX 源码。暂无可核实的 DOI。<br>
 The citation follows the December 2021 title page. The degree was awarded in 2022 and the LaTeX source was released in June 2023. No DOI has been verified.
 
-[博士论文 LaTeX 源码 · Dissertation source](https://github.com/chengshu228/phd-thesis) · [论文详情 · Dissertation details](https://chengshu228.github.io/projects/thesis/index.html) · <a href="https://scholar.google.com/scholar?q=%22%E5%9F%BA%E4%BA%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%9A%84%E6%97%B6%E9%97%B4%E5%BA%8F%E5%88%97%E5%88%86%E6%9E%90%EF%BC%9A%E4%BB%A5%E5%A4%AA%E9%98%B3%E9%BB%91%E5%AD%90%E3%80%81%E6%B3%89%E6%B5%81%E9%87%8F%E5%92%8C%E5%9C%B0%E9%9C%87%E9%A2%84%E6%8A%A5%E4%B8%BA%E4%BE%8B%22">Google Scholar</a> · <a href="https://xueshu.baidu.com/s?wd=%E5%9F%BA%E4%BA%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%9A%84%E6%97%B6%E9%97%B4%E5%BA%8F%E5%88%97%E5%88%86%E6%9E%90%EF%BC%9A%E4%BB%A5%E5%A4%AA%E9%98%B3%E9%BB%91%E5%AD%90%E3%80%81%E6%B3%89%E6%B5%81%E9%87%8F%E5%92%8C%E5%9C%B0%E9%9C%87%E9%A2%84%E6%8A%A5%E4%B8%BA%E4%BE%8B">百度学术检索 / Baidu Scholar</a>
+[博士论文 LaTeX 源码 · Dissertation source](https://github.com/chengshu228/phd-thesis) · [论文详情 · Dissertation details](https://chengshu228.github.io/index.html#papers/study/thesis) · <a href="https://scholar.google.com/scholar?q=%22%E5%9F%BA%E4%BA%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%9A%84%E6%97%B6%E9%97%B4%E5%BA%8F%E5%88%97%E5%88%86%E6%9E%90%EF%BC%9A%E4%BB%A5%E5%A4%AA%E9%98%B3%E9%BB%91%E5%AD%90%E3%80%81%E6%B3%89%E6%B5%81%E9%87%8F%E5%92%8C%E5%9C%B0%E9%9C%87%E9%A2%84%E6%8A%A5%E4%B8%BA%E4%BE%8B%22">Google Scholar</a> · <a href="https://xueshu.baidu.com/s?wd=%E5%9F%BA%E4%BA%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%9A%84%E6%97%B6%E9%97%B4%E5%BA%8F%E5%88%97%E5%88%86%E6%9E%90%EF%BC%9A%E4%BB%A5%E5%A4%AA%E9%98%B3%E9%BB%91%E5%AD%90%E3%80%81%E6%B3%89%E6%B5%81%E9%87%8F%E5%92%8C%E5%9C%B0%E9%9C%87%E9%A2%84%E6%8A%A5%E4%B8%BA%E4%BE%8B">百度学术检索 / Baidu Scholar</a>
 
 <details><summary>引用格式 · Cite this dissertation</summary>
         <p>Cheng, S. (2021). <em>Time series analysis based on machine learning: The cases of sunspot, spring discharge and earthquake prediction</em> [Doctoral dissertation, University of Chinese Academy of Sciences]. GitHub. https://github.com/chengshu228/phd-thesis</p>
         <details><summary>BibTeX</summary><pre>@phdthesis{Cheng2021TimeSeries,&#10;  author = {Cheng, Shu},&#10;  title = {{Time series analysis based on machine learning: The cases of sunspot, spring discharge and earthquake prediction}},&#10;  school = {University of Chinese Academy of Sciences},&#10;  year = {2021},&#10;  month = {December},&#10;  language = {Chinese},&#10;  url = {https://github.com/chengshu228/phd-thesis}&#10;}</pre></details>
-        <a href="https://chengshu228.github.io/projects/thesis/index.html">复制 APA 或 BibTeX · Copy APA or BibTeX</a>
+        <a href="https://chengshu228.github.io/index.html#papers/study/thesis">复制 APA 或 BibTeX · Copy APA or BibTeX</a>
       </details>
 
 #### 研究代码 · Research code
