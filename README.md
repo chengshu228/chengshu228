@@ -61,7 +61,7 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 | **物理仿真与迁移学习**<br>Physics simulation &amp; transfer learning | `Isaac Lab` `MuJoCo` `Sim-to-Real` `Transfer Learning` |
 | **机器人系统与部署**<br>Robotic systems &amp; deployment | `ROS 2` `DDS` `ONNX` `Linux` |
 
-## 代表项目 · Selected projects
+## [代表项目 · Selected projects](https://chengshu228.github.io/index.html#projects)
 
 <details>
 <summary><strong>Four robotics projects in English</strong></summary>
@@ -139,7 +139,7 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 我还核查了 **252 张图片中的 630 个洗护用品标注框**。按原始场景划分数据后，花洒归位规则在验证集上判对 **16/16**，在测试集上判对 **15/15**。这项结果仅适用于人工标注下的几何规则，从原始图像到归位判断的端到端准确率尚未验证。
 
-[全部 4 个工程项目 · All 4 engineering projects](https://chengshu228.github.io/#projects) &nbsp; · &nbsp; [学术成果 · Publications](https://chengshu228.github.io/#papers/publications)
+[查看全部 4 个工程项目 · View all 4 engineering projects](https://chengshu228.github.io/index.html#projects) &nbsp; · &nbsp; [学术成果 · Publications](https://chengshu228.github.io/#papers/publications)
 
 ## [技术文章 · Technical writing](https://chengshu228.github.io/#articles)
 
