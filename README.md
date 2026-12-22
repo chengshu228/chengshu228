@@ -131,9 +131,7 @@ My other projects include analyzing time series, classifying pathology image pat
       <strong>2026.09 – 至今 / Present</strong>　上海市杨浦区 / Yangpu District, Shanghai<br>
       <a href="https://chengshu228.github.io/#experience/job/zhonglu"><strong>上海中露科技集团有限公司</strong> · Shanghai Zhonglu Technology Group</a><br>
       算法工程师 · 具身智能与机器人视觉<br>
-      Algorithm Engineer · Embodied AI &amp; robot vision<br>
-      为酒店服务机器人评测操作策略，搭建机械臂仿真场景，通过 ROS 2 将视觉算法部署到真机。<br>
-      I evaluate manipulation policies, simulate robot arms and deploy vision algorithms on hotel service robots using ROS 2.
+      Algorithm Engineer · Embodied AI &amp; robot vision
     </td>
     <td align="right" valign="top">
       <code>任职</code><br>
@@ -141,17 +139,27 @@ My other projects include analyzing time series, classifying pathology image pat
     </td>
   </tr>
   <tr>
+    <td colspan="2">
+      为酒店服务机器人评测操作策略，搭建机械臂仿真场景，通过 ROS 2 将视觉算法部署到真机。<br>
+      I evaluate manipulation policies, simulate robot arms and deploy vision algorithms on hotel service robots using ROS 2.
+    </td>
+  </tr>
+  <tr>
     <td valign="top" width="76%">
       <strong>2025.12 – 2026.08</strong>　香港沙田区 / Sha Tin District, Hong Kong<br>
       <a href="https://chengshu228.github.io/#experience/job/hyele"><strong>HYELE Limited</strong></a><br>
-      数据科学家（兼职） · 工业故障诊断与异常检测<br>
-      Data Scientist (part-time) · Industrial fault diagnosis and anomaly detection<br>
-      分析供水管网运行数据，提取故障特征，评估机器学习方法。参与工业智能监测方案评审，优化异常数据分类算法，并就故障识别与智能监测提出技术建议。<br>
-      I analyzed water network data, extracted fault signatures and evaluated machine learning methods. I also helped review industrial monitoring proposals, refined algorithms for classifying anomalies and advised on fault detection and monitoring.
+      数据科学家（兼职）<br>
+      Data Scientist (part-time)
     </td>
     <td align="right" valign="top">
       <code>兼职</code><br>
       <code>Part-time</code>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      负责工业故障诊断与异常检测算法研究，分析供水管网运行数据，提取故障特征并评估机器学习方法。参与工业智能监测方案评审，优化异常数据分类算法，并就故障识别与智能监测提出技术建议。<br>
+      I analyzed water network data, extracted fault signatures and evaluated machine learning methods for industrial fault diagnosis and anomaly detection. I also helped review industrial monitoring proposals, refined anomaly classification algorithms and advised on fault detection and monitoring.
     </td>
   </tr>
   <tr>
@@ -159,13 +167,17 @@ My other projects include analyzing time series, classifying pathology image pat
       <strong>2024.09 – 2025.12</strong>　香港 / Hong Kong<br>
       <a href="https://chengshu228.github.io/#experience/job/hkust"><strong>香港科技大学</strong> · The Hong Kong University of Science and Technology</a><br>
       博士后 · 多模态算法<br>
-      Postdoctoral Researcher · Multimodal learning<br>
-      主导香港 ITF 智能管网项目的算法研究，协调政府、企业与高校的实验需求。<br>
-      I led algorithm research for an ITF-funded smart water network project and coordinated experiments with government, industry and university partners.
+      Postdoctoral Researcher · Multimodal learning
     </td>
     <td align="right" valign="top">
       <code>任职</code><br>
       <code>Employment</code>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      主导香港 ITF 智能管网项目的算法研究，协调政府、企业与高校的实验需求。<br>
+      I led algorithm research for an ITF-funded smart water network project and coordinated experiments with government, industry and university partners.
     </td>
   </tr>
   <tr>
@@ -173,9 +185,7 @@ My other projects include analyzing time series, classifying pathology image pat
       <strong>2024.04 – 2024.08</strong>　深圳 / Shenzhen<br>
       <a href="https://chengshu228.github.io/#experience/job/sustech"><strong>南方科技大学</strong> · Southern University of Science and Technology</a><br>
       研究参与人 · 招聘文本 ESG 分类<br>
-      Research Collaborator · ESG text classification<br>
-      参与清洗和标注约 3 TB 的招聘文本，微调 FinBERT 进行 ESG 分类。<br>
-      I helped clean and label about 3 TB of job postings and fine-tuned FinBERT for ESG classification.
+      Research Collaborator · ESG text classification
     </td>
     <td align="right" valign="top">
       <code>研究合作</code><br>
@@ -183,17 +193,27 @@ My other projects include analyzing time series, classifying pathology image pat
     </td>
   </tr>
   <tr>
+    <td colspan="2">
+      参与清洗和标注约 3 TB 的招聘文本，微调 FinBERT 进行 ESG 分类。<br>
+      I helped clean and label about 3 TB of job postings and fine-tuned FinBERT for ESG classification.
+    </td>
+  </tr>
+  <tr>
     <td valign="top" width="76%">
       <strong>2023.05 – 2024.03</strong>　香港 / Hong Kong<br>
       <a href="https://chengshu228.github.io/#experience/job/polyu"><strong>香港理工大学</strong> · The Hong Kong Polytechnic University</a><br>
       助理研究员 · 自然语言处理<br>
-      Research Assistant · Natural language processing<br>
-      结合房地产新闻主题与金融时间序列，构建 LSTM 多因子模型，研究股价波动。<br>
-      I built a multifactor LSTM model using real estate news topics and financial time series to study stock price movements.
+      Research Assistant · Natural language processing
     </td>
     <td align="right" valign="top">
       <code>任职</code><br>
       <code>Employment</code>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      结合房地产新闻主题与金融时间序列，构建 LSTM 多因子模型，研究股价波动。<br>
+      I built a multifactor LSTM model using real estate news topics and financial time series to study stock price movements.
     </td>
   </tr>
   <tr>
@@ -201,9 +221,7 @@ My other projects include analyzing time series, classifying pathology image pat
       <strong>2022.04 – 2022.08</strong>　上海 / Shanghai<br>
       <a href="https://chengshu228.github.io/#experience/job/teaching"><strong>中国科学院大学、复旦大学</strong> · University of Chinese Academy of Sciences &amp; Fudan University</a><br>
       兼职讲师 · Python 与机器学习<br>
-      Part-time Lecturer · Python &amp; machine learning<br>
-      面向 80 余名硕博研究生讲授 Python 编程、数据分析和机器学习。<br>
-      I taught Python, data analysis and machine learning to over 80 graduate students.
+      Part-time Lecturer · Python &amp; machine learning
     </td>
     <td align="right" valign="top">
       <code>兼职</code><br>
@@ -211,13 +229,17 @@ My other projects include analyzing time series, classifying pathology image pat
     </td>
   </tr>
   <tr>
+    <td colspan="2">
+      面向 80 余名硕博研究生讲授 Python 编程、数据分析和机器学习。<br>
+      I taught Python, data analysis and machine learning to over 80 graduate students.
+    </td>
+  </tr>
+  <tr>
     <td valign="top" width="76%">
       <strong>2022.03 – 2023.04</strong>　上海 / Shanghai<br>
       <a href="https://chengshu228.github.io/#experience/job/fudan"><strong>复旦大学</strong> · Fudan University</a><br>
       博士后 · 计算机视觉<br>
-      Postdoctoral Researcher · Computer vision<br>
-      开发全视野病理切片分析系统，按中性粒细胞密度对 5 万余个图像块进行三级分类。<br>
-      I developed a whole-slide imaging system that classified over 50,000 pathology image patches into three grades by neutrophil density.
+      Postdoctoral Researcher · Computer vision
     </td>
     <td align="right" valign="top">
       <code>任职</code><br>
@@ -225,17 +247,27 @@ My other projects include analyzing time series, classifying pathology image pat
     </td>
   </tr>
   <tr>
+    <td colspan="2">
+      开发全视野病理切片分析系统，按中性粒细胞密度对 5 万余个图像块进行三级分类。<br>
+      I developed a whole-slide imaging system that classified over 50,000 pathology image patches into three grades by neutrophil density.
+    </td>
+  </tr>
+  <tr>
     <td valign="top" width="76%">
       <strong>2017.11 – 2018.01</strong>　北京 / Beijing<br>
       <a href="https://chengshu228.github.io/#experience/job/cas"><strong>中国科学院</strong> · Chinese Academy of Sciences</a><br>
       数据分析实习生 · 气象时间序列<br>
-      Data Analyst Intern · Weather time series<br>
-      整合多个城市十年的气象记录，分析降雨和气温的变化趋势。<br>
-      I combined ten years of weather data from several cities to study rainfall and temperature trends.
+      Data Analyst Intern · Weather time series
     </td>
     <td align="right" valign="top">
       <code>实习</code><br>
       <code>Internship</code>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      整合多个城市十年的气象记录，分析降雨和气温的变化趋势。<br>
+      I combined ten years of weather data from several cities to study rainfall and temperature trends.
     </td>
   </tr>
 </table>
