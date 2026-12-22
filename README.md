@@ -76,7 +76,7 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
   I simulated a robotic arm picking up, moving and releasing litter in MuJoCo. I integrated a controller and the π0.5 and GR00T policies, checked both camera views and also tested toilet lid opening and closing. I’m still evaluating how well vision and arm control work together in real rooms.
 - [**Reception robot · Vision and visitor intent**](https://chengshu228.github.io/projects/vision/) · `Zhonglu` · *Development · Nov 2026 – Present*<br>
   I use calibrated cameras to distinguish guests waiting for help from passersby. The far-field rule checks whether the same person stays 1.5–2.5 meters from the robot for more than three seconds. I also check body orientation and reset the timer when tracking is ambiguous.
-- [**Room inspection robot · Visual checks**](https://chengshu228.github.io/projects/inspect/) · `Zhonglu` · *Development · Oct 2026 – Present*<br>
+- [**Room inspection robot · Object detection**](https://chengshu228.github.io/projects/inspect/) · `Zhonglu` · *Development · Oct 2026 – Present*<br>
   I check whether shower heads are back in their holders and whether toiletries are present and correctly placed. I tested the [shower head placement rules](https://chengshu228.github.io/articles/shower-geometry/) offline on 31 manually annotated holder samples. The ROS 2 service returns “unknown” if required points are missing. I audited **630 toiletry boxes across 252 images**. With manually annotated geometry, the service classified **16/16 validation samples** and **15/15 test samples** correctly. This test covered the geometric rule alone. End-to-end performance on raw images remains unmeasured.
 - [**Fault inversion**](https://github.com/chengshu228/Fault_Inverse_CNN) and [**earthquake sequence modeling**](https://github.com/chengshu228/Earthquake_LSTM) · `Personal project` · *Code updates · Jul 2022 – Oct 2022* · [Project details](https://chengshu228.github.io/projects/fault/index.html)<br>
   I wrote both codebases myself. I used CNNs to infer fault parameters from station displacements and LSTMs to analyze historical earthquake sequences in Southern California, Japan, and the Sichuan–Yunnan region.
@@ -133,11 +133,11 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 我还使用 Qwen3-VL 和 SAM 2.1 在图像和视频中定位目标、分割物体并逐帧提取轮廓。联调时，我在视觉测试台、ROS 2 消息和下游接收端逐项核对同一条观测，区分识别误差和传输问题。
 
-### [查房机器人 · 客房物品视觉检查](https://chengshu228.github.io/projects/inspect/)
+### [查房机器人 · 物品检测](https://chengshu228.github.io/projects/inspect/)
 
 `中露科技`　·　**研发时期 · 2026.10 – 至今**
 
-我负责识别客房物品，检查花洒是否归位，并按房型核对洗护用品的数量和摆放位置。我还在研究如何从客房图像中识别和定位待清理的垃圾。
+我负责识别客房物品，检查花洒是否归位，并按房型核对洗护用品的数量和摆放位置。
 
 判断[花洒是否归位](https://chengshu228.github.io/articles/shower-geometry/)时，我检查手柄与支架的夹角、交点位置和交点到手柄的距离。我把几何规则封装为 ROS 2 服务，用 **31 个手工标注的支架样本**做了离线验证。缺少有效标注时，服务返回“未知”。
 
