@@ -25,7 +25,7 @@
 
 在南方科技大学，我微调 FinBERT，识别[招聘文本](https://chengshu228.github.io/projects/esg/)中的环境与社会信息。在香港理工大学，我研究[房地产新闻主题与股价波动](https://chengshu228.github.io/projects/finance/)的关系。在复旦大学做博士后期间，我按中性粒细胞密度对[病理图像块](https://chengshu228.github.io/projects/wsi/)进行分级，也研究了如何[从质谱推断分子结构](https://chengshu228.github.io/index.html#papers/at/spectra)。
 
-在中国科学院大学读博期间，我研究[太阳黑子、泉流量和地震序列](https://chengshu228.github.io/index.html#papers/study/thesis)，也用卷积网络识别[二维渗流](https://chengshu228.github.io/projects/lattice/)的临界状态。从博士阶段至今，我积累了 8 年以上机器学习研究与工程实践经验。
+在中国科学院大学读博期间，我研究[太阳黑子、泉流量和地震序列](https://chengshu228.github.io/index.html#papers/study/thesis)，也用卷积网络识别[二维渗流](https://chengshu228.github.io/projects/lattice/)的临界状态。我还用自然语言处理方法分析了[中文公众评论](https://chengshu228.github.io/index.html#papers/at/nlp)中的话题和情感。从博士阶段至今，我积累了 8 年以上机器学习研究与工程实践经验。
 
 </details>
 
@@ -42,7 +42,7 @@ At HKUST, I led algorithm research on a [smart water network project](https://ch
 
 At Southern University of Science and Technology, I fine-tuned FinBERT to identify environmental and social information in [job postings](https://chengshu228.github.io/projects/esg/). At The Hong Kong Polytechnic University, I studied how [real estate news topics](https://chengshu228.github.io/projects/finance/) related to stock price movements. As a postdoctoral researcher at Fudan University, I graded [pathology image patches](https://chengshu228.github.io/projects/wsi/) by neutrophil density and studied how to [infer molecular structures from mass spectra](https://chengshu228.github.io/index.html#papers/at/spectra).
 
-During my PhD at the University of Chinese Academy of Sciences, I studied [sunspot, spring discharge and earthquake records](https://chengshu228.github.io/index.html#papers/study/thesis) and used convolutional networks to identify phase transitions in [two-dimensional percolation](https://chengshu228.github.io/projects/lattice/). Including my doctoral work, I have over eight years of experience in machine learning research and engineering.
+During my PhD at the University of Chinese Academy of Sciences, I studied [sunspot, spring discharge and earthquake records](https://chengshu228.github.io/index.html#papers/study/thesis) and used convolutional networks to identify phase transitions in [two-dimensional percolation](https://chengshu228.github.io/projects/lattice/). I also used natural language processing to study topics and sentiment in [Chinese public comments](https://chengshu228.github.io/index.html#papers/at/nlp). Including my doctoral work, I have over eight years of experience in machine learning research and engineering.
 
 </details>
 
@@ -139,13 +139,7 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 我还核查了 **252 张图片中的 630 个洗护用品标注框**。按原始场景划分数据后，花洒归位规则在验证集上判对 **16/16**，在测试集上判对 **15/15**。这项结果仅适用于人工标注下的几何规则，从原始图像到归位判断的端到端准确率尚未验证。
 
-## [其他工程项目 · More engineering projects](https://chengshu228.github.io/#projects)
-
-| 项目 · Project | 研发时期 / 阶段 · Period / milestone | 归属 · Affiliation |
-| :--- | :--- | :---: |
-| [**用自然语言处理分析公众评论**<br>Studying public comments with NLP](https://github.com/chengshu228/Computational_Communication_NLP)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/nlp/index.html) | **代码公开 · 2022.07**<br>*Code released · Jul 2022* | `个人项目`<br>`Personal project` |
-
-[全部 5 个工程项目 · All 5 engineering projects](https://chengshu228.github.io/#projects) &nbsp; · &nbsp; [学术成果 · Publications](https://chengshu228.github.io/#papers/publications)
+[全部 4 个工程项目 · All 4 engineering projects](https://chengshu228.github.io/#projects) &nbsp; · &nbsp; [学术成果 · Publications](https://chengshu228.github.io/#papers/publications)
 
 ## [技术文章 · Technical writing](https://chengshu228.github.io/#articles)
 
@@ -487,6 +481,21 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 **代码更新 / Code updates**　2022.07 – 2022.10
 
 [研究详情 / Research details](https://chengshu228.github.io/index.html#papers/study/fault)　·　[断层反演代码 / Fault inversion code](https://github.com/chengshu228/Fault_Inverse_CNN)　·　[地震序列建模代码 / Earthquake sequence code](https://github.com/chengshu228/Earthquake_LSTM)
+
+**用自然语言处理分析公众评论**<br>
+*Analyzing public comments with natural language processing*
+
+**关键词 / Keywords**　`自然语言处理 / Natural language processing` `主题建模 / Topic modeling` `情感分析 / Sentiment analysis` `Jieba` `LDA` `Gensim` `SnowNLP`
+
+- **主题建模**　我用 Jieba 对中文评论分词，再用潜在狄利克雷分配（LDA）提取讨论主题。我用前 **80%** 的语料训练模型，在余下的 **20%** 上比较主题数从 **1 到 9** 时的困惑度。
+- **情感分析与可视化**　我用 SnowNLP 为每条评论计算情感得分，比较全部评论和不同类别评论的情感分布，并公开了提取关键词、绘制词云和展示情感分布的代码。
+
+- **Topic modeling**　I segmented Chinese comments with Jieba and used latent Dirichlet allocation (LDA) to identify discussion topics. I trained models with **one to nine topics** on the first **80%** of the comments and compared their perplexity on the remaining **20%**.
+- **Sentiment analysis and visualization**　I scored each comment with SnowNLP and compared the overall sentiment distribution with those of individual categories. I released code for extracting keywords, generating word clouds and plotting sentiment distributions.
+
+**代码公开 / Code released**　2022.07
+
+[研究详情 / Research details](https://chengshu228.github.io/index.html#papers/study/nlp)　·　[评论分析代码 / Comment analysis code](https://github.com/chengshu228/Computational_Communication_NLP)
 
 **2020.01 – 2020.12**　·　`核心参与人` / Core contributor　·　项目类别 / Category　其他 / Other
 
@@ -883,6 +892,9 @@ The citation follows the December 2021 title page. The degree was awarded in 202
 - [**地震目录 · Earthquake catalogs**](https://github.com/chengshu228/Earthquake_LSTM) · [博士研究 · Doctoral research](https://chengshu228.github.io/index.html#papers/at/fault)<br>
   基于历史地震目录回溯检验 LSTM 的预测表现。<br>
   I tested an LSTM retrospectively using historical earthquake catalogs.
+- [**公众评论分析 · Public comment analysis**](https://github.com/chengshu228/Computational_Communication_NLP) · [国科大博士研究 · Doctoral research at UCAS](https://chengshu228.github.io/index.html#papers/at/nlp)<br>
+  用 LDA 提取中文评论的讨论主题，用 SnowNLP 比较不同类别评论的情感分布。<br>
+  I used LDA to identify topics in Chinese comments and SnowNLP to compare sentiment across categories.
 - [**二维渗流 · 2D percolation**](https://github.com/chengshu228/Percolation_Model_ML) · [研究详情 · Research details](https://chengshu228.github.io/projects/lattice/index.html)<br>
   比较四种卷积网络，并用变分自编码器生成扰动样本，研究渗流临界状态的识别。<br>
   I compared four CNN architectures and used a variational autoencoder to generate perturbed samples for identifying the percolation threshold.
