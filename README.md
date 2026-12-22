@@ -137,32 +137,32 @@ My other projects include analyzing time series, classifying pathology image pat
 
 ## 其他项目 · More projects
 
-- [**客房巡检 · 花洒归位判定**](https://chengshu228.github.io/projects/inspect/) · **2026.10 – 至今**<br>
+- [**客房巡检 · 花洒归位判定**](https://chengshu228.github.io/projects/inspect/) · **研发时期 · 2026.10 – 至今**<br>
   我把手柄与支架的相对位置拆成三项几何检查，分别判断夹角、交点位置和交点到手柄的距离。判定逻辑封装为 ROS 2 服务，用 **31 个支架样本**离线回放。缺少有效标注时，服务返回“未知”。<br>
-  *Guest-room inspection · Shower-head placement · Oct 2026 – Present*<br>
+  *Guest-room inspection · Shower-head placement · Development · Oct 2026 – Present*<br>
   I checked the angle, intersection and distance between a shower handle and its holder. I replayed 31 samples offline and returned “unknown” when annotations were missing.
-- [**复旦大学 · 病理视觉**](https://chengshu228.github.io/projects/wsi/) · **2022.03 – 2023.04**<br>
+- [**复旦大学 · 病理视觉**](https://chengshu228.github.io/projects/wsi/) · **研发时期 · 2022.03 – 2023.04**<br>
   我用迁移学习按中性粒细胞密度对 **5 万余个病理图像块**进行三级分类，图像块分类准确率为 **96%**。<br>
-  *Fudan University · Pathology images · Mar 2022 – Apr 2023*<br>
+  *Fudan University · Pathology images · Development · Mar 2022 – Apr 2023*<br>
   I classified over 50,000 image patches into three neutrophil-density grades with 96% patch-level accuracy.
-- [**南方科技大学 · 招聘文本研究**](https://chengshu228.github.io/projects/esg/) · **2024.04 – 2024.08**<br>
+- [**南方科技大学 · 招聘文本研究**](https://chengshu228.github.io/projects/esg/) · **研发时期 · 2024.04 – 2024.08**<br>
   我参与清洗约 **3 TB** 非结构化招聘文本，结合大语言模型标注与人工复核，微调 FinBERT 区分环境、社会和非 ESG 文本。<br>
-  *SUSTech · Job posting analysis · Apr 2024 – Aug 2024*<br>
+  *SUSTech · Job posting analysis · Development · Apr 2024 – Aug 2024*<br>
   I helped clean around 3 TB of job postings and fine-tuned FinBERT to distinguish environmental, social and non-ESG text.
 
 ### [更多工程项目与研发记录 · Project timeline](https://chengshu228.github.io/#projects)
 
 | 项目 · Project | 研发时期 / 阶段 · Period / milestone |
 | :--- | :--- |
-| [**遥操作引导臂设计**](https://chengshu228.github.io/projects/guide/) <br>Designing a teleoperation arm | **2026.09**<br>方案设计 / Concept design |
-| [**管网泄漏检测方法综述**](https://chengshu228.github.io/projects/leak/) <br>Mapping methods for leak detection | **2026.06**<br>综述附表公开 / Review tables published |
-| [**建立个人学术主页**](https://chengshu228.github.io/projects/page/) <br>Building my academic home on GitHub | **2024.02 – 至今 / Present**<br>研发时期 / Development |
-| [**公开博士论文的 LaTeX 源码**](https://chengshu228.github.io/projects/thesis/) <br>Publishing the source of my dissertation | **2023.06**<br>源码公开 / Source released |
-| [**房地产新闻主题与股价波动**](https://chengshu228.github.io/projects/finance/) <br>Real estate news and stock price movements | **2023.05 – 2024.03**<br>研发时期 / Development |
-| [**从质谱推断分子结构**](https://chengshu228.github.io/projects/spectra/) <br>From mass spectra to molecular structures | **2022.07**<br>模型开发 / Model development |
-| [**龙子祠泉流量预测**](https://chengshu228.github.io/projects/spring/) <br>Forecasting Longzici Spring discharge | **2022.07**<br>代码归档 / Code archived |
-| [**用自然语言处理分析公众评论**](https://chengshu228.github.io/projects/nlp/) <br>Studying public comments with NLP | **2022.07**<br>代码公开 / Code released |
-| [**二维渗流模型与临界状态识别**](https://chengshu228.github.io/projects/lattice/) <br>Phase transitions in 2D percolation | **2020.01 – 2020.12**<br>研发时期 / Development |
+| [**遥操作引导臂设计**](https://chengshu228.github.io/projects/guide/) <br>Designing a teleoperation arm | **方案设计 · 2026.09**<br>*Concept design · Sep 2026* |
+| [**管网泄漏检测方法综述**](https://chengshu228.github.io/projects/leak/) <br>Mapping methods for leak detection | **综述附表公开 · 2026.06**<br>*Review tables published · Jun 2026* |
+| [**建立个人学术主页**](https://chengshu228.github.io/projects/page/) <br>Building my academic home on GitHub | **研发时期 · 2024.02 – 至今**<br>*Development · Feb 2024 – Present* |
+| [**公开博士论文的 LaTeX 源码**](https://chengshu228.github.io/projects/thesis/) <br>Publishing the source of my dissertation | **源码公开 · 2023.06**<br>*Source released · Jun 2023* |
+| [**房地产新闻主题与股价波动**](https://chengshu228.github.io/projects/finance/) <br>Real estate news and stock price movements | **研发时期 · 2023.05 – 2024.03**<br>*Development · May 2023 – Mar 2024* |
+| [**从质谱推断分子结构**](https://chengshu228.github.io/projects/spectra/) <br>From mass spectra to molecular structures | **模型开发 · 2022.07**<br>*Model development · Jul 2022* |
+| [**龙子祠泉流量预测**](https://chengshu228.github.io/projects/spring/) <br>Forecasting Longzici Spring discharge | **代码归档 · 2022.07**<br>*Code archived · Jul 2022* |
+| [**用自然语言处理分析公众评论**](https://chengshu228.github.io/projects/nlp/) <br>Studying public comments with NLP | **代码公开 · 2022.07**<br>*Code released · Jul 2022* |
+| [**二维渗流模型与临界状态识别**<br>Phase transitions in 2D percolation](https://github.com/chengshu228/Percolation_Model_ML)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/lattice/index.html) | **研发时期 · 2020.01 – 2020.12**<br>*Development · Jan 2020 – Dec 2020* |
 
 [研究成果与论文 · Publications](https://chengshu228.github.io/#papers) &nbsp; · &nbsp; [泄漏检测综述附表](https://github.com/chengshu228/Challenges-in-Leak-Detection) &nbsp; · &nbsp; [博士论文源码](https://github.com/chengshu228/phd-thesis)
 
