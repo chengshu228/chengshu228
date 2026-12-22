@@ -14,7 +14,7 @@
 
 我在上海研发服务机器人，博士后经历覆盖香港科技大学、复旦大学等高校。从博士阶段至今，我积累了 8 年以上机器学习研究与工程实践经验。
 
-现在专注具身智能，主要方向是 VLA、WAM 和世界模型。我独立搭建了一套覆盖 50 项操作任务的 [RoboTwin 2.0](https://chengshu228.github.io/projects/robotwin/) 评测环境，部署并比较了 19 个模型的任务成功率、跨场景泛化能力和 GPU 需求。仿真方面，我用 MuJoCo 和 Isaac Lab 验证机械臂操作与人形机器人运动控制策略。落地方面，通过 ROS 2 把视觉算法部署到商用机器人上。
+现在专注具身智能，主要方向是 VLA、WAM 和世界模型。我独立搭建了一套覆盖 50 项操作任务的 [RoboTwin 2.0](https://github.com/chengshu228/robotwin-eval-kit) 评测环境，部署并比较了 19 个模型的任务成功率、跨场景泛化能力和 GPU 需求。仿真方面，我用 MuJoCo 和 Isaac Lab 验证机械臂操作与人形机器人运动控制策略。落地方面，通过 ROS 2 把视觉算法部署到商用机器人上。
 
 <details>
 <summary><strong>更多研究经历 · 香港科技大学与跨领域项目</strong></summary>
@@ -30,7 +30,7 @@
 
 I develop service robots in Shanghai. My postdoctoral research included work at the Hong Kong University of Science and Technology (HKUST) and Fudan University. Since starting my PhD, I’ve gained over eight years of experience in machine learning research and engineering.
 
-I focus on embodied AI, especially vision-language-action (VLA) models, world action models (WAMs) and world models. I independently set up a [RoboTwin 2.0](https://chengshu228.github.io/projects/robotwin/) benchmark covering 50 manipulation tasks. I deployed 19 models and compared their task success rates, generalization across scenes and GPU requirements. I use MuJoCo and Isaac Lab to test robotic arm manipulation and humanoid motion control policies, and ROS 2 to deploy computer vision algorithms on commercial robots.
+I focus on embodied AI, especially vision-language-action (VLA) models, world action models (WAMs) and world models. I independently set up a [RoboTwin 2.0](https://github.com/chengshu228/robotwin-eval-kit) benchmark covering 50 manipulation tasks. I deployed 19 models and compared their task success rates, generalization across scenes and GPU requirements. I use MuJoCo and Isaac Lab to test robotic arm manipulation and humanoid motion control policies, and ROS 2 to deploy computer vision algorithms on commercial robots.
 
 At HKUST, I led algorithm research for a [smart water network project](https://chengshu228.github.io/projects/pipes/) funded by Hong Kong’s Innovation and Technology Fund (ITF) and worked with government agencies and industry partners. I pretrained a leak detection model on hydraulic simulation data and fine-tuned it with a small amount of field data. It achieved an F1 score of 0.94 in field tests at a high-rise residential building. The same principle underlies sim-to-real transfer in robotics.
 
@@ -38,7 +38,7 @@ My other projects include analyzing time series, classifying pathology image pat
 
 </details>
 
-[**RoboTwin 评测方法**](https://chengshu228.github.io/projects/robotwin/)　·　[**G1 机器人舞蹈**](https://chengshu228.github.io/projects/g1/)　·　[**真机挥手实测**](https://chengshu228.github.io/articles/g1-wave/)
+[**RoboTwin 评测方法**](https://github.com/chengshu228/robotwin-eval-kit)　·　[**G1 机器人舞蹈**](https://github.com/chengshu228/g1-motion-lab)　·　[**真机挥手实测**](https://chengshu228.github.io/articles/g1-wave/)
 
 ## [核心技术 · Core technologies](https://chengshu228.github.io/#expertise)
 
@@ -58,10 +58,10 @@ My other projects include analyzing time series, classifying pathology image pat
 <details>
 <summary><strong>Six projects in English</strong></summary>
 
-- [**RoboTwin 2.0**](https://chengshu228.github.io/projects/robotwin/) · *Development · Oct 2026 – Present*<br>
+- [**RoboTwin 2.0**](https://github.com/chengshu228/robotwin-eval-kit) · *Development · Oct 2026 – Present* · [Project details](https://chengshu228.github.io/projects/robotwin/index.html)<br>
   I compared 19 VLA/WAM models across a 50-task suite. A full run covers 1,000 episodes. I reported partial runs and published results separately.<br>
   [GitHub · robotwin-eval-kit](https://github.com/chengshu228/robotwin-eval-kit) uses synthetic episodes to show how missing runs affect success-rate comparisons.
-- [**Unitree G1 robot dance and whole-body control**](https://chengshu228.github.io/projects/g1/) · *Development · Dec 2026 – Present*<br>
+- [**Unitree G1 robot dance and whole-body control**](https://github.com/chengshu228/g1-motion-lab) · *Development · Dec 2026 – Present* · [Project details](https://chengshu228.github.io/projects/g1/index.html)<br>
   I’m developing dance routines for hotel receptions, with a focus on balance as G1 starts, changes steps and stops. One milestone is a [41.2-second six-part dance](https://chengshu228.github.io/assets/g1-six.mp4) in MuJoCo. A single policy controlled all 29 joints. This routine has only been tested in simulation. In the [Whip evaluation](https://chengshu228.github.io/assets/whip.mp4) with threefold mid-motion perturbations, the motion ended stably in 62 of 64 trials in Isaac Lab and 56 of 64 in MuJoCo. In a separate [hardware test](https://chengshu228.github.io/articles/g1-wave/), G1 completed 50 consecutive waves using arm control alone. Its built-in controller maintained balance.<br>
   [GitHub · g1-motion-lab](https://github.com/chengshu228/g1-motion-lab) uses synthetic traces to compare tracking error and end-of-motion fluctuations offline.
 - [**Robot arm manipulation**](https://chengshu228.github.io/projects/arm/) · *Development · Oct 2026 – Present*<br>
@@ -70,14 +70,14 @@ My other projects include analyzing time series, classifying pathology image pat
   I used camera calibration, body orientation and dwell time to distinguish visitors waiting for help from people walking past.
 - [**Smart water networks**](https://chengshu228.github.io/projects/pipes/) · *Development · Sep 2024 – Dec 2025*<br>
   A leak detector pretrained on hydraulic simulations and fine-tuned on field data achieved an F1 score of 0.94 in a high-rise residential building.
-- [**Fault inversion and seismic catalogs**](https://chengshu228.github.io/projects/fault/) · *Code updates · Jul 2022 – Oct 2022*<br>
+- [**Fault inversion**](https://github.com/chengshu228/Fault_Inverse_CNN) and [**seismic catalogs**](https://github.com/chengshu228/Earthquake_LSTM) · *Code updates · Jul 2022 – Oct 2022* · [Project details](https://chengshu228.github.io/projects/fault/index.html)<br>
   I used CNNs to infer fault parameters from station displacements and LSTMs to model historical earthquake sequences.
 
 </details>
 
-### [RoboTwin 2.0 · 双臂操作策略评测](https://chengshu228.github.io/projects/robotwin/)
+### [RoboTwin 2.0 · 双臂操作策略评测](https://github.com/chengshu228/robotwin-eval-kit)
 
-**研发时期 · 2026.10 – 至今**
+**研发时期 · 2026.10 – 至今**　·　[项目详情](https://chengshu228.github.io/projects/robotwin/index.html)
 
 我对比了 **19 个 VLA/WAM 模型**的任务成功率、跨场景表现和 GPU 需求，整理成选型报告。候选模型包括 π0.5、VLAct、OpenWAM、SmolVLA、FastWAM、Efficient-WAM 和 Zero-WAM。
 
@@ -85,9 +85,9 @@ My other projects include analyzing time series, classifying pathology image pat
 
 [**GitHub · robotwin-eval-kit**](https://github.com/chengshu228/robotwin-eval-kit)　用合成数据演示缺失回合如何影响成功率比较。
 
-### [宇树 G1 机器人舞蹈与全身运动控制](https://chengshu228.github.io/projects/g1/)
+### [宇树 G1 机器人舞蹈与全身运动控制](https://github.com/chengshu228/g1-motion-lab)
 
-**研发时期 · 2026.12 – 至今**
+**研发时期 · 2026.12 – 至今**　·　[项目详情](https://chengshu228.github.io/projects/g1/index.html)
 
 我正在为酒店迎宾表演开发 G1 的舞蹈动作。我把单目视频中的人体动作映射到机器人的 **29 个关节**，用强化学习训练跟踪策略，重点解决起舞、转身换步和收势时的平衡问题。
 
@@ -129,9 +129,9 @@ My other projects include analyzing time series, classifying pathology image pat
 
 我用水力仿真数据预训练 1D-CNN，再用少量现场标注数据微调。高层住宅现场测试中，泄漏检测 **F1 达到 0.94**。在另一组[关阀实验](https://chengshu228.github.io/papers/fusion/)中，仅用压力信号的 F1 为 0.9851，加入流量信号后升至 0.9924。这个差值可以帮助判断增设流量传感器是否值得。
 
-### [断层反演与地震序列建模](https://chengshu228.github.io/projects/fault/)
+### [断层反演](https://github.com/chengshu228/Fault_Inverse_CNN)与[地震序列建模](https://github.com/chengshu228/Earthquake_LSTM)
 
-**代码更新 · 2022.07 – 2022.10**
+**代码更新 · 2022.07 – 2022.10**　·　[项目详情](https://chengshu228.github.io/projects/fault/index.html)
 
 我用[卷积神经网络](https://github.com/chengshu228/Fault_Inverse_CNN)研究测站位移与断层参数之间的关系，并用 [LSTM](https://github.com/chengshu228/Earthquake_LSTM) 分析南加州、日本和川滇地区的历史地震序列。
 
@@ -155,13 +155,13 @@ My other projects include analyzing time series, classifying pathology image pat
 | 项目 · Project | 研发时期 / 阶段 · Period / milestone |
 | :--- | :--- |
 | [**遥操作引导臂设计**](https://chengshu228.github.io/projects/guide/) <br>Designing a teleoperation arm | **方案设计 · 2026.09**<br>*Concept design · Sep 2026* |
-| [**管网泄漏检测方法综述**](https://chengshu228.github.io/projects/leak/) <br>Mapping methods for leak detection | **综述附表公开 · 2026.06**<br>*Review tables published · Jun 2026* |
-| [**建立个人学术主页**](https://chengshu228.github.io/projects/page/) <br>Building my academic home on GitHub | **研发时期 · 2024.02 – 至今**<br>*Development · Feb 2024 – Present* |
-| [**公开博士论文的 LaTeX 源码**](https://chengshu228.github.io/projects/thesis/) <br>Publishing the source of my dissertation | **源码公开 · 2023.06**<br>*Source released · Jun 2023* |
+| [**管网泄漏检测方法综述 · 附表**<br>Leak detection review · Supplementary tables](https://github.com/chengshu228/Challenges-in-Leak-Detection)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/leak/index.html) | **综述附表公开 · 2026.06**<br>*Review tables published · Jun 2026* |
+| [**建立个人学术主页**<br>Building my academic home on GitHub](https://github.com/chengshu228/chengshu228.github.io)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/page/index.html) | **研发时期 · 2024.02 – 至今**<br>*Development · Feb 2024 – Present* |
+| [**公开博士论文的 LaTeX 源码**<br>Publishing the source of my dissertation](https://github.com/chengshu228/phd-thesis)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/thesis/index.html) | **源码公开 · 2023.06**<br>*Source released · Jun 2023* |
 | [**房地产新闻主题与股价波动**](https://chengshu228.github.io/projects/finance/) <br>Real estate news and stock price movements | **研发时期 · 2023.05 – 2024.03**<br>*Development · May 2023 – Mar 2024* |
-| [**从质谱推断分子结构**](https://chengshu228.github.io/projects/spectra/) <br>From mass spectra to molecular structures | **模型开发 · 2022.07**<br>*Model development · Jul 2022* |
-| [**龙子祠泉流量预测**](https://chengshu228.github.io/projects/spring/) <br>Forecasting Longzici Spring discharge | **代码归档 · 2022.07**<br>*Code archived · Jul 2022* |
-| [**用自然语言处理分析公众评论**](https://chengshu228.github.io/projects/nlp/) <br>Studying public comments with NLP | **代码公开 · 2022.07**<br>*Code released · Jul 2022* |
+| [**从质谱推断分子结构**<br>From mass spectra to molecular structures](https://github.com/chengshu228/MassSpectra)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/spectra/index.html)<br>[Transformer](https://github.com/chengshu228/MassSpectra/tree/transformer) · [Seq2Seq](https://github.com/chengshu228/MassSpectra/tree/seq2seq) | **模型开发 · 2022.07**<br>*Model development · Jul 2022* |
+| [**龙子祠泉流量预测**<br>Forecasting Longzici Spring discharge](https://github.com/chengshu228/Spring_LSTM)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/spring/index.html) | **代码归档 · 2022.07**<br>*Code archived · Jul 2022* |
+| [**用自然语言处理分析公众评论**<br>Studying public comments with NLP](https://github.com/chengshu228/Computational_Communication_NLP)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/nlp/index.html) | **代码公开 · 2022.07**<br>*Code released · Jul 2022* |
 | [**二维渗流模型与临界状态识别**<br>Phase transitions in 2D percolation](https://github.com/chengshu228/Percolation_Model_ML)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/lattice/index.html) | **研发时期 · 2020.01 – 2020.12**<br>*Development · Jan 2020 – Dec 2020* |
 
 [研究成果与论文 · Publications](https://chengshu228.github.io/#papers) &nbsp; · &nbsp; [泄漏检测综述附表](https://github.com/chengshu228/Challenges-in-Leak-Detection) &nbsp; · &nbsp; [博士论文源码](https://github.com/chengshu228/phd-thesis)
@@ -422,7 +422,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
     <td valign="top" width="76%">
       <strong>2026</strong> · 共同第一作者 / Co-first author<br>
       <a href="https://chengshu228.github.io/papers/percolation/"><strong>二维渗流模型与临界状态识别</strong><br>Machine Learning Percolation Model</a><br>
-      <a href="https://arxiv.org/abs/2101.08928">2021 年预印本 / 2021 preprint</a>
+      <a href="https://arxiv.org/abs/2101.08928"><strong>预印本 / Preprint (2021)</strong></a> &nbsp; · &nbsp; <a href="https://github.com/chengshu228/Percolation_Model_ML"><strong>GitHub</strong></a>
     </td>
     <td align="right" valign="top">
       <code>在审</code><br>
@@ -510,24 +510,28 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 
 ### 博士论文 · Doctoral dissertation
 
-[《基于机器学习的时间序列分析：以太阳黑子、泉流量和地震预报为例》](https://chengshu228.github.io/projects/thesis/)<br>
-*Time series analysis based on machine learning: The cases of sunspot, spring discharge and earthquake prediction*
+[《基于机器学习的时间序列分析：以太阳黑子、泉流量和地震预报为例》](https://github.com/chengshu228/phd-thesis)<br>
+[*Time series analysis based on machine learning: The cases of sunspot, spring discharge and earthquake prediction*](https://github.com/chengshu228/phd-thesis)
 
 预测太阳活动、泉流量和地震活动，分别需要多长的观测历史？我在博士论文中比较了不同观测窗口和预测时长下的模型表现。
 
 How much historical data do we need to forecast solar activity, spring discharge and seismic activity? I compared model performance across different observation windows and forecast horizons.
 
-[博士论文 LaTeX 源码 · Dissertation source](https://github.com/chengshu228/phd-thesis)
+[博士论文 LaTeX 源码 · Dissertation source](https://github.com/chengshu228/phd-thesis)　·　[论文详情 · Dissertation details](https://chengshu228.github.io/projects/thesis/index.html)
 
 ### 研究代码 · Research code
 
-- [**太阳活动 · Solar activity**](https://github.com/chengshu228/Sunspot_ANN)　分析 300 多年的太阳黑子观测数据，按 13 个纬度带重建蝴蝶图。<br>
+- [**太阳活动 · Solar activity**](https://github.com/chengshu228/Sunspot_ANN) · [论文详情 · Paper details](https://chengshu228.github.io/papers/sun/)<br>
+  分析 300 多年的太阳黑子观测数据，按 13 个纬度带重建蝴蝶图。<br>
   I used over 300 years of sunspot observations to reconstruct the solar butterfly diagram across 13 latitude bands.
-- [**泉流量预测 · Spring discharge forecasting**](https://github.com/chengshu228/Spring_LSTM)　利用 32 年降水和泉流量记录，比较多层感知机、LSTM 和支持向量回归。<br>
+- [**泉流量预测 · Spring discharge forecasting**](https://github.com/chengshu228/Spring_LSTM) · [项目详情 · Project details](https://chengshu228.github.io/projects/spring/index.html)<br>
+  利用 32 年降水和泉流量记录，比较多层感知机、LSTM 和支持向量回归。<br>
   I used 32 years of rainfall and discharge records to compare a multilayer perceptron, an LSTM and support vector regression.
-- [**地震目录 · Earthquake catalogs**](https://github.com/chengshu228/Earthquake_LSTM)　基于历史地震目录回溯检验 LSTM 的预测表现。<br>
+- [**地震目录 · Earthquake catalogs**](https://github.com/chengshu228/Earthquake_LSTM) · [项目详情 · Project details](https://chengshu228.github.io/projects/fault/index.html)<br>
+  基于历史地震目录回溯检验 LSTM 的预测表现。<br>
   I tested an LSTM retrospectively using historical earthquake catalogs.
-- [**二维渗流 · 2D percolation**](https://github.com/chengshu228/Percolation_Model_ML)　比较四种卷积网络，并用变分自编码器生成扰动样本，研究渗流临界状态的识别。<br>
+- [**二维渗流 · 2D percolation**](https://github.com/chengshu228/Percolation_Model_ML) · [项目详情 · Project details](https://chengshu228.github.io/projects/lattice/index.html)<br>
+  比较四种卷积网络，并用变分自编码器生成扰动样本，研究渗流临界状态的识别。<br>
   I compared four CNN architectures and used a variational autoencoder to generate perturbed samples for identifying the percolation threshold.
 
 ---
