@@ -146,10 +146,9 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 | [**GitHub 个人网站维护**<br>Maintaining my personal website on GitHub](https://github.com/chengshu228/chengshu228.github.io)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/page/index.html) | **研发时期 · 2024.02 – 至今**<br>*Development · Feb 2024 – Present* | `个人项目`<br>`Personal project` |
 | [**从质谱推断分子结构**<br>From mass spectra to molecular structures](https://github.com/chengshu228/MassSpectra)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/spectra/index.html)<br>[Transformer](https://github.com/chengshu228/MassSpectra/tree/transformer) · [Seq2Seq](https://github.com/chengshu228/MassSpectra/tree/seq2seq) | **模型开发 · 2022.07**<br>*Model development · Jul 2022* | `个人项目`<br>`Personal project` |
 | [**断层反演**](https://github.com/chengshu228/Fault_Inverse_CNN)与[**地震序列建模**](https://github.com/chengshu228/Earthquake_LSTM)<br>[Fault inversion](https://github.com/chengshu228/Fault_Inverse_CNN) and [earthquake sequence modeling](https://github.com/chengshu228/Earthquake_LSTM)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/fault/index.html) | **代码更新 · 2022.07 – 2022.10**<br>*Code updates · Jul 2022 – Oct 2022* | `个人项目`<br>`Personal project` |
-| [**龙子祠泉流量预测**<br>Forecasting Longzici Spring discharge](https://github.com/chengshu228/Spring_LSTM)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/spring/index.html) | **代码归档 · 2022.07**<br>*Code archived · Jul 2022* | `个人项目`<br>`Personal project` |
 | [**用自然语言处理分析公众评论**<br>Studying public comments with NLP](https://github.com/chengshu228/Computational_Communication_NLP)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/nlp/index.html) | **代码公开 · 2022.07**<br>*Code released · Jul 2022* | `个人项目`<br>`Personal project` |
 
-[全部 9 个工程项目 · All 9 engineering projects](https://chengshu228.github.io/#projects) &nbsp; · &nbsp; [学术成果 · Publications](https://chengshu228.github.io/#papers/publications)
+[全部 8 个工程项目 · All 8 engineering projects](https://chengshu228.github.io/#projects) &nbsp; · &nbsp; [学术成果 · Publications](https://chengshu228.github.io/#papers/publications)
 
 ## [技术文章 · Technical writing](https://chengshu228.github.io/#articles)
 
@@ -448,15 +447,17 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 **博士论文 · 自然时间序列的机器学习建模**<br>
 *Doctoral dissertation · Machine learning for natural time series*
 
-**关键词 / Keywords**　`自然时间序列 / Natural time series` `太阳黑子 / Sunspots` `泉流量预测 / Spring discharge forecasting` `地震预报 / Earthquake prediction` `LSTM`
+**关键词 / Keywords**　`自然时间序列 / Natural time series` `太阳黑子 / Sunspots` `龙子祠泉 / Longzici Spring` `泉流量预测 / Spring discharge forecasting` `地震预报 / Earthquake prediction` `LSTM`
 
-- **时间序列预测**　博士期间，我以**太阳黑子、泉流量和地震目录**为例，比较不同长度的观测记录对预测结果的影响。在龙子祠泉，仅用上一个月的流量就能较好地预测下一个月的流量。南加州地震目录的回溯检验则显示，部分模型在训练集上误差很小，在测试集上却出现明显偏差。
+- **时间序列预测**　博士期间，我以**太阳黑子、泉流量和地震目录**为例，比较不同长度的观测记录对预测结果的影响。南加州地震目录的回溯检验则显示，部分模型在训练集上误差很小，在测试集上却出现明显偏差。
+- [**龙子祠泉流量预测**](https://chengshu228.github.io/index.html#papers/study/thesis/spring)　我用龙子祠泉 **32 年的降水和流量记录**，比较不同长度的历史数据对次月流量预测的影响。仅用前一个月的流量就能较好地预测下一个月。在归一化数据上，多层感知机（MLP）、长短期记忆网络（LSTM）和支持向量回归（SVR）的均方根误差分别为 **0.0318、0.0329 和 0.1991**。
 - **论文与源码**　博士论文题名页署期为 **2021 年 12 月**，我于 2022 年获博士学位。**2023 年 6 月**，我公开了论文的 LaTeX 源码，包含研究方法、实验分析与图表。
 
-- **Time-series forecasting**　During my PhD, I studied how much historical data models needed to forecast **sunspot activity, spring discharge and earthquakes**. At Longzici Spring, one month of discharge data was enough for a useful forecast of the following month. In retrospective tests on Southern California earthquake records, some models showed much larger errors on held-out data than on the training set.
+- **Time-series forecasting**　During my PhD, I studied how much historical data models needed to forecast **sunspot activity, spring discharge and earthquakes**. In retrospective tests on Southern California earthquake records, some models showed much larger errors on held-out data than on the training set.
+- [**Forecasting discharge at Longzici Spring**](https://chengshu228.github.io/index.html#papers/study/thesis/spring)　I used **32 years of rainfall and discharge records** at Longzici Spring to test how much history was needed to forecast the next month’s discharge. The previous month’s discharge alone gave a good forecast. On normalized data, root mean squared error was **0.0318 for the MLP, 0.0329 for the LSTM and 0.1991 for support vector regression**.
 - **Dissertation and source**　My dissertation is dated **December 2021**. I received my PhD in 2022 and released the **LaTeX source in June 2023**, including the methods, experimental analyses and figures.
 
-[论文详情与引用 / Dissertation and citation](https://chengshu228.github.io/index.html#papers/study/thesis)　·　[博士论文 LaTeX 源码 / Dissertation LaTeX source](https://github.com/chengshu228/phd-thesis)
+[论文详情与引用 / Dissertation and citation](https://chengshu228.github.io/index.html#papers/study/thesis)　·　[博士论文 LaTeX 源码 / Dissertation LaTeX source](https://github.com/chengshu228/phd-thesis)　·　[龙子祠泉论文 / Longzici Spring paper](https://chengshu228.github.io/papers/karst/)　·　[泉流量预测代码 / Forecasting code](https://github.com/chengshu228/Spring_LSTM)
 
 **2020.01 – 2020.12**　·　`核心参与人` / Core contributor　·　项目类别 / Category　其他 / Other
 
@@ -819,7 +820,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 [《基于机器学习的时间序列分析：以太阳黑子、泉流量和地震预报为例》](https://github.com/chengshu228/phd-thesis)<br>
 [*Time series analysis based on machine learning: The cases of sunspot, spring discharge and earthquake prediction*](https://github.com/chengshu228/phd-thesis)
 
-**关键词 / Keywords**　`自然时间序列 / Natural time series` `太阳黑子 / Sunspots` `泉流量预测 / Spring discharge forecasting` `地震预报 / Earthquake prediction` `LSTM`
+**关键词 / Keywords**　`自然时间序列 / Natural time series` `太阳黑子 / Sunspots` `龙子祠泉 / Longzici Spring` `泉流量预测 / Spring discharge forecasting` `地震预报 / Earthquake prediction` `LSTM`
 
 太阳黑子实验中，LSTM 与一维卷积组合的预测表现略优于单一模型。龙子祠泉实验中，仅使用前一个月的流量就能较好地预测下一个月。南加州地震实验则暴露出过拟合，部分模型在训练集上误差很小，在测试集上误差却明显增大。
 
@@ -841,9 +842,9 @@ The citation follows the December 2021 title page. The degree was awarded in 202
 - [**太阳活动 · Solar activity**](https://github.com/chengshu228/Sunspot_ANN) · [论文详情 · Paper details](https://chengshu228.github.io/papers/sun/)<br>
   分析 300 多年的太阳黑子观测数据，按 13 个纬度带重建蝴蝶图。<br>
   I used over 300 years of sunspot observations to reconstruct the solar butterfly diagram across 13 latitude bands.
-- [**泉流量预测 · Spring discharge forecasting**](https://github.com/chengshu228/Spring_LSTM) · [项目详情 · Project details](https://chengshu228.github.io/projects/spring/index.html)<br>
-  利用 32 年降水和泉流量记录，比较多层感知机、LSTM 和支持向量回归。<br>
-  I used 32 years of rainfall and discharge records to compare a multilayer perceptron, an LSTM and support vector regression.
+- [**泉流量预测 · Spring discharge forecasting**](https://github.com/chengshu228/Spring_LSTM) · [博士论文研究案例 · Dissertation case study](https://chengshu228.github.io/index.html#papers/study/thesis/spring) · [论文与引用 · Paper and citation](https://chengshu228.github.io/papers/karst/)<br>
+  国科大博士论文中的龙子祠泉流量预测案例，研究代码于 2022 年 7 月归档。<br>
+  I archived the code for the Longzici Spring case study from my UCAS dissertation in July 2022.
 - [**地震目录 · Earthquake catalogs**](https://github.com/chengshu228/Earthquake_LSTM) · [项目详情 · Project details](https://chengshu228.github.io/projects/fault/index.html)<br>
   基于历史地震目录回溯检验 LSTM 的预测表现。<br>
   I tested an LSTM retrospectively using historical earthquake catalogs.
