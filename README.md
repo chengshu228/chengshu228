@@ -70,7 +70,7 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
   **Algorithm Engineer · Motion retargeting and whole-body control** · `Isaac Lab` `PPO` `MuJoCo` `ONNX`<br>
   I’m choreographing dances for our reception robot. I use the Unitree G1 to study balance at the start, between steps and at the end of a routine. In one MuJoCo experiment, a single policy controlled all 29 joints through a [41.2-second six-part dance](https://chengshu228.github.io/assets/g1-six.mp4). This routine has only been tested in simulation. In the [Whip evaluation](https://chengshu228.github.io/assets/whip.mp4) with threefold mid-motion perturbations, the motion ended stably in 62 of 64 trials in Isaac Lab and 56 of 64 in MuJoCo. In a separate [hardware test](https://chengshu228.github.io/articles/g1-wave/), G1 completed 50 consecutive waves using arm control alone. Its built-in controller maintained balance.<br>
   [GitHub · g1-motion-lab](https://github.com/chengshu228/g1-motion-lab) uses synthetic traces to compare tracking error and end-of-motion fluctuations offline.
-- [**Room inspection robot · Single-arm litter pickup and disposal**](https://chengshu228.github.io/projects/arm/) · `Zhonglu` · *Development · Oct 2026 – Present*<br>
+- [**Room inspection robot · Litter detection and localization, single-arm pickup and disposal**](https://chengshu228.github.io/projects/arm/) · `Zhonglu` · *Development · Oct 2026 – Present*<br>
   **Algorithm Engineer · Litter detection, localization, policy selection and single-arm grasping** · `RoboTwin 2.0` `VLA/WAM` `MuJoCo` `π0.5` `GR00T`<br>
   I work on identifying and locating litter in guest-room images and using cleanup instructions to guide a single-arm grasp. I tested **19 VLA and WAM models** on the RoboTwin tasks each supported. I [compared the 12 models with complete runs](https://chengshu228.github.io/articles/robotwin/) under identical conditions and recommended policies and GPU configurations.<br>
   To check the actual pickup sequence, I integrated **π0.5 and GR00T** into the same MuJoCo scene. I compared two camera views with simulated object motion during each grasp, transfer and release. I delivered the code, scene settings and instructions. Testing in real rooms is ongoing, and hardware pickup success rates have yet to be measured.
@@ -108,7 +108,7 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 [**GitHub · g1-motion-lab**](https://github.com/chengshu228/g1-motion-lab)　用合成轨迹离线比较全程跟踪误差与动作收尾时的波动。
 
-### [查房机器人 · 单臂垃圾拾取与投放](https://chengshu228.github.io/projects/arm/)
+### [查房机器人｜垃圾识别与定位、单臂拾取与投放](https://chengshu228.github.io/projects/arm/)
 
 `中露科技`　·　**研发时期 · 2026.10 – 至今**<br>
 **算法工程师 · 垃圾识别与定位、模型选型及单臂抓取** · `RoboTwin 2.0` `VLA/WAM` `MuJoCo` `π0.5` `GR00T`
