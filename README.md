@@ -172,7 +172,7 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 | [**用自然语言处理分析公众评论**<br>Studying public comments with NLP](https://github.com/chengshu228/Computational_Communication_NLP)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/nlp/index.html) | **代码公开 · 2022.07**<br>*Code released · Jul 2022* | `个人项目`<br>`Personal project` |
 | [**二维渗流模型与临界状态识别**<br>Phase transitions in 2D percolation](https://github.com/chengshu228/Percolation_Model_ML)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/lattice/index.html) | **研发时期 · 2020.01 – 2020.12**<br>*Development · Jan 2020 – Dec 2020* | `中国科学院大学`<br>`UCAS` |
 
-[研究成果与论文 · Publications](https://chengshu228.github.io/#papers) &nbsp; · &nbsp; [泄漏检测综述附表](https://github.com/chengshu228/Challenges-in-Leak-Detection) &nbsp; · &nbsp; [博士论文源码](https://github.com/chengshu228/phd-thesis)
+[学术成果 · Publications](https://chengshu228.github.io/#papers/publications) &nbsp; · &nbsp; [泄漏检测综述附表](https://github.com/chengshu228/Challenges-in-Leak-Detection) &nbsp; · &nbsp; [博士论文源码](https://github.com/chengshu228/phd-thesis)
 
 ## [工作与合作 · Work &amp; research](https://chengshu228.github.io/#experience/job)
 
@@ -245,8 +245,8 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
   </tr>
   <tr>
     <td colspan="2">
-      参与清洗和标注约 3 TB 的招聘文本，微调 FinBERT 进行 ESG 分类。<br>
-      I helped clean and label about 3 TB of job postings and fine-tuned FinBERT for ESG classification.
+      参与清洗约 3 TB 原始招聘文本，以大语言模型辅助标注训练样本，微调 FinBERT 进行 ESG 分类。<br>
+      I helped clean about 3 TB of raw job postings, used an LLM to help label training examples and fine-tuned FinBERT for ESG classification.
     </td>
   </tr>
   <tr>
@@ -368,9 +368,94 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 ## [学术研究 · Research](https://chengshu228.github.io/#papers)
 
+[科研经历 · Research Projects](#科研经历--research-projects)　 /　 [学术成果 · Publications](#学术成果--publications)
+
 我在云南大学学习计量经济学与多因素分析。博士期间，我师从石耀霖院士，研究多尺度时间序列，参与了两项国家自然科学基金联合项目。后来，我把机器学习方法用于高层建筑供水管网的泄漏检测。
 
 At Yunnan University, I studied econometrics and multivariable analysis. During my PhD, I studied multiscale time series under Prof. Yaolin Shi and contributed to two joint projects funded by the National Natural Science Foundation of China. I later applied machine learning to detect leaks in high-rise water systems.
+
+### [科研经历 · Research Projects](https://chengshu228.github.io/#papers)
+
+#### 香港科技大学 · The Hong Kong University of Science and Technology
+
+**2024.09 – 2025.12**　·　`子课题负责人` / Subproject lead　·　项目类别 / Category　其他 / Other
+
+**AI for Science 与多模态融合的智能泄漏检测**<br>
+*AI for Science and multimodal learning for leak detection*
+
+- **仿真到现场**　在香港创新及科技基金（ITF）资助的智能管网项目中，我用水力学数值模拟构建数据集，预训练一维卷积神经网络（1D-CNN），再用少量现场标注数据微调。高层住宅现场测试中，泄漏检测 **F1 达到 0.94**。
+- **多模态融合**　我构建多模态卷积神经网络（MCNN），提取并融合压力、振动和流量信号的特征。通过比较不同传感器组合的检测性能和部署成本，评估增加传感器的价值。
+- **物理信息深度学习**　我研究如何把水力学约束引入深度神经网络，探索用混合模型检测管网异常、定位故障并量化泄漏程度。
+
+- **Sim-to-real transfer**　For a smart water network project funded by Hong Kong’s Innovation and Technology Fund (ITF), I built a dataset from hydraulic simulations, pretrained a 1D convolutional neural network (1D-CNN) and fine-tuned it on a small set of labeled field data. Leak detection achieved **an F1 score of 0.94** in a high-rise residential building.
+- **Sensor fusion**　I built a multimodal convolutional neural network (MCNN) to extract and fuse features from pressure, vibration and flow signals. I compared detection performance and deployment costs across sensor combinations to assess the value of additional sensors.
+- **Physics-informed deep learning**　I explored how to incorporate hydraulic constraints into deep neural networks to detect anomalies, locate faults and estimate leak severity.
+
+[项目详情 / Project details](https://chengshu228.github.io/projects/pipes/)　·　[迁移学习研究 / Transfer learning](https://chengshu228.github.io/papers/transfer/)　·　[多模态研究 / Multimodal sensing](https://chengshu228.github.io/papers/fusion/)　·　[物理约束研究 / Physics-informed modeling](https://chengshu228.github.io/papers/iahr-br/)
+
+#### 南方科技大学 · Southern University of Science and Technology
+
+**2024.04 – 2024.08**　·　`参与人` / Contributor　·　项目类别 / Category　其他 / Other
+
+**基于大语言模型与 FinBERT 的招聘文本 ESG 信息识别与分类**<br>
+*Identifying and classifying ESG information in job postings with LLMs and FinBERT*
+
+- **语料与标注**　我参与清洗**约 3 TB** 的非结构化招聘文本，设计提示词，把大语言模型接入自动标注流程，再通过人工复核构建训练集。
+- **文本分类**　我微调金融领域预训练语言模型 FinBERT，自动将文本分为环境、社会和非 ESG 三类。
+
+- **Corpus and annotation**　I helped clean **about 3 TB** of unstructured job postings and designed prompts for large language models (LLMs) to label training examples automatically. We manually reviewed the labels to build the training set.
+- **Text classification**　I fine-tuned FinBERT, a language model pretrained on financial text, to classify passages as environmental, social or non-ESG.
+
+[项目详情 / Project details](https://chengshu228.github.io/projects/esg/)
+
+#### 香港理工大学 · The Hong Kong Polytechnic University
+
+**2023.05 – 2024.03**　·　`核心参与人` / Core contributor　·　项目类别 / Category　独立研究项目 / Independent research project
+
+**基于自然语言处理与深度学习的金融文本分析及多因子预测**<br>
+*Financial text analysis and multifactor forecasting with NLP and deep learning*
+
+- **多源数据融合**　我用主题建模提取房地产市场新闻的语义特征，按时间与结构化金融数据对齐，将新闻主题和市场时间序列纳入同一模型。
+- **多因子预测**　我构建、训练并评估基于长短期记忆网络（LSTM）的多因子预测模型，分析新闻主题变化与股价波动之间的动态关联。
+
+- **Combining text and time series**　I used topic modeling to extract semantic features from real estate news. I aligned these features with structured financial time series by date and modeled both sources together.
+- **Multifactor forecasting**　I built, trained and evaluated a multifactor forecasting model using a long short-term memory network (LSTM) to study how changes in news topics tracked stock price movements over time.
+
+[项目详情 / Project details](https://chengshu228.github.io/projects/finance/)
+
+#### 复旦大学 · Fudan University
+
+**2022.03 – 2023.04**　·　`参与人` / Contributor　·　项目类别 / Category　国家级项目 / National research project
+
+**基于迁移学习的全视野病理切片（WSI）图像块分类**<br>
+*Transfer learning for classifying patches from whole-slide pathology images*
+
+- **视觉特征与迁移学习**　我负责全视野病理切片的图像预处理与视觉特征提取，使用迁移学习训练分类模型并评估性能。
+- **图像块自动分级**　我以中性粒细胞密度为依据，将 **5 万余个病理图像块**分为三个等级，图像块三级分类准确率达到 **96%**。
+
+- **Visual features and transfer learning**　I preprocessed whole-slide images (WSIs), extracted visual features, trained a classifier using transfer learning and evaluated its performance.
+- **Patch-level grading**　I graded **more than 50,000 pathology image patches** into three levels based on neutrophil density. The model achieved **96% accuracy** on this three-class, patch-level task.
+
+[项目详情 / Project details](https://chengshu228.github.io/projects/wsi/)
+
+#### 中国科学院大学 · University of Chinese Academy of Sciences
+
+**2020.01 – 2020.12**　·　`核心参与人` / Core contributor　·　项目类别 / Category　其他 / Other
+
+**基于生成式模型与深度学习的复杂物理系统研究**<br>
+*Studying complex physical systems with generative models and deep learning*
+
+- **空间结构表征**　我参与蒙特卡洛模拟，构建二维渗流数据集，设计并比较 **4 种 CNN 架构**，研究如何从空间结构中提取特征、预测物理参数并识别临界状态。
+- **生成式模型与鲁棒性**　我构建变分自编码器（VAE）和卷积变分自编码器（cVAE），生成新的渗流结构和扰动样本，评估模型的抗噪性、泛化能力与外推性能。
+- **无监督学习**　我结合主成分分析（PCA）与 K-means 聚类，研究如何在没有标签的情况下提取特征、识别相变临界点。相关论文《Machine Learning Percolation Model》于 2021 年以预印本形式在 arXiv 公开。
+
+- **Spatial representations**　I helped build a two-dimensional percolation dataset using Monte Carlo simulations. I designed and compared **four CNN architectures** for spatial feature extraction, physical parameter prediction and critical-state detection.
+- **Generative models and robustness**　I built a variational autoencoder (VAE) and a convolutional variational autoencoder (cVAE) to generate new percolation configurations and perturbed samples. I evaluated noise robustness, generalization and extrapolation.
+- **Unsupervised learning**　I used principal component analysis (PCA) and K-means clustering to explore whether unlabeled data could reveal useful features and the phase transition point. We posted “Machine Learning Percolation Model” as an arXiv preprint in 2021.
+
+[项目详情 / Project details](https://chengshu228.github.io/projects/lattice/)　·　[预印本 / Preprint](https://arxiv.org/abs/2101.08928)　·　[GitHub](https://github.com/chengshu228/Percolation_Model_ML)
+
+### [学术成果 · Publications](https://chengshu228.github.io/#papers/publications)
 
 <table>
   <tr>
@@ -697,7 +782,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
   </tr>
 </table>
 
-### 博士论文 · Doctoral dissertation
+#### 博士论文 · Doctoral dissertation
 
 [《基于机器学习的时间序列分析：以太阳黑子、泉流量和地震预报为例》](https://github.com/chengshu228/phd-thesis)<br>
 [*Time series analysis based on machine learning: The cases of sunspot, spring discharge and earthquake prediction*](https://github.com/chengshu228/phd-thesis)
@@ -717,7 +802,7 @@ The citation follows the December 2021 title page. The degree was awarded in 202
         <a href="https://chengshu228.github.io/projects/thesis/index.html">复制 APA 或 BibTeX · Copy APA or BibTeX</a>
       </details>
 
-### 研究代码 · Research code
+#### 研究代码 · Research code
 
 - [**太阳活动 · Solar activity**](https://github.com/chengshu228/Sunspot_ANN) · [论文详情 · Paper details](https://chengshu228.github.io/papers/sun/)<br>
   分析 300 多年的太阳黑子观测数据，按 13 个纬度带重建蝴蝶图。<br>
