@@ -46,7 +46,7 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 </details>
 
-[**RoboTwin 评测方法**](https://github.com/chengshu228/robotwin-eval-kit)　·　[**迎宾机器人舞蹈试验**](https://chengshu228.github.io/projects/g1/)　·　[**真机挥手实测**](https://chengshu228.github.io/articles/g1-wave/)
+[**RoboTwin 评测方法**](https://chengshu228.github.io/articles/robotwin/)　·　[**迎宾机器人舞蹈试验**](https://chengshu228.github.io/projects/g1/)　·　[**真机挥手实测**](https://chengshu228.github.io/articles/g1-wave/)
 
 ## [核心技术 · Core technologies](https://chengshu228.github.io/#expertise)
 
@@ -66,9 +66,6 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 <details>
 <summary><strong>Six projects in English</strong></summary>
 
-- [**RoboTwin 2.0**](https://github.com/chengshu228/robotwin-eval-kit) · `Zhonglu` · *Development · Oct 2026 – Present* · [Project details](https://chengshu228.github.io/projects/robotwin/index.html)<br>
-  I compared 19 VLA/WAM models across a 50-task suite. A full run covers 1,000 episodes. I reported partial runs and published results separately.<br>
-  [GitHub · robotwin-eval-kit](https://github.com/chengshu228/robotwin-eval-kit) uses synthetic episodes to show how missing runs affect success-rate comparisons.
 - [**Reception robot · Dance and balance · Unitree G1**](https://github.com/chengshu228/g1-motion-lab) · `Zhonglu` · *Development · Dec 2026 – Present* · [Project details](https://chengshu228.github.io/projects/g1/index.html)<br>
   I’m choreographing dances for our reception robot. I use the Unitree G1 to study balance at the start, between steps and at the end of a routine. In one MuJoCo experiment, a single policy controlled all 29 joints through a [41.2-second six-part dance](https://chengshu228.github.io/assets/g1-six.mp4). This routine has only been tested in simulation. In the [Whip evaluation](https://chengshu228.github.io/assets/whip.mp4) with threefold mid-motion perturbations, the motion ended stably in 62 of 64 trials in Isaac Lab and 56 of 64 in MuJoCo. In a separate [hardware test](https://chengshu228.github.io/articles/g1-wave/), G1 completed 50 consecutive waves using arm control alone. Its built-in controller maintained balance.<br>
   [GitHub · g1-motion-lab](https://github.com/chengshu228/g1-motion-lab) uses synthetic traces to compare tracking error and end-of-motion fluctuations offline.
@@ -77,21 +74,13 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 - [**Reception robot · Vision and visitor intent**](https://chengshu228.github.io/projects/vision/) · `Zhonglu` · *Development · Nov 2026 – Present*<br>
   I use calibrated cameras to distinguish guests waiting for help from passersby. The far-field rule checks whether the same person stays 1.5–2.5 meters from the robot for more than three seconds. I also check body orientation and reset the timer when tracking is ambiguous.
 - [**Room inspection robot · Object detection**](https://chengshu228.github.io/projects/inspect/) · `Zhonglu` · *Development · Oct 2026 – Present*<br>
-  I check whether shower heads are back in their holders and whether toiletries are present and correctly placed. I tested the [shower head placement rules](https://chengshu228.github.io/articles/shower-geometry/) offline on 31 manually annotated holder samples. The ROS 2 service returns “unknown” if required points are missing. I audited **630 toiletry boxes across 252 images**. With manually annotated geometry, the service classified **16/16 validation samples** and **15/15 test samples** correctly. This test covered the geometric rule alone. End-to-end performance on raw images remains unmeasured.
+  I check whether shower heads are back in their holders and whether toiletries are present and correctly placed. I tested the [shower head placement rules](https://chengshu228.github.io/articles/shower-geometry/) offline on 31 manually annotated holder samples. The ROS 2 service returns “unknown” if required points are missing. I audited **630 bounding boxes for toiletries across 252 images**. With manually annotated geometry, the service classified **16/16 validation samples** and **15/15 test samples** correctly. This test covered the geometric rule alone. End-to-end performance on raw images remains unmeasured.
+- [**Adjustable leader arms for teleoperation**](https://chengshu228.github.io/projects/guide/) · `Personal project` · *Concept design · Sep 2026*<br>
+  I designed a pair of leader arms to match the robot’s joint positions and link lengths. The concept includes a height-adjustable support and interchangeable modules for a dexterous hand or a gripper. Mapping error and control latency still need to be measured on a prototype.
 - [**Fault inversion**](https://github.com/chengshu228/Fault_Inverse_CNN) and [**earthquake sequence modeling**](https://github.com/chengshu228/Earthquake_LSTM) · `Personal project` · *Code updates · Jul 2022 – Oct 2022* · [Project details](https://chengshu228.github.io/projects/fault/index.html)<br>
   I wrote both codebases myself. I used CNNs to infer fault parameters from station displacements and LSTMs to analyze historical earthquake sequences in Southern California, Japan, and the Sichuan–Yunnan region.
 
 </details>
-
-### [RoboTwin 2.0 · 双臂操作策略评测](https://github.com/chengshu228/robotwin-eval-kit)
-
-`中露科技`　·　**研发时期 · 2026.10 – 至今**　·　[项目详情](https://chengshu228.github.io/projects/robotwin/index.html)
-
-我对比了 **19 个 VLA/WAM 模型**的任务成功率、跨场景表现和 GPU 需求，整理成选型报告。候选模型包括 π0.5、VLAct、OpenWAM、SmolVLA、FastWAM、Efficient-WAM 和 Zero-WAM。
-
-一轮完整评测包含 **1,000 回合**，即 50 项任务 × 2 种场景（标准、随机化）× 各 10 回合。部分模型只公开了少数任务的权重。我将完整评测、部分任务实测和论文报告的结果分开统计，并注明各自覆盖的任务数和回合数。
-
-[**GitHub · robotwin-eval-kit**](https://github.com/chengshu228/robotwin-eval-kit)　用合成数据演示缺失回合如何影响成功率比较。
 
 ### [迎宾机器人 · 舞蹈与平衡控制 · 宇树 G1](https://github.com/chengshu228/g1-motion-lab)
 
@@ -143,6 +132,12 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 我还核查了 **252 张图片中的 630 个洗护用品标注框**。按原始场景划分数据后，花洒归位规则在验证集上判对 **16/16**，在测试集上判对 **15/15**。这项结果仅适用于人工标注下的几何规则，从原始图像到归位判断的端到端准确率尚未验证。
 
+### [双臂遥操作 · 可调式引导臂设计](https://chengshu228.github.io/projects/guide/)
+
+`个人项目`　·　**方案设计 · 2026.09**
+
+我按机器人上肢的关节位置、自由度和臂长设计了一对引导臂。操作员可以调节支架高度，手端可更换模块，分别适配灵巧手和夹爪。目前已完成结构方案，动作映射误差和操控延迟还需用样机测量。
+
 ### [断层反演](https://github.com/chengshu228/Fault_Inverse_CNN)与[地震序列建模](https://github.com/chengshu228/Earthquake_LSTM)
 
 `个人项目`　·　**代码更新 · 2022.07 – 2022.10**　·　[项目详情](https://chengshu228.github.io/projects/fault/index.html)
@@ -153,7 +148,6 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 | 项目 · Project | 研发时期 / 阶段 · Period / milestone | 归属 · Affiliation |
 | :--- | :--- | :---: |
-| [**遥操作引导臂设计**](https://chengshu228.github.io/projects/guide/) <br>Designing a teleoperation arm | **方案设计 · 2026.09**<br>*Concept design · Sep 2026* | `个人项目`<br>`Personal project` |
 | [**管网泄漏检测方法综述 · 附表**<br>Leak detection review · Supplementary tables](https://github.com/chengshu228/Challenges-in-Leak-Detection)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/leak/index.html) | **综述附表公开 · 2026.06**<br>*Review tables published · Jun 2026* | `个人项目`<br>`Personal project` |
 | [**GitHub 个人网站维护**<br>Maintaining my personal website on GitHub](https://github.com/chengshu228/chengshu228.github.io)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/page/index.html) | **研发时期 · 2024.02 – 至今**<br>*Development · Feb 2024 – Present* | `个人项目`<br>`Personal project` |
 | [**公开博士论文的 LaTeX 源码**<br>Publishing the source of my dissertation](https://github.com/chengshu228/phd-thesis)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/thesis/index.html) | **源码公开 · 2023.06**<br>*Source released · Jun 2023* | `个人项目`<br>`Personal project` |
@@ -161,7 +155,21 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 | [**龙子祠泉流量预测**<br>Forecasting Longzici Spring discharge](https://github.com/chengshu228/Spring_LSTM)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/spring/index.html) | **代码归档 · 2022.07**<br>*Code archived · Jul 2022* | `个人项目`<br>`Personal project` |
 | [**用自然语言处理分析公众评论**<br>Studying public comments with NLP](https://github.com/chengshu228/Computational_Communication_NLP)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/nlp/index.html) | **代码公开 · 2022.07**<br>*Code released · Jul 2022* | `个人项目`<br>`Personal project` |
 
-[全部 13 个工程项目 · All 13 engineering projects](https://chengshu228.github.io/#projects) &nbsp; · &nbsp; [学术成果 · Publications](https://chengshu228.github.io/#papers/publications) &nbsp; · &nbsp; [泄漏检测综述附表](https://github.com/chengshu228/Challenges-in-Leak-Detection) &nbsp; · &nbsp; [博士论文源码](https://github.com/chengshu228/phd-thesis)
+[全部 12 个工程项目 · All 12 engineering projects](https://chengshu228.github.io/#projects) &nbsp; · &nbsp; [学术成果 · Publications](https://chengshu228.github.io/#papers/publications) &nbsp; · &nbsp; [泄漏检测综述附表](https://github.com/chengshu228/Challenges-in-Leak-Detection) &nbsp; · &nbsp; [博士论文源码](https://github.com/chengshu228/phd-thesis)
+
+## [技术文章 · Technical writing](https://chengshu228.github.io/#articles)
+
+### [RoboTwin 双臂操作模型评测 · Evaluating bimanual manipulation models in RoboTwin](https://chengshu228.github.io/articles/robotwin/)
+
+`VLA/WAM`　·　2026.10 至今 / Oct 2026 – Present　·　[GitHub · robotwin-eval-kit](https://github.com/chengshu228/robotwin-eval-kit)
+
+我对比了 **19 个 VLA/WAM 模型**的任务成功率、跨场景表现和 GPU 需求，整理成选型报告。候选模型包括 π0.5、VLAct、OpenWAM、SmolVLA、FastWAM、Efficient-WAM 和 Zero-WAM。
+
+一轮完整评测包含 **1,000 回合**，即 50 项任务 × 2 种场景（标准、随机化）× 各 10 回合。部分模型只公开了少数任务的权重。我将完整评测、部分任务实测和论文报告的结果分开统计，并注明各自覆盖的任务数和回合数。
+
+文章对比了其中 **12 个模型**在相同任务、场景和回合数下的实测结果。配套 GitHub 示例使用合成数据，演示缺失回合如何影响成功率比较。
+
+I considered **19 VLA/WAM models** for a 50-task benchmark, comparing success rates, generalization and GPU requirements. The article reports results for the **12 models** that completed the same set of trials. Each complete run covers 1,000 episodes across standard and randomized scenes. I report partial runs and results from papers separately. The GitHub example uses synthetic data to show how missing episodes can affect comparisons.
 
 ## [工作与合作 · Work &amp; research](https://chengshu228.github.io/#experience/job)
 
