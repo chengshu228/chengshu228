@@ -48,7 +48,7 @@ My other projects include analyzing time series, classifying pathology image pat
 | **机器人学习**<br>Robot learning | `Reinforcement Learning` `Imitation Learning` `Motion Tracking` |
 | **模型评测与选型**<br>Model evaluation &amp; selection | `RoboTwin 2.0` `Policy Evaluation` `Generalization` `GPU Profiling` |
 | **运动控制**<br>Motion control | `Motion Retargeting` `Whole-Body Control` `Sim-to-Sim` |
-| **机器人视觉感知**<br>Robot vision | `Object Detection` `Instance Segmentation` `Pose Estimation` `YOLO` |
+| **机器人视觉感知**<br>Robot vision | `Object Detection` `YOLO` `Instance Segmentation` `Pose Estimation` |
 | **多模态感知与理解**<br>Multimodal perception &amp; understanding | `Qwen3-VL` `SAM 2.1` `Sensor Fusion` |
 | **物理仿真与迁移学习**<br>Physics simulation &amp; transfer learning | `Isaac Lab` `MuJoCo` `Sim-to-Real` `Transfer Learning` |
 | **机器人系统与部署**<br>Robotic systems &amp; deployment | `ROS 2` `DDS` `ONNX` `Linux` |
@@ -123,21 +123,122 @@ My other projects include analyzing time series, classifying pathology image pat
 
 [研究成果与论文 · Publications](https://chengshu228.github.io/#papers) &nbsp; · &nbsp; [泄漏检测综述附表](https://github.com/chengshu228/Challenges-in-Leak-Detection) &nbsp; · &nbsp; [博士论文源码](https://github.com/chengshu228/phd-thesis)
 
-<details>
-<summary><strong>工作与项目经历 · Experience</strong></summary>
+## [工作与合作 · Work &amp; research](https://chengshu228.github.io/#experience/job)
 
-- **2026.09 至今**　上海中露科技集团有限公司 · 算法工程师，负责商用机器人视觉、操作策略评测、运动仿真与 ROS 2 真机联调。
-- **2025.12 – 2026.08**　HYELE Limited · 兼职数据科学家，研究供水管网异常检测和工业故障诊断。
-- **2024.09 – 2025.12**　香港科技大学 · 多模态算法博士后，主导香港 ITF 智能管网项目的算法研究，对接政府部门和合作企业。
-- **2024.04 – 2024.08**　南方科技大学 · 参与招聘文本 ESG 分类研究。
-- **2023.05 – 2024.03**　香港理工大学 · NLP 助理研究员，结合房地产新闻主题与金融时间序列建立 LSTM 多因子模型。
-- **2022.03 – 2023.04**　复旦大学 · 计算机视觉博士后，研究全视野病理切片图像分类。
-- **2022.04 – 2022.08**　中国科学院大学、复旦大学 · 兼职讲师，面向 80 余名硕博生讲授 Python、数据分析与机器学习。
-- **2017.11 – 2018.01**　中国科学院 · 数据分析实习，整合多座城市十年的气象观测，研究降雨及气温趋势。
-
-[查看个人经历 · Career timeline](https://chengshu228.github.io/#experience)
-
-</details>
+<table>
+  <tr>
+    <td valign="top" width="76%">
+      <strong>2026.09 – 至今 / Present</strong><br>
+      <a href="https://chengshu228.github.io/#experience/job/zhonglu"><strong>上海中露科技集团有限公司</strong> · Shanghai Zhonglu Technology Group</a><br>
+      算法工程师 · 具身智能与机器人视觉<br>
+      Algorithm Engineer · Embodied AI &amp; robot vision<br>
+      为酒店服务机器人评测操作策略，搭建机械臂仿真场景，通过 ROS 2 将视觉算法部署到真机。<br>
+      I evaluate manipulation policies, simulate robot arms and deploy vision algorithms on hotel service robots using ROS 2.
+    </td>
+    <td align="right" valign="top">
+      <code>任职</code><br>
+      <code>Employment</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="76%">
+      <strong>2025.12 – 2026.08</strong><br>
+      <a href="https://chengshu228.github.io/#experience/job/hyele"><strong>HYELE Limited</strong></a><br>
+      兼职数据科学家 · 工业故障诊断<br>
+      Part-time Data Scientist · Industrial fault diagnosis<br>
+      从供水管网数据中提取故障特征，比较异常检测与分类方法。<br>
+      I extracted fault signatures from water network data and compared methods for detecting and classifying anomalies.
+    </td>
+    <td align="right" valign="top">
+      <code>兼职</code><br>
+      <code>Part-time</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="76%">
+      <strong>2024.09 – 2025.12</strong><br>
+      <a href="https://chengshu228.github.io/#experience/job/hkust"><strong>香港科技大学</strong> · The Hong Kong University of Science and Technology</a><br>
+      博士后 · 多模态算法<br>
+      Postdoctoral Researcher · Multimodal learning<br>
+      主导香港 ITF 智能管网项目的算法研究，协调政府、企业与高校的实验需求。<br>
+      I led algorithm research for an ITF-funded smart water network project and coordinated experiments with government, industry and university partners.
+    </td>
+    <td align="right" valign="top">
+      <code>任职</code><br>
+      <code>Employment</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="76%">
+      <strong>2024.04 – 2024.08</strong><br>
+      <a href="https://chengshu228.github.io/#experience/job/sustech"><strong>南方科技大学</strong> · Southern University of Science and Technology</a><br>
+      研究参与人 · 招聘文本 ESG 分类<br>
+      Research Collaborator · ESG text classification<br>
+      参与清洗和标注约 3 TB 的招聘文本，微调 FinBERT 进行 ESG 分类。<br>
+      I helped clean and label about 3 TB of job postings and fine-tuned FinBERT for ESG classification.
+    </td>
+    <td align="right" valign="top">
+      <code>研究合作</code><br>
+      <code>Research collaboration</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="76%">
+      <strong>2023.05 – 2024.03</strong><br>
+      <a href="https://chengshu228.github.io/#experience/job/polyu"><strong>香港理工大学</strong> · The Hong Kong Polytechnic University</a><br>
+      助理研究员 · 自然语言处理<br>
+      Research Assistant · Natural language processing<br>
+      结合房地产新闻主题与金融时间序列，构建 LSTM 多因子模型，研究股价波动。<br>
+      I built a multifactor LSTM model using real estate news topics and financial time series to study stock price movements.
+    </td>
+    <td align="right" valign="top">
+      <code>任职</code><br>
+      <code>Employment</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="76%">
+      <strong>2022.04 – 2022.08</strong><br>
+      <a href="https://chengshu228.github.io/#experience/job/teaching"><strong>中国科学院大学、复旦大学</strong> · University of Chinese Academy of Sciences &amp; Fudan University</a><br>
+      兼职讲师 · Python 与机器学习<br>
+      Part-time Lecturer · Python &amp; machine learning<br>
+      面向 80 余名硕博研究生讲授 Python 编程、数据分析和机器学习。<br>
+      I taught Python, data analysis and machine learning to over 80 graduate students.
+    </td>
+    <td align="right" valign="top">
+      <code>兼职</code><br>
+      <code>Part-time</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="76%">
+      <strong>2022.03 – 2023.04</strong><br>
+      <a href="https://chengshu228.github.io/#experience/job/fudan"><strong>复旦大学</strong> · Fudan University</a><br>
+      博士后 · 计算机视觉<br>
+      Postdoctoral Researcher · Computer vision<br>
+      开发全视野病理切片分析系统，按中性粒细胞密度对 5 万余个图像块进行三级分类。<br>
+      I developed a whole-slide imaging system that classified over 50,000 pathology image patches into three grades by neutrophil density.
+    </td>
+    <td align="right" valign="top">
+      <code>任职</code><br>
+      <code>Employment</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="76%">
+      <strong>2017.11 – 2018.01</strong><br>
+      <a href="https://chengshu228.github.io/#experience/job/cas"><strong>中国科学院</strong> · Chinese Academy of Sciences</a><br>
+      数据分析实习生 · 气象时间序列<br>
+      Data Analyst Intern · Weather time series<br>
+      整合多个城市十年的气象记录，分析降雨和气温的变化趋势。<br>
+      I combined ten years of weather data from several cities to study rainfall and temperature trends.
+    </td>
+    <td align="right" valign="top">
+      <code>实习</code><br>
+      <code>Internship</code>
+    </td>
+  </tr>
+</table>
 
 ## [教育经历 · Education](https://chengshu228.github.io/#experience/education)
 
