@@ -128,7 +128,7 @@ My other projects include analyzing time series, classifying pathology image pat
 <table>
   <tr>
     <td valign="top" width="76%">
-      <strong>2026.09 – 至今 / Present</strong><br>
+      <strong>2026.09 – 至今 / Present</strong>　上海市杨浦区 / Yangpu District, Shanghai<br>
       <a href="https://chengshu228.github.io/#experience/job/zhonglu"><strong>上海中露科技集团有限公司</strong> · Shanghai Zhonglu Technology Group</a><br>
       算法工程师 · 具身智能与机器人视觉<br>
       Algorithm Engineer · Embodied AI &amp; robot vision<br>
@@ -142,12 +142,12 @@ My other projects include analyzing time series, classifying pathology image pat
   </tr>
   <tr>
     <td valign="top" width="76%">
-      <strong>2025.12 – 2026.08</strong><br>
+      <strong>2025.12 – 2026.08</strong>　香港沙田区 / Sha Tin District, Hong Kong<br>
       <a href="https://chengshu228.github.io/#experience/job/hyele"><strong>HYELE Limited</strong></a><br>
-      兼职数据科学家 · 工业故障诊断<br>
-      Part-time Data Scientist · Industrial fault diagnosis<br>
-      从供水管网数据中提取故障特征，比较异常检测与分类方法。<br>
-      I extracted fault signatures from water network data and compared methods for detecting and classifying anomalies.
+      数据科学家（兼职） · 工业故障诊断与异常检测<br>
+      Data Scientist (part-time) · Industrial fault diagnosis and anomaly detection<br>
+      分析供水管网运行数据，提取故障特征，评估机器学习方法。参与工业智能监测方案评审，优化异常数据分类算法，并就故障识别与智能监测提出技术建议。<br>
+      I analyzed water network data, extracted fault signatures and evaluated machine learning methods. I also helped review industrial monitoring proposals, refined algorithms for classifying anomalies and advised on fault detection and monitoring.
     </td>
     <td align="right" valign="top">
       <code>兼职</code><br>
@@ -156,7 +156,7 @@ My other projects include analyzing time series, classifying pathology image pat
   </tr>
   <tr>
     <td valign="top" width="76%">
-      <strong>2024.09 – 2025.12</strong><br>
+      <strong>2024.09 – 2025.12</strong>　香港 / Hong Kong<br>
       <a href="https://chengshu228.github.io/#experience/job/hkust"><strong>香港科技大学</strong> · The Hong Kong University of Science and Technology</a><br>
       博士后 · 多模态算法<br>
       Postdoctoral Researcher · Multimodal learning<br>
@@ -170,7 +170,7 @@ My other projects include analyzing time series, classifying pathology image pat
   </tr>
   <tr>
     <td valign="top" width="76%">
-      <strong>2024.04 – 2024.08</strong><br>
+      <strong>2024.04 – 2024.08</strong>　深圳 / Shenzhen<br>
       <a href="https://chengshu228.github.io/#experience/job/sustech"><strong>南方科技大学</strong> · Southern University of Science and Technology</a><br>
       研究参与人 · 招聘文本 ESG 分类<br>
       Research Collaborator · ESG text classification<br>
@@ -184,7 +184,7 @@ My other projects include analyzing time series, classifying pathology image pat
   </tr>
   <tr>
     <td valign="top" width="76%">
-      <strong>2023.05 – 2024.03</strong><br>
+      <strong>2023.05 – 2024.03</strong>　香港 / Hong Kong<br>
       <a href="https://chengshu228.github.io/#experience/job/polyu"><strong>香港理工大学</strong> · The Hong Kong Polytechnic University</a><br>
       助理研究员 · 自然语言处理<br>
       Research Assistant · Natural language processing<br>
@@ -198,7 +198,7 @@ My other projects include analyzing time series, classifying pathology image pat
   </tr>
   <tr>
     <td valign="top" width="76%">
-      <strong>2022.04 – 2022.08</strong><br>
+      <strong>2022.04 – 2022.08</strong>　上海 / Shanghai<br>
       <a href="https://chengshu228.github.io/#experience/job/teaching"><strong>中国科学院大学、复旦大学</strong> · University of Chinese Academy of Sciences &amp; Fudan University</a><br>
       兼职讲师 · Python 与机器学习<br>
       Part-time Lecturer · Python &amp; machine learning<br>
@@ -212,7 +212,7 @@ My other projects include analyzing time series, classifying pathology image pat
   </tr>
   <tr>
     <td valign="top" width="76%">
-      <strong>2022.03 – 2023.04</strong><br>
+      <strong>2022.03 – 2023.04</strong>　上海 / Shanghai<br>
       <a href="https://chengshu228.github.io/#experience/job/fudan"><strong>复旦大学</strong> · Fudan University</a><br>
       博士后 · 计算机视觉<br>
       Postdoctoral Researcher · Computer vision<br>
@@ -226,7 +226,7 @@ My other projects include analyzing time series, classifying pathology image pat
   </tr>
   <tr>
     <td valign="top" width="76%">
-      <strong>2017.11 – 2018.01</strong><br>
+      <strong>2017.11 – 2018.01</strong>　北京 / Beijing<br>
       <a href="https://chengshu228.github.io/#experience/job/cas"><strong>中国科学院</strong> · Chinese Academy of Sciences</a><br>
       数据分析实习生 · 气象时间序列<br>
       Data Analyst Intern · Weather time series<br>
@@ -245,7 +245,7 @@ My other projects include analyzing time series, classifying pathology image pat
 <table>
   <tr>
     <td valign="top" width="63%">
-      <strong>2018.09 – 2022.01</strong><br>
+      <strong>2018.09 – 2022.01</strong>　北京 / Beijing<br>
       <a href="https://chengshu228.github.io/#experience/education/phd"><strong>中国科学院大学</strong> · University of Chinese Academy of Sciences</a><br>
       博士 · 自然科学（固体地球物理学）<br>
       PhD · Natural Sciences (Solid Earth Geophysics)
@@ -257,7 +257,7 @@ My other projects include analyzing time series, classifying pathology image pat
   </tr>
   <tr>
     <td valign="top" width="63%">
-      <strong>2015.09 – 2018.07</strong><br>
+      <strong>2015.09 – 2018.07</strong>　昆明 / Kunming<br>
       <a href="https://chengshu228.github.io/#experience/education/masters"><strong>云南大学</strong> · Yunnan University</a><br>
       硕士 · 劳动经济学<br>
       Master’s degree · Labor Economics
@@ -271,7 +271,7 @@ My other projects include analyzing time series, classifying pathology image pat
   </tr>
   <tr>
     <td valign="top" width="63%">
-      <strong>2011.09 – 2015.07</strong><br>
+      <strong>2011.09 – 2015.07</strong>　青岛 / Qingdao<br>
       <a href="https://chengshu228.github.io/#experience/education/bachelors"><strong>青岛理工大学</strong> · Qingdao University of Technology</a><br>
       本科 · 计算机科学（网络工程）<br>
       Bachelor’s degree · Computer Science (Network Engineering)
