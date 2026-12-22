@@ -64,7 +64,7 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 ## [代表项目 · Selected projects](https://chengshu228.github.io/#projects)
 
 <details>
-<summary><strong>Five projects in English</strong></summary>
+<summary><strong>Four projects in English</strong></summary>
 
 - [**Reception robot · Dance and balance · Unitree G1**](https://github.com/chengshu228/g1-motion-lab) · `Zhonglu` · *Development · Dec 2026 – Present* · [Project details](https://chengshu228.github.io/projects/g1/index.html)<br>
   **Algorithm Engineer · Motion retargeting and whole-body control** · `Isaac Lab` `PPO` `MuJoCo` `ONNX`<br>
@@ -80,9 +80,6 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 - [**Room inspection robot · Object detection**](https://chengshu228.github.io/projects/inspect/) · `Zhonglu` · *Development · Oct 2026 – Present*<br>
   **Algorithm Engineer · Object recognition and placement checks** · `Object detection` `Geometric checks` `ROS 2`<br>
   I check whether shower heads are back in their holders and whether toiletries are present and correctly placed. I tested the [shower head placement rules](https://chengshu228.github.io/articles/shower-geometry/) offline on 31 manually annotated holder samples. The ROS 2 service returns “unknown” if required points are missing. I audited **630 bounding boxes for toiletries across 252 images**. With manually annotated geometry, the service classified **16/16 validation samples** and **15/15 test samples** correctly. This test covered the geometric rule alone. End-to-end performance on raw images remains unmeasured.
-- [**Fault inversion**](https://github.com/chengshu228/Fault_Inverse_CNN) and [**earthquake sequence modeling**](https://github.com/chengshu228/Earthquake_LSTM) · `Personal project` · *Code updates · Jul 2022 – Oct 2022* · [Project details](https://chengshu228.github.io/projects/fault/index.html)<br>
-  **Independent developer · Fault inversion and seismic time series** · `CNN` `LSTM` `Spatiotemporal features`<br>
-  I independently developed and published **both codebases**. I used CNNs to infer fault parameters from station displacements and LSTMs to analyze historical earthquake sequences in Southern California, Japan, and the Sichuan–Yunnan region.
 
 </details>
 
@@ -142,13 +139,6 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 我还核查了 **252 张图片中的 630 个洗护用品标注框**。按原始场景划分数据后，花洒归位规则在验证集上判对 **16/16**，在测试集上判对 **15/15**。这项结果仅适用于人工标注下的几何规则，从原始图像到归位判断的端到端准确率尚未验证。
 
-### [断层反演](https://github.com/chengshu228/Fault_Inverse_CNN)与[地震序列建模](https://github.com/chengshu228/Earthquake_LSTM)
-
-`个人项目`　·　**代码更新 · 2022.07 – 2022.10**　·　[项目详情](https://chengshu228.github.io/projects/fault/index.html)<br>
-**独立开发 · 断层反演与地震时序分析** · `CNN` `LSTM` `时空特征提取`
-
-我独立开发并公开了**断层反演和地震序列分析两套代码**。我用[卷积神经网络](https://github.com/chengshu228/Fault_Inverse_CNN)从测站位移反演断层参数，并用 [LSTM](https://github.com/chengshu228/Earthquake_LSTM) 分析南加州、日本和川滇地区的历史地震序列。
-
 ## [其他工程项目 · More engineering projects](https://chengshu228.github.io/#projects)
 
 | 项目 · Project | 研发时期 / 阶段 · Period / milestone | 归属 · Affiliation |
@@ -156,6 +146,7 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 | [**GitHub 个人网站维护**<br>Maintaining my personal website on GitHub](https://github.com/chengshu228/chengshu228.github.io)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/page/index.html) | **研发时期 · 2024.02 – 至今**<br>*Development · Feb 2024 – Present* | `个人项目`<br>`Personal project` |
 | [**公开博士论文的 LaTeX 源码**<br>Publishing the source of my dissertation](https://github.com/chengshu228/phd-thesis)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/thesis/index.html) | **源码公开 · 2023.06**<br>*Source released · Jun 2023* | `个人项目`<br>`Personal project` |
 | [**从质谱推断分子结构**<br>From mass spectra to molecular structures](https://github.com/chengshu228/MassSpectra)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/spectra/index.html)<br>[Transformer](https://github.com/chengshu228/MassSpectra/tree/transformer) · [Seq2Seq](https://github.com/chengshu228/MassSpectra/tree/seq2seq) | **模型开发 · 2022.07**<br>*Model development · Jul 2022* | `个人项目`<br>`Personal project` |
+| [**断层反演**](https://github.com/chengshu228/Fault_Inverse_CNN)与[**地震序列建模**](https://github.com/chengshu228/Earthquake_LSTM)<br>[Fault inversion](https://github.com/chengshu228/Fault_Inverse_CNN) and [earthquake sequence modeling](https://github.com/chengshu228/Earthquake_LSTM)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/fault/index.html) | **代码更新 · 2022.07 – 2022.10**<br>*Code updates · Jul 2022 – Oct 2022* | `个人项目`<br>`Personal project` |
 | [**龙子祠泉流量预测**<br>Forecasting Longzici Spring discharge](https://github.com/chengshu228/Spring_LSTM)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/spring/index.html) | **代码归档 · 2022.07**<br>*Code archived · Jul 2022* | `个人项目`<br>`Personal project` |
 | [**用自然语言处理分析公众评论**<br>Studying public comments with NLP](https://github.com/chengshu228/Computational_Communication_NLP)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/nlp/index.html) | **代码公开 · 2022.07**<br>*Code released · Jul 2022* | `个人项目`<br>`Personal project` |
 
