@@ -139,12 +139,53 @@ My other projects include analyzing time series, classifying pathology image pat
 
 </details>
 
-<details>
-<summary><strong>教育与学术研究 · Education &amp; research</strong></summary>
+## [教育经历 · Education](https://chengshu228.github.io/#experience/education)
 
-- **2018.09 – 2022.01**　中国科学院大学 · 固体地球物理学博士，师从石耀霖院士。研究多尺度时间序列，参与两项国家自然科学基金联合项目。
-- **2015.09 – 2018.07**　云南大学 · 劳动经济学硕士，学习计量经济学与多因素分析。
-- **2011.09 – 2015.07**　青岛理工大学 · 计算机科学（网络工程）本科。
+<table>
+  <tr>
+    <td valign="top" width="70%">
+      <strong>2018.09 – 2022.01</strong><br>
+      <a href="https://chengshu228.github.io/#experience/education/phd"><strong>中国科学院大学</strong> · University of Chinese Academy of Sciences</a><br>
+      博士 · 自然科学（固体地球物理学）<br>
+      PhD · Natural Sciences (Solid Earth Geophysics)
+    </td>
+    <td align="right" valign="top">
+      <code>双一流</code><br>
+      <code>Double First-Class</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="70%">
+      <strong>2015.09 – 2018.07</strong><br>
+      <a href="https://chengshu228.github.io/#experience/education/masters"><strong>云南大学</strong> · Yunnan University</a><br>
+      硕士 · 劳动经济学<br>
+      Master’s degree · Labor Economics
+    </td>
+    <td align="right" valign="top">
+      <code>211 工程</code> <code>双一流</code><br>
+      <code>Project 211</code> <code>Double First-Class</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="70%">
+      <strong>2011.09 – 2015.07</strong><br>
+      <a href="https://chengshu228.github.io/#experience/education/bachelors"><strong>青岛理工大学</strong> · Qingdao University of Technology</a><br>
+      本科 · 计算机科学（网络工程）<br>
+      Bachelor’s degree · Computer Science (Network Engineering)
+    </td>
+    <td align="right" valign="top">
+      <code>省重点</code><br>
+      <code>Provincial Key University</code>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>学术研究 · Research</strong></summary>
+
+我在云南大学学习计量经济学与多因素分析。博士期间，我师从石耀霖院士，研究多尺度时间序列，参与了两项国家自然科学基金联合项目。
+
+At Yunnan University, I studied econometrics and multivariable analysis. During my PhD, I worked with Prof. Yaolin Shi on multiscale time series and contributed to two joint projects funded by the National Natural Science Foundation of China.
 
 **博士论文 · Doctoral dissertation**
 
