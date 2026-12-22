@@ -58,8 +58,10 @@ My other projects include analyzing time series, classifying pathology image pat
 <details>
 <summary><strong>Six projects in English</strong></summary>
 
-- [**RoboTwin 2.0**](https://chengshu228.github.io/projects/robotwin/) I compared 19 VLA/WAM models across a 50-task suite. A full run covers 1,000 episodes. I reported partial runs and published results separately.
-- [**Unitree G1**](https://chengshu228.github.io/projects/g1/) The [six-part dance](https://chengshu228.github.io/assets/g1-six.mp4) is a MuJoCo demo. In a separate [Whip evaluation](https://chengshu228.github.io/assets/whip.mp4) with threefold mid-motion perturbations, the motion ended stably in 62 of 64 trials in Isaac Lab and 56 of 64 in MuJoCo. The [physical robot](https://chengshu228.github.io/articles/g1-wave/) completed 50 consecutive waves using arm control alone. Its built-in controller maintained balance.
+- [**RoboTwin 2.0**](https://chengshu228.github.io/projects/robotwin/) I compared 19 VLA/WAM models across a 50-task suite. A full run covers 1,000 episodes. I reported partial runs and published results separately.<br>
+  [GitHub · robotwin-eval-kit](https://github.com/chengshu228/robotwin-eval-kit) uses synthetic episodes to show how missing runs affect success-rate comparisons.
+- [**Unitree G1**](https://chengshu228.github.io/projects/g1/) The [six-part dance](https://chengshu228.github.io/assets/g1-six.mp4) is a MuJoCo demo. In a separate [Whip evaluation](https://chengshu228.github.io/assets/whip.mp4) with threefold mid-motion perturbations, the motion ended stably in 62 of 64 trials in Isaac Lab and 56 of 64 in MuJoCo. The [physical robot](https://chengshu228.github.io/articles/g1-wave/) completed 50 consecutive waves using arm control alone. Its built-in controller maintained balance.<br>
+  [GitHub · g1-motion-lab](https://github.com/chengshu228/g1-motion-lab) uses synthetic traces to compare tracking error and end-of-motion fluctuations offline.
 - [**Robot arm manipulation**](https://chengshu228.github.io/projects/arm/) I tested a controller and the π0.5 policy in two MuJoCo scenes for opening lids and picking up and placing objects.
 - [**Reception robot**](https://chengshu228.github.io/projects/vision/) I used camera calibration, body orientation and dwell time to distinguish visitors waiting for help from people walking past.
 - [**Smart water networks**](https://chengshu228.github.io/projects/pipes/) A leak detector pretrained on hydraulic simulations and fine-tuned on field data achieved an F1 score of 0.94 in a high-rise residential building.
@@ -72,6 +74,8 @@ My other projects include analyzing time series, classifying pathology image pat
 我对比了 **19 个 VLA/WAM 模型**的任务成功率、跨场景表现和 GPU 需求，整理成选型报告。候选模型包括 π0.5、VLAct、OpenWAM、SmolVLA、FastWAM、Efficient-WAM 和 Zero-WAM。
 
 一轮完整评测包含 **1,000 回合**，即 50 项任务 × 2 种场景（标准、随机化）× 各 10 回合。部分模型只公开了少数任务的权重。我将完整评测、部分任务实测和论文报告的结果分开统计，并注明各自覆盖的任务数和回合数。
+
+[**GitHub · robotwin-eval-kit**](https://github.com/chengshu228/robotwin-eval-kit)　用合成数据演示缺失回合如何影响成功率比较。
 
 ### [宇树 G1 · 从单目视频到全身动作](https://chengshu228.github.io/projects/g1/)
 
@@ -90,6 +94,8 @@ My other projects include analyzing time series, classifying pathology image pat
 三倍中途扰动下，优化后的策略在 MuJoCo 中仍有 8 次未能稳定收尾。表中数据只对应 Whip 舞段，六段连跳是独立的仿真演示。真机适配仅涉及双臂，站立由原运控系统负责。
 
 [**G1 真机 · 远程挥手实测**](https://chengshu228.github.io/articles/g1-wave/)　服务器跨网段下发任务，由板载程序执行。调整动作后，G1 在一轮测试中连续挥手 **50 次**。三轮测试中，从服务器发令到检测到右肘起动的平均延迟约为 **0.56 秒**，完整抬手动作耗时 3.5 秒。
+
+[**GitHub · g1-motion-lab**](https://github.com/chengshu228/g1-motion-lab)　用合成轨迹离线比较全程跟踪误差与动作收尾时的波动。
 
 ### [机械臂仿真 · 开盖与取放](https://chengshu228.github.io/projects/arm/)
 
