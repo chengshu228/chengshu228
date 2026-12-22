@@ -148,14 +148,13 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 | 项目 · Project | 研发时期 / 阶段 · Period / milestone | 归属 · Affiliation |
 | :--- | :--- | :---: |
-| [**管网泄漏检测方法综述 · 附表**<br>Leak detection review · Supplementary tables](https://github.com/chengshu228/Challenges-in-Leak-Detection)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/leak/index.html) | **综述附表公开 · 2026.06**<br>*Review tables published · Jun 2026* | `个人项目`<br>`Personal project` |
 | [**GitHub 个人网站维护**<br>Maintaining my personal website on GitHub](https://github.com/chengshu228/chengshu228.github.io)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/page/index.html) | **研发时期 · 2024.02 – 至今**<br>*Development · Feb 2024 – Present* | `个人项目`<br>`Personal project` |
 | [**公开博士论文的 LaTeX 源码**<br>Publishing the source of my dissertation](https://github.com/chengshu228/phd-thesis)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/thesis/index.html) | **源码公开 · 2023.06**<br>*Source released · Jun 2023* | `个人项目`<br>`Personal project` |
 | [**从质谱推断分子结构**<br>From mass spectra to molecular structures](https://github.com/chengshu228/MassSpectra)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/spectra/index.html)<br>[Transformer](https://github.com/chengshu228/MassSpectra/tree/transformer) · [Seq2Seq](https://github.com/chengshu228/MassSpectra/tree/seq2seq) | **模型开发 · 2022.07**<br>*Model development · Jul 2022* | `个人项目`<br>`Personal project` |
 | [**龙子祠泉流量预测**<br>Forecasting Longzici Spring discharge](https://github.com/chengshu228/Spring_LSTM)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/spring/index.html) | **代码归档 · 2022.07**<br>*Code archived · Jul 2022* | `个人项目`<br>`Personal project` |
 | [**用自然语言处理分析公众评论**<br>Studying public comments with NLP](https://github.com/chengshu228/Computational_Communication_NLP)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/nlp/index.html) | **代码公开 · 2022.07**<br>*Code released · Jul 2022* | `个人项目`<br>`Personal project` |
 
-[全部 12 个工程项目 · All 12 engineering projects](https://chengshu228.github.io/#projects) &nbsp; · &nbsp; [学术成果 · Publications](https://chengshu228.github.io/#papers/publications) &nbsp; · &nbsp; [泄漏检测综述附表](https://github.com/chengshu228/Challenges-in-Leak-Detection) &nbsp; · &nbsp; [博士论文源码](https://github.com/chengshu228/phd-thesis)
+[全部 11 个工程项目 · All 11 engineering projects](https://chengshu228.github.io/#projects) &nbsp; · &nbsp; [学术成果 · Publications](https://chengshu228.github.io/#papers/publications) &nbsp; · &nbsp; [博士论文源码](https://github.com/chengshu228/phd-thesis)
 
 ## [技术文章 · Technical writing](https://chengshu228.github.io/#articles)
 
@@ -383,12 +382,14 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 - **仿真到现场**　在香港创新及科技基金（ITF）资助的智能管网项目中，我主导算法研究，对接政府、高校和企业。我用水力仿真数据预训练一维卷积神经网络（1D-CNN），再用少量现场标注数据微调。高层住宅现场测试中，泄漏检测 **F1 达到 0.94**。
 - **多模态融合**　我用多模态卷积神经网络（MCNN）比较压力、振动和流量信号的不同组合。在另一组关阀实验中，仅用压力信号时，分类准确率为 **97.53%**，F1 为 **0.9851**。加入流量信号后，F1 升至 **0.9924**。我据此权衡 F1 的绝对增量（**+0.0073**）与加装流量传感器的成本。
 - **泄漏定位与物理约束**　在覆盖 **4 层、12 户**的住宅管网仿真中，多任务模型同时预测楼层、住户和泄漏点。无噪声测试中，三项全部判对的样本占 **95.33%**。我还评估了噪声对定位的影响，探索将水力学约束引入神经网络，用于异常检测、故障定位和泄漏量估计。
+- [**管网泄漏检测方法综述**](https://chengshu228.github.io/projects/pipes/#review)　作为第一作者，我系统梳理了 **179 篇同行评议研究**，按泄漏检测、区域定位、漏点精确定位和漏损特征估计四类任务，比较仿真、实验管网与现场数据上的验证结果。2026 年 6 月，我公开了 **8 张文献附表**（S1–S8）。
 
 - **Sim-to-real transfer**　I led algorithm research for a smart water network project funded by Hong Kong’s Innovation and Technology Fund (ITF) and worked with government, university and industry partners. I pretrained a 1D convolutional neural network (1D-CNN) on hydraulic simulations and fine-tuned it with a small labeled field dataset. Leak detection reached **an F1 score of 0.94** in a high-rise residential field trial.
 - **Sensor fusion**　I compared combinations of pressure, vibration and flow signals using a multimodal convolutional neural network (MCNN). In a separate closed-valve experiment, pressure alone achieved **97.53%** classification accuracy and an F1 score of **0.9851**. Adding flow raised F1 to **0.9924**. I weighed the absolute F1 gain (**+0.0073**) against the cost of installing a flow sensor.
 - **Leak localization and physics-informed learning**　In a simulated network serving **12 households on 4 floors**, a multitask model identified the floor, household and leak point together in **95.33%** of noise-free test cases. I also assessed how noise affected localization and explored adding hydraulic constraints to neural networks to detect anomalies, locate faults and estimate leak rates.
+- [**Review of water network leak detection methods**](https://chengshu228.github.io/projects/pipes/#review)　As first author, I reviewed **179 peer-reviewed studies** on leak detection, area localization, pinpointing and leak characterization. For each task, I compared results from simulations, test rigs and operating networks. In June 2026, I published **eight supplementary tables** (S1–S8).
 
-[研究详情 / Research details](https://chengshu228.github.io/projects/pipes/)　·　[迁移学习研究 / Transfer learning](https://chengshu228.github.io/papers/transfer/)　·　[多模态研究 / Multimodal sensing](https://chengshu228.github.io/papers/fusion/)　·　[物理约束研究 / Physics-informed modeling](https://chengshu228.github.io/papers/iahr-br/)　·　[综述附表 / Review tables](https://github.com/chengshu228/Challenges-in-Leak-Detection)
+[研究详情 / Research details](https://chengshu228.github.io/projects/pipes/)　·　[迁移学习研究 / Transfer learning](https://chengshu228.github.io/papers/transfer/)　·　[多模态研究 / Multimodal sensing](https://chengshu228.github.io/papers/fusion/)　·　[物理约束研究 / Physics-informed modeling](https://chengshu228.github.io/papers/iahr-br/)　·　[综述论文与引用 / Review paper and citation](https://chengshu228.github.io/papers/review/)　·　[综述附表 S1–S8 / Review tables S1–S8](https://github.com/chengshu228/Challenges-in-Leak-Detection)
 
 #### 南方科技大学 · Southern University of Science and Technology
 
