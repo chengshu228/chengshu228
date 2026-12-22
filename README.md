@@ -8,82 +8,28 @@
 </p>
 
 <p align="center">
-  <a href="https://chengshu228.github.io/"><strong>个人主页</strong></a> &nbsp; · &nbsp; <a href="https://chengshu228.github.io/#projects">工程项目</a> &nbsp; · &nbsp; <a href="https://chengshu228.github.io/#experience">个人经历</a><br>
-  <a href="https://chengshu228.github.io/#papers">学术研究</a> &nbsp; · &nbsp; <a href="https://chengshu228.github.io/#articles">技术文章</a> &nbsp; · &nbsp; <a href="https://chengshu228.github.io/#about">关于我</a>
+  <a href="https://chengshu228.github.io/"><strong>主页&nbsp;Home</strong></a> &nbsp; <a href="https://chengshu228.github.io/#experience">经历&nbsp;CV</a> &nbsp; <a href="https://chengshu228.github.io/#papers">论文&nbsp;Papers</a> &nbsp; <a href="https://chengshu228.github.io/#articles">文章&nbsp;Blog</a>
 </p>
 
-我是一名具身智能算法工程师，现于上海从事机器人算法研发。博士毕业于中国科学院大学，曾在香港科技大学、香港理工大学和复旦大学从事科学研究。
+我为迎宾机器人开发视觉算法，判断访客是否在等候，也为它编排舞蹈。宇树 G1 的六段连跳是其中一项 MuJoCo 仿真试验。我还负责查房机器人的物品检测、垃圾识别与定位，并在仿真中验证单臂拾取与投放。
 
-我正在为我们的迎宾机器人编排舞蹈，用 Isaac Lab 训练运动控制策略，让它在起舞、转身换步和收尾时保持平衡。宇树 G1 的[六段连跳](https://chengshu228.github.io/assets/g1-six.mp4)是其中一项 MuJoCo 仿真试验。
+I choreograph dances for our reception robot and build vision algorithms to identify visitors waiting for help. In one MuJoCo experiment, I tested a six-part routine on a simulated Unitree G1. For our room inspection robot, I develop algorithms to detect objects and locate litter, then test single-arm pickup and disposal in simulation.
 
-我研究 VLA、WAM 和世界模型。在查房机器人项目中，我负责从客房图像中识别并定位垃圾。为筛选**单臂垃圾拾取**策略，我独立搭建了覆盖 50 项通用操作任务的 [RoboTwin 2.0](https://github.com/chengshu228/robotwin-eval-kit) 评测环境，按 19 个模型各自支持的任务比较成功率、跨场景泛化能力和 GPU 需求。我在 MuJoCo 中接入 π0.5 和 GR00T，模拟查房机器人用一只机械臂抓取、移动和投放垃圾。我还通过 ROS 2 将视觉算法部署到商用机器人上。
+## 代表项目 · Selected projects
 
-<details>
-<summary><strong>更多研究经历</strong></summary>
+<a href="https://chengshu228.github.io/projects/g1/index.html"><img align="right" width="25%" src="https://raw.githubusercontent.com/chengshu228/chengshu228.github.io/main/assets/g1-six-cover.webp" alt="G1 六段连跳仿真 · G1 dance simulation"></a>
 
-在香港科技大学，我主导香港创新及科技基金（ITF）资助的[智能管网项目](https://chengshu228.github.io/projects/pipes/)的算法研究，对接政府部门和合作企业。我用水力仿真数据预训练模型，再用少量现场数据微调。高层住宅现场测试中，泄漏检测 F1 达到 0.94。
+### [迎宾机器人｜舞蹈与平衡控制](https://chengshu228.github.io/projects/g1/index.html)
 
-在南方科技大学，我微调 FinBERT，识别[招聘文本](https://chengshu228.github.io/projects/esg/)中的环境与社会信息。在香港理工大学，我研究[房地产新闻主题与股价波动](https://chengshu228.github.io/projects/finance/)的关系。在复旦大学做博士后期间，我按中性粒细胞密度对[病理图像块](https://chengshu228.github.io/projects/wsi/)进行分级，也研究了如何[从质谱推断分子结构](https://chengshu228.github.io/index.html#papers/at/spectra)。
+用一套策略控制 G1 的 29 个关节，在 MuJoCo 中完成 **41.2 秒六段连跳**，在 **1,152 次主测试**中均保持全程跟踪。
 
-在中国科学院大学读博期间，我研究[太阳黑子、泉流量和地震序列](https://chengshu228.github.io/index.html#papers/study/thesis)，也用卷积网络识别[二维渗流](https://chengshu228.github.io/projects/lattice/)的临界状态。我还用自然语言处理方法分析了[中文公众评论](https://chengshu228.github.io/index.html#papers/at/nlp)中的话题和情感。从博士阶段至今，我积累了 8 年以上机器学习研究与工程实践经验。
+> [**Reception robot · Dance and balance**](https://chengshu228.github.io/projects/g1/index.html)<br>
+> In MuJoCo, one policy controlled all 29 G1 joints through a **41.2-second, six-part dance** and maintained tracking throughout **all 1,152 main trials**.
 
-</details>
-
-<details>
-<summary><strong>Research &amp; engineering in English</strong></summary>
-
-I’m an embodied AI engineer developing robotics algorithms in Shanghai. I earned my PhD at the University of Chinese Academy of Sciences and conducted research at the Hong Kong University of Science and Technology (HKUST), The Hong Kong Polytechnic University and Fudan University.
-
-I’m choreographing dances for our reception robot. I train motion policies in Isaac Lab to help it balance as it starts, turns, changes steps and stops. In one experiment, I simulated a [six-part dance](https://chengshu228.github.io/assets/g1-six.mp4) on the Unitree G1 in MuJoCo.
-
-I study vision-language-action (VLA) models, world action models (WAMs) and world models. For our room inspection robot, I work on identifying and locating litter in guest-room images. To select policies for **single-arm litter pickup**, I set up the 50-task [RoboTwin 2.0](https://github.com/chengshu228/robotwin-eval-kit) benchmark. For each of 19 models, I compared success rates on supported tasks, generalization across scenes and GPU requirements. In MuJoCo, I integrated π0.5 and GR00T to simulate a single arm grasping, moving and releasing litter. I use ROS 2 to deploy vision algorithms on commercial robots.
-
-At HKUST, I led algorithm research on a [smart water network project](https://chengshu228.github.io/projects/pipes/) funded by Hong Kong’s Innovation and Technology Fund (ITF) and worked with government and industry partners. I pretrained a leak detector on hydraulic simulations and fine-tuned it on a small set of field observations. It achieved an F1 score of 0.94 in a high-rise residential building.
-
-At Southern University of Science and Technology, I fine-tuned FinBERT to identify environmental and social information in [job postings](https://chengshu228.github.io/projects/esg/). At The Hong Kong Polytechnic University, I studied how [real estate news topics](https://chengshu228.github.io/projects/finance/) related to stock price movements. As a postdoctoral researcher at Fudan University, I graded [pathology image patches](https://chengshu228.github.io/projects/wsi/) by neutrophil density and studied how to [infer molecular structures from mass spectra](https://chengshu228.github.io/index.html#papers/at/spectra).
-
-During my PhD at the University of Chinese Academy of Sciences, I studied [sunspot, spring discharge and earthquake records](https://chengshu228.github.io/index.html#papers/study/thesis) and used convolutional networks to identify phase transitions in [two-dimensional percolation](https://chengshu228.github.io/projects/lattice/). I also used natural language processing to study topics and sentiment in [Chinese public comments](https://chengshu228.github.io/index.html#papers/at/nlp). Including my doctoral work, I have over eight years of experience in machine learning research and engineering.
-
-</details>
-
-[**RoboTwin 评测方法**](https://chengshu228.github.io/articles/robotwin/)　·　[**迎宾机器人舞蹈试验**](https://chengshu228.github.io/projects/g1/)　·　[**真机挥手实测**](https://chengshu228.github.io/articles/g1-wave/)
-
-## [核心技术 · Core technologies](https://chengshu228.github.io/#expertise)
-
-| 技术方向 · Focus area | 关键技术 · Technologies |
-| :--- | :--- |
-| **具身智能基础模型**<br>Foundation models for embodied AI | `VLA` `WAM` `World Model` `VLM` |
-| **机器人学习**<br>Robot learning | `Reinforcement Learning` `Imitation Learning` `Motion Tracking` |
-| **模型评测与选型**<br>Model evaluation &amp; selection | `RoboTwin 2.0` `Policy Evaluation` `Generalization` `GPU Profiling` |
-| **运动控制**<br>Motion control | `Motion Retargeting` `Whole-Body Control` `Sim-to-Sim` |
-| **机器人视觉感知**<br>Robot vision | `Object Detection` `YOLO` `Instance Segmentation` `Pose Estimation` |
-| **多模态感知与理解**<br>Multimodal perception &amp; understanding | `Qwen3-VL` `SAM 2.1` `Sensor Fusion` |
-| **物理仿真与迁移学习**<br>Physics simulation &amp; transfer learning | `Isaac Lab` `MuJoCo` `Sim-to-Real` `Transfer Learning` |
-| **机器人系统与部署**<br>Robotic systems &amp; deployment | `ROS 2` `DDS` `ONNX` `Linux` |
-
-## [代表项目 · Selected projects](https://chengshu228.github.io/index.html#projects)
+[仿真视频 · Demo](https://chengshu228.github.io/assets/g1-six.mp4) &nbsp; · &nbsp; [跟踪分析示例 · Code](https://github.com/chengshu228/g1-motion-lab)
 
 <details>
-<summary><strong>Four robotics projects in English</strong></summary>
-
-1. [**Reception robot · Dance and balance**](https://github.com/chengshu228/g1-motion-lab) · `Zhonglu` · *Development · Dec 2026 – Present* · [Project details](https://chengshu228.github.io/projects/g1/index.html)<br>
-   **Algorithm Engineer · Motion retargeting and whole-body control** · `Isaac Lab` `PPO` `MuJoCo` `ONNX`<br>
-   I’m choreographing dances for our reception robot. I use the Unitree G1 to study balance at the start, between steps and at the end of a routine. In one MuJoCo experiment, a single policy controlled all 29 joints through a [41.2-second six-part dance](https://chengshu228.github.io/assets/g1-six.mp4). This routine has only been tested in simulation. In the [Whip evaluation](https://chengshu228.github.io/assets/whip.mp4) with threefold mid-motion perturbations, the motion ended stably in 62 of 64 trials in Isaac Lab and 56 of 64 in MuJoCo. In a separate [hardware test](https://chengshu228.github.io/articles/g1-wave/), G1 completed 50 consecutive waves using arm control alone. Its built-in controller maintained balance.<br>
-   [GitHub · g1-motion-lab](https://github.com/chengshu228/g1-motion-lab) uses synthetic traces to compare tracking error and end-of-motion fluctuations offline.
-2. [**Room inspection robot · Litter detection and localization, single-arm pickup and disposal**](https://chengshu228.github.io/projects/arm/index.html) · `Zhonglu` · *Development · Oct 2026 – Present*<br>
-   **Algorithm Engineer · Litter detection, localization, policy selection and single-arm grasping** · `RoboTwin 2.0` `VLA/WAM` `MuJoCo` `π0.5` `GR00T`<br>
-   I work on identifying and locating litter in guest-room images and using cleanup instructions to guide a single-arm grasp. I tested **19 VLA and WAM models** on the RoboTwin tasks each supported. I [compared the 12 models with complete runs](https://chengshu228.github.io/articles/robotwin/) under identical conditions and recommended policies and GPU configurations.<br>
-   To check the actual pickup sequence, I integrated **π0.5 and GR00T** into the same MuJoCo scene. I compared two camera views with simulated object motion during each grasp, transfer and release. I delivered the code, scene settings and instructions. Testing in real rooms is ongoing, and hardware pickup success rates have yet to be measured.
-3. [**Reception robot · Vision and visitor intent**](https://chengshu228.github.io/projects/vision/index.html) · `Zhonglu` · *Development · Nov 2026 – Present*<br>
-   **Algorithm Engineer · Vision and visitor intent** · `OpenCV DNN` `ONNX` `ROS 2`<br>
-   I use calibrated cameras to distinguish guests waiting for help from passersby. The far-field rule checks whether the same person stays **1.5–2.5 meters** from the robot for **more than three seconds**. I also check body orientation and reset the timer when tracking is ambiguous.
-4. [**Room inspection robot · Object detection**](https://chengshu228.github.io/projects/inspect/index.html) · `Zhonglu` · *Development · Oct 2026 – Present*<br>
-   **Algorithm Engineer · Object recognition and placement checks** · `Object detection` `Geometric checks` `ROS 2`<br>
-   I check whether shower heads are back in their holders and whether toiletries are present and correctly placed. I tested the [shower head placement rules](https://chengshu228.github.io/articles/shower-geometry/) offline on 31 manually annotated holder samples. The ROS 2 service returns “unknown” if required points are missing. I audited **630 bounding boxes for toiletries across 252 images**. With manually annotated geometry, the service classified **16/16 validation samples** and **15/15 test samples** correctly. This test covered the geometric rule alone. End-to-end performance on raw images remains unmeasured.
-
-</details>
-
-### 1. [迎宾机器人｜舞蹈与平衡控制](https://github.com/chengshu228/g1-motion-lab)
+<summary>舞段测试与独立真机实验 · Dance trials and hardware waving test</summary>
 
 `中露科技`　·　**研发时期 · 2026.12 – 至今**　·　[项目详情](https://chengshu228.github.io/projects/g1/index.html)<br>
 **算法工程师 · 动作重定向与全身控制** · `Isaac Lab` `PPO` `MuJoCo` `ONNX`
@@ -108,7 +54,28 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 [**GitHub · g1-motion-lab**](https://github.com/chengshu228/g1-motion-lab)　用合成轨迹离线比较全程跟踪误差与动作收尾时的波动。
 
-### 2. [查房机器人｜垃圾识别与定位、单臂拾取与投放](https://chengshu228.github.io/projects/arm/index.html)
+**Zhonglu** · *Development · Dec 2026 – Present*<br>
+**Algorithm Engineer · Motion retargeting and whole-body control** · `Isaac Lab` `PPO` `MuJoCo` `ONNX`
+
+I’m choreographing dances for our reception robot. I use the Unitree G1 to study balance at the start, between steps and at the end of a routine. In one MuJoCo experiment, a single policy controlled all 29 joints through a [41.2-second six-part dance](https://chengshu228.github.io/assets/g1-six.mp4). This routine has only been tested in simulation. In the [Whip evaluation](https://chengshu228.github.io/assets/whip.mp4) with threefold mid-motion perturbations, the motion ended stably in 62 of 64 trials in Isaac Lab and 56 of 64 in MuJoCo. In a separate [hardware test](https://chengshu228.github.io/articles/g1-wave/), G1 completed 50 consecutive waves using arm control alone. Its built-in controller maintained balance.
+
+[GitHub · g1-motion-lab](https://github.com/chengshu228/g1-motion-lab) uses synthetic traces to compare tracking error and end-of-motion fluctuations offline.
+
+</details>
+
+<a href="https://chengshu228.github.io/projects/arm/index.html"><img align="right" width="25%" src="https://raw.githubusercontent.com/chengshu228/chengshu228.github.io/main/assets/arm-preview.svg" alt="机械臂拾取示意图 · Single-arm pickup illustration"></a>
+
+### [查房机器人｜垃圾识别与定位、单臂拾取与投放](https://chengshu228.github.io/projects/arm/index.html)
+
+我用 RoboTwin 2.0 评测了 **19 个 VLA/WAM 模型**，提出选型和 GPU 配置建议。随后在 MuJoCo 中接入 **π0.5 和 GR00T**，用两路相机核对单臂抓取、移动和投放垃圾的过程。
+
+> [**Room inspection robot · Litter detection and localization, single-arm pickup and disposal**](https://chengshu228.github.io/projects/arm/index.html)<br>
+> I evaluated **19 VLA and WAM models** in RoboTwin 2.0 and recommended policies and GPU configurations. I then integrated **π0.5 and GR00T** in MuJoCo and checked each grasp, transfer and release from two camera views.
+
+[模型评测 · Benchmark](https://chengshu228.github.io/articles/robotwin/) &nbsp; · &nbsp; [评测示例 · Code](https://github.com/chengshu228/robotwin-eval-kit)
+
+<details>
+<summary>选型与仿真验证 · Policy selection and simulation</summary>
 
 `中露科技`　·　**研发时期 · 2026.10 – 至今**<br>
 **算法工程师 · 垃圾识别与定位、模型选型及单臂抓取** · `RoboTwin 2.0` `VLA/WAM` `MuJoCo` `π0.5` `GR00T`
@@ -119,7 +86,28 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 为了验证单臂能否夹稳垃圾并送到指定位置，我在 MuJoCo 的同一场景中接入 **π0.5 和 GR00T**，对照两路相机画面与物体运动，逐步检查抓取、移动和投放。我交付了仿真代码、场景配置和操作文档。真实客房中的垃圾识别、定位与抓取仍在联调，尚未统计真机拾取成功率。
 
-### 3. [迎宾机器人｜视觉感知与意图判断](https://chengshu228.github.io/projects/vision/index.html)
+**Zhonglu** · *Development · Oct 2026 – Present*<br>
+**Algorithm Engineer · Litter detection, localization, policy selection and single-arm grasping** · `RoboTwin 2.0` `VLA/WAM` `MuJoCo` `π0.5` `GR00T`
+
+I work on identifying and locating litter in guest-room images and using cleanup instructions to guide a single-arm grasp. I tested **19 VLA and WAM models** on the RoboTwin tasks each supported. I [compared the 12 models with complete runs](https://chengshu228.github.io/articles/robotwin/) under identical conditions and recommended policies and GPU configurations.
+
+To check the actual pickup sequence, I integrated **π0.5 and GR00T** into the same MuJoCo scene. I compared two camera views with simulated object motion during each grasp, transfer and release. I delivered the code, scene settings and instructions. Testing in real rooms is ongoing, and hardware pickup success rates have yet to be measured.
+
+</details>
+
+<a href="https://chengshu228.github.io/projects/vision/index.html"><img align="right" width="25%" src="https://raw.githubusercontent.com/chengshu228/chengshu228.github.io/main/assets/scene-1.webp" alt="访客跟踪示意图 · Visitor tracking illustration"></a>
+
+### [迎宾机器人｜视觉感知与意图判断](https://chengshu228.github.io/projects/vision/index.html)
+
+结合访客的距离、朝向和停留时间区分路过与等候，并在**视觉测试台、ROS 2 消息和接收端**逐项核对同一次观测。
+
+> [**Reception robot · Vision and visitor intent**](https://chengshu228.github.io/projects/vision/index.html)<br>
+> I used distance, orientation and dwell time to identify waiting visitors, then checked each observation across **the vision test bench, ROS 2 messages and receiving service**.
+
+[访客跟踪与问候 · Greeting logic](https://chengshu228.github.io/articles/greeting-agent/)
+
+<details>
+<summary>判定规则与联调 · Decision rules and integration</summary>
 
 `中露科技`　·　**研发时期 · 2026.11 – 至今**<br>
 **算法工程师 · 视觉感知与意图判断** · `OpenCV DNN` `ONNX` `ROS 2`
@@ -128,7 +116,26 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 我还使用 Qwen3-VL 和 SAM 2.1 在图像和视频中定位目标、分割物体并逐帧提取轮廓。联调时，我在**视觉测试台、ROS 2 消息和下游接收端**逐项核对同一条观测，区分识别误差和传输问题。
 
-### 4. [查房机器人｜物品检测](https://chengshu228.github.io/projects/inspect/index.html)
+**Zhonglu** · *Development · Nov 2026 – Present*<br>
+**Algorithm Engineer · Vision and visitor intent** · `OpenCV DNN` `ONNX` `ROS 2`
+
+I use calibrated cameras to distinguish guests waiting for help from passersby. The far-field rule checks whether the same person stays **1.5–2.5 meters** from the robot for **more than three seconds**. I also check body orientation and reset the timer when tracking is ambiguous.
+
+</details>
+
+<a href="https://chengshu228.github.io/projects/inspect/index.html"><img align="right" width="25%" src="https://raw.githubusercontent.com/chengshu228/chengshu228.github.io/main/assets/scene-2.webp" alt="花洒归位检测示意图 · Shower head inspection illustration"></a>
+
+### [查房机器人｜物品检测](https://chengshu228.github.io/projects/inspect/index.html)
+
+将花洒归位规则封装为 ROS 2 服务，离线回放**人工标注的支架样本**，验证集 **16/16、测试集 15/15** 均判定正确。
+
+> [**Room inspection robot · Object detection**](https://chengshu228.github.io/projects/inspect/index.html)<br>
+> I built a ROS 2 service to check shower head placement and correctly classified **16/16 validation and 15/15 test cases** in offline replay using **manual annotations**.
+
+[花洒归位规则 · Placement checks](https://chengshu228.github.io/articles/shower-geometry/)
+
+<details>
+<summary>样本与验证范围 · Samples and evaluation scope</summary>
 
 `中露科技`　·　**研发时期 · 2026.10 – 至今**<br>
 **算法工程师 · 客房物品识别与归位判断** · `目标检测` `几何判定` `ROS 2`
@@ -139,9 +146,22 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 我还核查了 **252 张图片中的 630 个洗护用品标注框**。按原始场景划分数据后，花洒归位规则在验证集上判对 **16/16**，在测试集上判对 **15/15**。这项结果仅适用于人工标注下的几何规则，从原始图像到归位判断的端到端准确率尚未验证。
 
-[查看全部 4 个工程项目 · View all 4 engineering projects](https://chengshu228.github.io/index.html#projects) &nbsp; · &nbsp; [学术成果 · Publications](https://chengshu228.github.io/#papers/publications)
+**Zhonglu** · *Development · Oct 2026 – Present*<br>
+**Algorithm Engineer · Object recognition and placement checks** · `Object detection` `Geometric checks` `ROS 2`
 
-## [技术文章 · Technical writing](https://chengshu228.github.io/#articles)
+I check whether shower heads are back in their holders and whether toiletries are present and correctly placed. I tested the [shower head placement rules](https://chengshu228.github.io/articles/shower-geometry/) offline on 31 manually annotated holder samples. The ROS 2 service returns “unknown” if required points are missing. I audited **630 bounding boxes for toiletries across 252 images**. With manually annotated geometry, the service classified **16/16 validation samples** and **15/15 test samples** correctly. This test covered the geometric rule alone. End-to-end performance on raw images remains unmeasured.
+
+</details>
+
+## 技术文章 · Technical writing
+
+- [如何用 RoboTwin 为单臂垃圾拾取筛选策略？](https://chengshu228.github.io/articles/robotwin/)　Shortlisting policies for single-arm pickup
+- [用 GPU 服务器远程控制宇树 G1 挥手](https://chengshu228.github.io/articles/g1-wave/)　Remote control of the G1 on hardware
+- [迎宾机器人如何避免反复问好？](https://chengshu228.github.io/articles/greeting-agent/)　Avoiding repeated greetings
+- [花洒挂好了吗？用两条线段判断是否归位](https://chengshu228.github.io/articles/shower-geometry/)　Checking placement with two line segments
+
+<details>
+<summary>RoboTwin 评测方法与样本范围 · Benchmark design and coverage</summary>
 
 ### [如何用 RoboTwin 为单臂垃圾拾取筛选策略？ · Using RoboTwin to shortlist policies for single-arm litter pickup](https://chengshu228.github.io/articles/robotwin/)
 
@@ -156,6 +176,62 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 文章对比了其中 **12 个模型**在相同任务、场景和回合数下的实测结果。配套 GitHub 示例使用合成数据，演示缺失回合如何影响成功率比较。
 
 To shortlist policies for single-arm litter pickup, I compared **19 VLA/WAM models** on the tasks each supported in the 50-task RoboTwin suite. I assessed success rates, generalization and GPU requirements. The article reports results for the **12 models** that completed the same set of trials. Each complete run covers 1,000 episodes across standard and randomized scenes. I report partial runs and results from papers separately. The GitHub example uses synthetic data to show how missing episodes can affect comparisons.
+
+</details>
+
+## 个人经历与研究 · Experience and research
+
+<details>
+<summary><strong>关于我 · About me</strong></summary>
+
+我是一名具身智能算法工程师，现于上海从事机器人算法研发。博士毕业于中国科学院大学，曾在香港科技大学、香港理工大学和复旦大学从事科学研究。
+
+我正在为我们的迎宾机器人编排舞蹈，用 Isaac Lab 训练运动控制策略，让它在起舞、转身换步和收尾时保持平衡。宇树 G1 的[六段连跳](https://chengshu228.github.io/assets/g1-six.mp4)是其中一项 MuJoCo 仿真试验。
+
+我研究 VLA、WAM 和世界模型。在查房机器人项目中，我负责从客房图像中识别并定位垃圾。为筛选**单臂垃圾拾取**策略，我独立搭建了覆盖 50 项通用操作任务的 [RoboTwin 2.0](https://github.com/chengshu228/robotwin-eval-kit) 评测环境，按 19 个模型各自支持的任务比较成功率、跨场景泛化能力和 GPU 需求。我在 MuJoCo 中接入 π0.5 和 GR00T，模拟查房机器人用一只机械臂抓取、移动和投放垃圾。我还通过 ROS 2 将视觉算法部署到商用机器人上。
+
+在香港科技大学，我主导香港创新及科技基金（ITF）资助的[智能管网项目](https://chengshu228.github.io/projects/pipes/)的算法研究，对接政府部门和合作企业。我用水力仿真数据预训练模型，再用少量现场数据微调。高层住宅现场测试中，泄漏检测 F1 达到 0.94。
+
+在南方科技大学，我微调 FinBERT，识别[招聘文本](https://chengshu228.github.io/projects/esg/)中的环境与社会信息。在香港理工大学，我研究[房地产新闻主题与股价波动](https://chengshu228.github.io/projects/finance/)的关系。在复旦大学做博士后期间，我按中性粒细胞密度对[病理图像块](https://chengshu228.github.io/projects/wsi/)进行分级，也研究了如何[从质谱推断分子结构](https://chengshu228.github.io/index.html#papers/at/spectra)。
+
+在中国科学院大学读博期间，我研究[太阳黑子、泉流量和地震序列](https://chengshu228.github.io/index.html#papers/study/thesis)，也用卷积网络识别[二维渗流](https://chengshu228.github.io/projects/lattice/)的临界状态。我还用自然语言处理方法分析了[中文公众评论](https://chengshu228.github.io/index.html#papers/at/nlp)中的话题和情感。从博士阶段至今，我积累了 8 年以上机器学习研究与工程实践经验。
+
+I’m an embodied AI engineer developing robotics algorithms in Shanghai. I earned my PhD at the University of Chinese Academy of Sciences and conducted research at the Hong Kong University of Science and Technology (HKUST), The Hong Kong Polytechnic University and Fudan University.
+
+I’m choreographing dances for our reception robot. I train motion policies in Isaac Lab to help it balance as it starts, turns, changes steps and stops. In one experiment, I simulated a [six-part dance](https://chengshu228.github.io/assets/g1-six.mp4) on the Unitree G1 in MuJoCo.
+
+I study vision-language-action (VLA) models, world action models (WAMs) and world models. For our room inspection robot, I work on identifying and locating litter in guest-room images. To select policies for **single-arm litter pickup**, I set up the 50-task [RoboTwin 2.0](https://github.com/chengshu228/robotwin-eval-kit) benchmark. For each of 19 models, I compared success rates on supported tasks, generalization across scenes and GPU requirements. In MuJoCo, I integrated π0.5 and GR00T to simulate a single arm grasping, moving and releasing litter. I use ROS 2 to deploy vision algorithms on commercial robots.
+
+At HKUST, I led algorithm research on a [smart water network project](https://chengshu228.github.io/projects/pipes/) funded by Hong Kong’s Innovation and Technology Fund (ITF) and worked with government and industry partners. I pretrained a leak detector on hydraulic simulations and fine-tuned it on a small set of field observations. It achieved an F1 score of 0.94 in a high-rise residential building.
+
+At Southern University of Science and Technology, I fine-tuned FinBERT to identify environmental and social information in [job postings](https://chengshu228.github.io/projects/esg/). At The Hong Kong Polytechnic University, I studied how [real estate news topics](https://chengshu228.github.io/projects/finance/) related to stock price movements. As a postdoctoral researcher at Fudan University, I graded [pathology image patches](https://chengshu228.github.io/projects/wsi/) by neutrophil density and studied how to [infer molecular structures from mass spectra](https://chengshu228.github.io/index.html#papers/at/spectra).
+
+During my PhD at the University of Chinese Academy of Sciences, I studied [sunspot, spring discharge and earthquake records](https://chengshu228.github.io/index.html#papers/study/thesis) and used convolutional networks to identify phase transitions in [two-dimensional percolation](https://chengshu228.github.io/projects/lattice/). I also used natural language processing to study topics and sentiment in [Chinese public comments](https://chengshu228.github.io/index.html#papers/at/nlp). Including my doctoral work, I have over eight years of experience in machine learning research and engineering.
+
+[完整介绍 · Full profile](https://chengshu228.github.io/#about)　·　[工程项目 · Engineering projects](https://chengshu228.github.io/#projects)
+
+</details>
+
+<details>
+<summary><strong>核心技术 · Core technologies</strong></summary>
+
+## [核心技术 · Core technologies](https://chengshu228.github.io/#expertise)
+
+| 技术方向 · Focus area | 关键技术 · Technologies |
+| :--- | :--- |
+| **具身智能基础模型**<br>Foundation models for embodied AI | `VLA` `WAM` `World Model` `VLM` |
+| **机器人学习**<br>Robot learning | `Reinforcement Learning` `Imitation Learning` `Motion Tracking` |
+| **模型评测与选型**<br>Model evaluation &amp; selection | `RoboTwin 2.0` `Policy Evaluation` `Generalization` `GPU Profiling` |
+| **运动控制**<br>Motion control | `Motion Retargeting` `Whole-Body Control` `Sim-to-Sim` |
+| **机器人视觉感知**<br>Robot vision | `Object Detection` `YOLO` `Instance Segmentation` `Pose Estimation` |
+| **多模态感知与理解**<br>Multimodal perception &amp; understanding | `Qwen3-VL` `SAM 2.1` `Sensor Fusion` |
+| **物理仿真与迁移学习**<br>Physics simulation &amp; transfer learning | `Isaac Lab` `MuJoCo` `Sim-to-Real` `Transfer Learning` |
+| **机器人系统与部署**<br>Robotic systems &amp; deployment | `ROS 2` `DDS` `ONNX` `Linux` |
+
+</details>
+
+<details>
+<summary><strong>工作与合作 · Work and collaborations</strong></summary>
 
 ## [工作与合作 · Work &amp; research](https://chengshu228.github.io/#experience/job)
 
@@ -306,6 +382,11 @@ To shortlist policies for single-arm litter pickup, I compared **19 VLA/WAM mode
   </tr>
 </table>
 
+</details>
+
+<details>
+<summary><strong>教育经历 · Education</strong></summary>
+
 ## [教育经历 · Education](https://chengshu228.github.io/#experience/education)
 
 <table>
@@ -349,9 +430,10 @@ To shortlist policies for single-arm litter pickup, I compared **19 VLA/WAM mode
   </tr>
 </table>
 
-## [学术研究 · Research](https://chengshu228.github.io/#papers)
+</details>
 
-[科研经历 · Research Projects](#科研经历--research-projects)　 /　 [学术成果 · Publications](#学术成果--publications)
+<details>
+<summary><strong>科研经历 · Research projects</strong></summary>
 
 我在云南大学学习计量经济学与多因素分析。博士期间，我师从石耀霖院士，研究多尺度时间序列，参与了两项国家自然科学基金联合项目。后来，我把机器学习方法用于高层建筑供水管网的泄漏检测。
 
@@ -513,6 +595,11 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 - **Unsupervised learning**　I used principal component analysis (PCA) and K-means clustering to study the transition in unlabeled data. PCA captured information about site occupation probability but did not recover the order parameter that describes connectivity as effectively. We posted “Machine Learning Percolation Model” on arXiv in 2021 and released the code in 2022.
 
 [研究详情 / Research details](https://chengshu228.github.io/projects/lattice/)　·　[预印本 / Preprint](https://arxiv.org/abs/2101.08928)　·　[GitHub](https://github.com/chengshu228/Percolation_Model_ML)
+
+</details>
+
+<details>
+<summary><strong>学术成果与引用 · Publications and citations</strong></summary>
 
 ### [学术成果 · Publications](https://chengshu228.github.io/#papers/publications)
 
@@ -853,7 +940,10 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
   </tr>
 </table>
 
-#### 博士论文 · Doctoral dissertation
+</details>
+
+<details>
+<summary><strong>博士论文 · Doctoral dissertation</strong></summary>
 
 [《基于机器学习的时间序列分析：以太阳黑子、泉流量和地震预报为例》](https://github.com/chengshu228/phd-thesis)<br>
 [*Time series analysis based on machine learning: The cases of sunspot, spring discharge and earthquake prediction*](https://github.com/chengshu228/phd-thesis)
@@ -875,7 +965,10 @@ The citation follows the December 2021 title page. The degree was awarded in 202
         <a href="https://chengshu228.github.io/index.html#papers/study/thesis">复制 APA 或 BibTeX · Copy APA or BibTeX</a>
       </details>
 
-#### 研究代码 · Research code
+</details>
+
+<details>
+<summary><strong>研究代码 · Research code</strong></summary>
 
 - [**质谱与分子结构 · Mass spectra and molecular structures**](https://github.com/chengshu228/MassSpectra) · [复旦博士后研究 · Postdoctoral research at Fudan](https://chengshu228.github.io/index.html#papers/at/spectra)<br>
   用 Seq2Seq 和 Transformer 从谱峰序列生成候选分子的 SMILES 字符串。<br>
@@ -898,6 +991,10 @@ The citation follows the December 2021 title page. The degree was awarded in 202
 - [**二维渗流 · 2D percolation**](https://github.com/chengshu228/Percolation_Model_ML) · [研究详情 · Research details](https://chengshu228.github.io/projects/lattice/index.html)<br>
   比较四种卷积网络，并用变分自编码器生成扰动样本，研究渗流临界状态的识别。<br>
   I compared four CNN architectures and used a variational autoencoder to generate perturbed samples for identifying the percolation threshold.
+
+</details>
+
+[工程项目 · Projects](https://chengshu228.github.io/index.html#projects) &nbsp; · &nbsp; [技术方向 · Expertise](https://chengshu228.github.io/#expertise) &nbsp; · &nbsp; [论文 · Publications](https://chengshu228.github.io/#papers/publications)
 
 ---
 
