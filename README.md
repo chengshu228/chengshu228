@@ -2,7 +2,7 @@
 <a href="https://chengshu228.github.io/">
   <picture>
     <source media="(max-width: 600px)" srcset="./profile-mobile.svg">
-    <img width="100%" src="./profile.svg" alt="程术 Shu Cheng · 具身智能算法工程师 · 地球物理学博士">
+    <img width="100%" src="./profile.svg" alt="程术 Shu Cheng · 具身智能算法工程师 · 中国科学院大学博士">
   </picture>
 </a>
 </p>
