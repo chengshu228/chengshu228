@@ -38,7 +38,7 @@ My other projects include analyzing time series, classifying pathology image pat
 
 </details>
 
-[**RoboTwin 评测方法**](https://chengshu228.github.io/projects/robotwin/)　·　[**G1 六段连跳仿真**](https://chengshu228.github.io/projects/g1/)　·　[**真机挥手实测**](https://chengshu228.github.io/articles/g1-wave/)
+[**RoboTwin 评测方法**](https://chengshu228.github.io/projects/robotwin/)　·　[**G1 机器人舞蹈**](https://chengshu228.github.io/projects/g1/)　·　[**真机挥手实测**](https://chengshu228.github.io/articles/g1-wave/)
 
 ## [核心技术 · Core technologies](https://chengshu228.github.io/#expertise)
 
@@ -53,23 +53,31 @@ My other projects include analyzing time series, classifying pathology image pat
 | **物理仿真与迁移学习**<br>Physics simulation &amp; transfer learning | `Isaac Lab` `MuJoCo` `Sim-to-Real` `Transfer Learning` |
 | **机器人系统与部署**<br>Robotic systems &amp; deployment | `ROS 2` `DDS` `ONNX` `Linux` |
 
-## 代表项目 · Selected projects
+## [代表项目 · Selected projects](https://chengshu228.github.io/#projects)
 
 <details>
 <summary><strong>Six projects in English</strong></summary>
 
-- [**RoboTwin 2.0**](https://chengshu228.github.io/projects/robotwin/) I compared 19 VLA/WAM models across a 50-task suite. A full run covers 1,000 episodes. I reported partial runs and published results separately.<br>
+- [**RoboTwin 2.0**](https://chengshu228.github.io/projects/robotwin/) · *Development · Oct 2026 – Present*<br>
+  I compared 19 VLA/WAM models across a 50-task suite. A full run covers 1,000 episodes. I reported partial runs and published results separately.<br>
   [GitHub · robotwin-eval-kit](https://github.com/chengshu228/robotwin-eval-kit) uses synthetic episodes to show how missing runs affect success-rate comparisons.
-- [**Unitree G1**](https://chengshu228.github.io/projects/g1/) The [six-part dance](https://chengshu228.github.io/assets/g1-six.mp4) is a MuJoCo demo. In a separate [Whip evaluation](https://chengshu228.github.io/assets/whip.mp4) with threefold mid-motion perturbations, the motion ended stably in 62 of 64 trials in Isaac Lab and 56 of 64 in MuJoCo. The [physical robot](https://chengshu228.github.io/articles/g1-wave/) completed 50 consecutive waves using arm control alone. Its built-in controller maintained balance.<br>
+- [**Unitree G1 robot dance and whole-body control**](https://chengshu228.github.io/projects/g1/) · *Development · Dec 2026 – Present*<br>
+  I’m developing dance routines for hotel receptions, with a focus on balance as G1 starts, changes steps and stops. One milestone is a [41.2-second six-part dance](https://chengshu228.github.io/assets/g1-six.mp4) in MuJoCo. A single policy controlled all 29 joints. This routine has only been tested in simulation. In the [Whip evaluation](https://chengshu228.github.io/assets/whip.mp4) with threefold mid-motion perturbations, the motion ended stably in 62 of 64 trials in Isaac Lab and 56 of 64 in MuJoCo. In a separate [hardware test](https://chengshu228.github.io/articles/g1-wave/), G1 completed 50 consecutive waves using arm control alone. Its built-in controller maintained balance.<br>
   [GitHub · g1-motion-lab](https://github.com/chengshu228/g1-motion-lab) uses synthetic traces to compare tracking error and end-of-motion fluctuations offline.
-- [**Robot arm manipulation**](https://chengshu228.github.io/projects/arm/) I tested a controller and the π0.5 policy in two MuJoCo scenes for opening lids and picking up and placing objects.
-- [**Reception robot**](https://chengshu228.github.io/projects/vision/) I used camera calibration, body orientation and dwell time to distinguish visitors waiting for help from people walking past.
-- [**Smart water networks**](https://chengshu228.github.io/projects/pipes/) A leak detector pretrained on hydraulic simulations and fine-tuned on field data achieved an F1 score of 0.94 in a high-rise residential building.
-- [**Fault inversion and seismic catalogs**](https://chengshu228.github.io/projects/fault/) I used CNNs to infer fault parameters from station displacements and LSTMs to model historical earthquake sequences.
+- [**Robot arm manipulation**](https://chengshu228.github.io/projects/arm/) · *Development · Oct 2026 – Present*<br>
+  I tested a controller and the π0.5 policy in two MuJoCo scenes for opening lids and picking up and placing objects.
+- [**Reception robot**](https://chengshu228.github.io/projects/vision/) · *Development · Nov 2026 – Present*<br>
+  I used camera calibration, body orientation and dwell time to distinguish visitors waiting for help from people walking past.
+- [**Smart water networks**](https://chengshu228.github.io/projects/pipes/) · *Development · Sep 2024 – Dec 2025*<br>
+  A leak detector pretrained on hydraulic simulations and fine-tuned on field data achieved an F1 score of 0.94 in a high-rise residential building.
+- [**Fault inversion and seismic catalogs**](https://chengshu228.github.io/projects/fault/) · *Code updates · Jul 2022 – Oct 2022*<br>
+  I used CNNs to infer fault parameters from station displacements and LSTMs to model historical earthquake sequences.
 
 </details>
 
 ### [RoboTwin 2.0 · 双臂操作策略评测](https://chengshu228.github.io/projects/robotwin/)
+
+**研发时期 · 2026.10 – 至今**
 
 我对比了 **19 个 VLA/WAM 模型**的任务成功率、跨场景表现和 GPU 需求，整理成选型报告。候选模型包括 π0.5、VLAct、OpenWAM、SmolVLA、FastWAM、Efficient-WAM 和 Zero-WAM。
 
@@ -77,11 +85,15 @@ My other projects include analyzing time series, classifying pathology image pat
 
 [**GitHub · robotwin-eval-kit**](https://github.com/chengshu228/robotwin-eval-kit)　用合成数据演示缺失回合如何影响成功率比较。
 
-### [宇树 G1 · 从单目视频到全身动作](https://chengshu228.github.io/projects/g1/)
+### [宇树 G1 机器人舞蹈与全身运动控制](https://chengshu228.github.io/projects/g1/)
 
-我把 Whip 舞段映射到 G1 的 **29 个关节**。为解决起步和收尾时容易失衡的问题，我根据支撑脚设计过渡动作，并在训练时随机改变质量、摩擦和关节参数。
+**研发时期 · 2026.12 – 至今**
 
-[▶ 41 秒六段连跳 · MuJoCo](https://chengshu228.github.io/assets/g1-six.mp4) &nbsp; · &nbsp; [▶ 23 秒 Whip 双仿真对比](https://chengshu228.github.io/assets/whip.mp4) &nbsp; · &nbsp; [实验与判定标准](https://chengshu228.github.io/projects/g1/)
+我正在为酒店迎宾表演开发 G1 的舞蹈动作。我把单目视频中的人体动作映射到机器人的 **29 个关节**，用强化学习训练跟踪策略，重点解决起舞、转身换步和收势时的平衡问题。
+
+**阶段性成果 · [六段连跳仿真](https://chengshu228.github.io/assets/g1-six.mp4)**　同一套策略让 G1 从站立起步，连续完成六段舞步并回到站姿，全程 **41.2 秒**。这段舞蹈目前只在 MuJoCo 中验证。[查看九种工况下的测试结果](https://chengshu228.github.io/projects/g1/)
+
+**阶段性成果 · [Whip 舞段跨仿真验证](https://chengshu228.github.io/assets/whip.mp4)**　我根据支撑脚设计过渡动作，在训练时随机改变质量、摩擦和关节参数，改善起步和收尾的稳定性。
 
 我分别测试轻微起步扰动和两种强度的中途扰动。每组 **64 次仿真**，下表记录原策略 → 优化后策略的稳定收尾次数。
 
@@ -91,17 +103,21 @@ My other projects include analyzing time series, classifying pathology image pat
 | 中途 | 7→**64** | 0→**64** |
 | 中途 3× | 9→**62** | 4→**56** |
 
-三倍中途扰动下，优化后的策略在 MuJoCo 中仍有 8 次未能稳定收尾。表中数据只对应 Whip 舞段，六段连跳是独立的仿真演示。真机适配仅涉及双臂，站立由原运控系统负责。
+表中数据仅对应 Whip 舞段。三倍中途扰动下，优化后的策略在 MuJoCo 中仍有 8 次未能稳定收尾。
 
-[**G1 真机 · 远程挥手实测**](https://chengshu228.github.io/articles/g1-wave/)　服务器跨网段下发任务，由板载程序执行。调整动作后，G1 在一轮测试中连续挥手 **50 次**。三轮测试中，从服务器发令到检测到右肘起动的平均延迟约为 **0.56 秒**，完整抬手动作耗时 3.5 秒。
+[**独立真机测试 · 远程挥手**](https://chengshu228.github.io/articles/g1-wave/)　服务器跨网段下发任务，板载程序控制双臂，原运控系统维持站立。调整动作后，G1 在一轮测试中连续挥手 **50 次**。三轮测试中，从服务器发令到检测到右肘起动的平均延迟约为 **0.56 秒**，完整抬手动作耗时 3.5 秒。
 
 [**GitHub · g1-motion-lab**](https://github.com/chengshu228/g1-motion-lab)　用合成轨迹离线比较全程跟踪误差与动作收尾时的波动。
 
 ### [机械臂仿真 · 开盖与取放](https://chengshu228.github.io/projects/arm/)
 
+**研发时期 · 2026.10 – 至今**
+
 我在 MuJoCo 中搭建了开盖和物品取放两个场景，验证物体接触和双相机渲染，接入控制器与 π0.5 策略，整理可重复运行的场景配置。
 
 ### [迎宾机器人 · 什么时候该打招呼？](https://chengshu228.github.io/projects/vision/)
+
+**研发时期 · 2026.11 – 至今**
 
 我结合相机标定、人体朝向和停留时间，区分路过的行人和等候的访客。远场判定要求访客在 **1.5–2.5 米**范围内连续停留**超过 3 秒**。遇到漏检、跟踪歧义或时间戳异常时，系统重新计时，避免把两个人的停留时间相加。
 
@@ -109,17 +125,44 @@ My other projects include analyzing time series, classifying pathology image pat
 
 ### [香港科技大学 · 高层住宅供水管网泄漏检测](https://chengshu228.github.io/projects/pipes/)
 
+**研发时期 · 2024.09 – 2025.12**
+
 我用水力仿真数据预训练 1D-CNN，再用少量现场标注数据微调。高层住宅现场测试中，泄漏检测 **F1 达到 0.94**。在另一组[关阀实验](https://chengshu228.github.io/papers/fusion/)中，仅用压力信号的 F1 为 0.9851，加入流量信号后升至 0.9924。这个差值可以帮助判断增设流量传感器是否值得。
 
 ### [断层反演与地震序列建模](https://chengshu228.github.io/projects/fault/)
+
+**代码更新 · 2022.07 – 2022.10**
 
 我用[卷积神经网络](https://github.com/chengshu228/Fault_Inverse_CNN)研究测站位移与断层参数之间的关系，并用 [LSTM](https://github.com/chengshu228/Earthquake_LSTM) 分析南加州、日本和川滇地区的历史地震序列。
 
 ## 其他项目 · More projects
 
-- [**客房巡检 · 花洒归位判定**](https://chengshu228.github.io/projects/inspect/)　我把手柄与支架的相对位置拆成三项几何检查，分别判断夹角、交点位置和交点到手柄的距离。判定逻辑封装为 ROS 2 服务，用 **31 个支架样本**离线回放。缺少有效标注时，服务返回“未知”。
-- [**复旦大学 · 病理视觉**](https://chengshu228.github.io/projects/wsi/)　我用迁移学习按中性粒细胞密度对 **5 万余个病理图像块**进行三级分类，图像块分类准确率为 **96%**。
-- [**南方科技大学 · 招聘文本研究**](https://chengshu228.github.io/projects/esg/)　我参与清洗约 **3 TB** 非结构化招聘文本，结合大语言模型标注与人工复核，微调 FinBERT 区分环境、社会和非 ESG 文本。
+- [**客房巡检 · 花洒归位判定**](https://chengshu228.github.io/projects/inspect/) · **2026.10 – 至今**<br>
+  我把手柄与支架的相对位置拆成三项几何检查，分别判断夹角、交点位置和交点到手柄的距离。判定逻辑封装为 ROS 2 服务，用 **31 个支架样本**离线回放。缺少有效标注时，服务返回“未知”。<br>
+  *Guest-room inspection · Shower-head placement · Oct 2026 – Present*<br>
+  I checked the angle, intersection and distance between a shower handle and its holder. I replayed 31 samples offline and returned “unknown” when annotations were missing.
+- [**复旦大学 · 病理视觉**](https://chengshu228.github.io/projects/wsi/) · **2022.03 – 2023.04**<br>
+  我用迁移学习按中性粒细胞密度对 **5 万余个病理图像块**进行三级分类，图像块分类准确率为 **96%**。<br>
+  *Fudan University · Pathology images · Mar 2022 – Apr 2023*<br>
+  I classified over 50,000 image patches into three neutrophil-density grades with 96% patch-level accuracy.
+- [**南方科技大学 · 招聘文本研究**](https://chengshu228.github.io/projects/esg/) · **2024.04 – 2024.08**<br>
+  我参与清洗约 **3 TB** 非结构化招聘文本，结合大语言模型标注与人工复核，微调 FinBERT 区分环境、社会和非 ESG 文本。<br>
+  *SUSTech · Job posting analysis · Apr 2024 – Aug 2024*<br>
+  I helped clean around 3 TB of job postings and fine-tuned FinBERT to distinguish environmental, social and non-ESG text.
+
+### [更多工程项目与研发记录 · Project timeline](https://chengshu228.github.io/#projects)
+
+| 项目 · Project | 研发时期 / 阶段 · Period / milestone |
+| :--- | :--- |
+| [**遥操作引导臂设计**](https://chengshu228.github.io/projects/guide/) <br>Designing a teleoperation arm | **2026.09**<br>方案设计 / Concept design |
+| [**管网泄漏检测方法综述**](https://chengshu228.github.io/projects/leak/) <br>Mapping methods for leak detection | **2026.06**<br>综述附表公开 / Review tables published |
+| [**建立个人学术主页**](https://chengshu228.github.io/projects/page/) <br>Building my academic home on GitHub | **2024.02 – 至今 / Present**<br>研发时期 / Development |
+| [**公开博士论文的 LaTeX 源码**](https://chengshu228.github.io/projects/thesis/) <br>Publishing the source of my dissertation | **2023.06**<br>源码公开 / Source released |
+| [**房地产新闻主题与股价波动**](https://chengshu228.github.io/projects/finance/) <br>Real estate news and stock price movements | **2023.05 – 2024.03**<br>研发时期 / Development |
+| [**从质谱推断分子结构**](https://chengshu228.github.io/projects/spectra/) <br>From mass spectra to molecular structures | **2022.07**<br>模型开发 / Model development |
+| [**龙子祠泉流量预测**](https://chengshu228.github.io/projects/spring/) <br>Forecasting Longzici Spring discharge | **2022.07**<br>代码归档 / Code archived |
+| [**用自然语言处理分析公众评论**](https://chengshu228.github.io/projects/nlp/) <br>Studying public comments with NLP | **2022.07**<br>代码公开 / Code released |
+| [**二维渗流模型与临界状态识别**](https://chengshu228.github.io/projects/lattice/) <br>Phase transitions in 2D percolation | **2020.01 – 2020.12**<br>研发时期 / Development |
 
 [研究成果与论文 · Publications](https://chengshu228.github.io/#papers) &nbsp; · &nbsp; [泄漏检测综述附表](https://github.com/chengshu228/Challenges-in-Leak-Detection) &nbsp; · &nbsp; [博士论文源码](https://github.com/chengshu228/phd-thesis)
 
