@@ -281,8 +281,8 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
   </tr>
   <tr>
     <td colspan="2">
-      面向 80 余名硕博研究生讲授 Python 编程、数据分析和机器学习。<br>
-      I taught Python, data analysis and machine learning to over 80 graduate students.
+      我在复旦大学做博士后期间为中国科学院大学和复旦大学进行在线兼职授课，面向硕士、博士研究生讲授 Python 编程、数据分析与机器学习，负责课程设计和实践案例开发。<br>
+      During my postdoctoral fellowship at Fudan University, I taught part-time online courses in Python programming, data analysis and machine learning to master’s and doctoral students at the University of Chinese Academy of Sciences and Fudan University. I designed the curriculum and developed hands-on case studies.
     </td>
   </tr>
   <tr>
