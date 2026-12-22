@@ -145,9 +145,9 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 ## 其他项目 · More projects
 
-- [**客房巡检 · 花洒归位判定**](https://chengshu228.github.io/projects/inspect/) · **研发时期 · 2026.10 – 至今**<br>
+- [**查房机器人 · 花洒归位判定**](https://chengshu228.github.io/projects/inspect/) · **研发时期 · 2026.10 – 至今**<br>
   我把手柄与支架的相对位置拆成三项几何检查，分别判断夹角、交点位置和交点到手柄的距离。判定逻辑封装为 ROS 2 服务，用 **31 个支架样本**离线回放。缺少有效标注时，服务返回“未知”。<br>
-  *Guest-room inspection · Shower-head placement · Development · Oct 2026 – Present*<br>
+  *Room inspection robot · Shower-head placement · Development · Oct 2026 – Present*<br>
   I checked the angle, intersection and distance between a shower handle and its holder. I replayed 31 samples offline and returned “unknown” when annotations were missing.
 - [**复旦大学 · 病理视觉**](https://chengshu228.github.io/projects/wsi/) · **研发时期 · 2022.03 – 2023.04**<br>
   我用迁移学习按中性粒细胞密度对 **5 万余个病理图像块**进行三级分类，图像块分类准确率为 **96%**。<br>
