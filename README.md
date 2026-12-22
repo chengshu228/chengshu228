@@ -12,24 +12,24 @@
   <a href="https://chengshu228.github.io/#papers">学术研究</a> &nbsp; · &nbsp; <a href="https://chengshu228.github.io/#articles">技术文章</a> &nbsp; · &nbsp; <a href="https://chengshu228.github.io/#about">关于我</a>
 </p>
 
-我在上海研发服务机器人，曾在香港科技大学等高校从事博士后研究。从博士阶段至今，我积累了 8 年以上的机器学习研究与工程实践经验。
+我在上海研发服务机器人，博士后经历覆盖香港科技大学、复旦大学等高校。从博士阶段至今，我积累了 8 年以上机器学习研究与工程实践经验。
 
-我研究视觉语言动作模型（VLA）、世界模型和世界动作模型（WAM）。我独立搭建了覆盖 50 项操作任务的 [RoboTwin 2.0 评测环境](https://chengshu228.github.io/projects/robotwin/)，部署并评测了 19 个 VLA/WAM 模型，比较任务成功率、跨场景泛化能力和 GPU 需求。
+现在专注具身智能，主要方向是 VLA、WAM 和世界模型。我独立搭建了一套覆盖 50 项操作任务的 [RoboTwin 2.0](https://chengshu228.github.io/projects/robotwin/) 评测环境，部署并比较了 19 个模型的任务成功率、跨场景泛化能力和 GPU 需求。仿真方面，我用 MuJoCo 和 Isaac Lab 验证机械臂操作与人形机器人运动控制策略。落地方面，通过 ROS 2 把视觉算法部署到商用机器人上。
 
-我用 MuJoCo 和 Isaac Lab 验证机械臂操作与人形机器人运动控制策略，并通过 ROS 2 将目标检测和实例分割算法部署到商用机器人上。
+此前在香港科技大学，我主导了香港创新及科技基金（ITF）资助的[智能管网项目](https://chengshu228.github.io/projects/pipes/)的算法研究，并对接政府部门和合作企业。核心思路是用水力仿真数据预训练、少量现场数据微调，在高层住宅现场测试中泄漏检测 F1 达到 0.94。这套仿真到真实的迁移思路，与机器人领域的 Sim-to-Real 是相通的。
 
-在香港创新及科技基金（ITF）资助的智能管网项目中，我主导算法研究，对接政府部门和合作企业。基于迁移学习的泄漏检测模型在高层住宅现场测试中的 F1 分数达到 0.94。其他项目涵盖病理图像块分类、非结构化文本处理和大语言模型微调。
+我还做过时间序列分析、病理图像块分类、非结构化文本处理和大语言模型微调等项目。
 
 <details>
 <summary><strong>Research &amp; engineering in English</strong></summary>
 
-I build service robots in Shanghai. I hold a PhD from the University of Chinese Academy of Sciences and have over eight years of experience in machine learning research and engineering, including postdoctoral work at the Hong Kong University of Science and Technology (HKUST) and other universities.
+I develop service robots in Shanghai. My postdoctoral research included work at the Hong Kong University of Science and Technology (HKUST) and Fudan University. Since starting my PhD, I’ve gained over eight years of experience in machine learning research and engineering.
 
-I study vision-language-action (VLA) models, world models and world action models (WAMs). I set up a RoboTwin 2.0 benchmark covering 50 manipulation tasks. I deployed and evaluated **19 VLA/WAM models**, comparing task success rates, generalization across scenes and GPU requirements. I report full evaluations, partial runs and results from published papers separately.
+I focus on embodied AI, especially vision-language-action (VLA) models, world action models (WAMs) and world models. I independently set up a [RoboTwin 2.0](https://chengshu228.github.io/projects/robotwin/) benchmark covering 50 manipulation tasks. I deployed 19 models and compared their task success rates, generalization across scenes and GPU requirements. I use MuJoCo and Isaac Lab to test robotic arm manipulation and humanoid motion control policies, and ROS 2 to deploy computer vision algorithms on commercial robots.
 
-I test manipulation and humanoid control policies in MuJoCo and Isaac Lab, and deploy object detection and instance segmentation on commercial robots using ROS 2. For Unitree G1, I evaluated full-body motion in simulation. On hardware, the robot completed 50 consecutive waves. Across three timing trials, the mean delay from the server command to the onset of right elbow movement was about 0.56 seconds.
+At HKUST, I led algorithm research for a [smart water network project](https://chengshu228.github.io/projects/pipes/) funded by Hong Kong’s Innovation and Technology Fund (ITF) and worked with government agencies and industry partners. I pretrained a leak detection model on hydraulic simulation data and fine-tuned it with a small amount of field data. It achieved an F1 score of 0.94 in field tests at a high-rise residential building. The same principle underlies sim-to-real transfer in robotics.
 
-At HKUST, I led algorithm research and coordinated with government and industry partners on a smart water network project funded by Hong Kong’s Innovation and Technology Fund. A transfer learning model achieved an F1 score of 0.94 for leak detection in field tests. My other work includes three-way classification of more than 50,000 pathology image patches with 96% patch-level accuracy, processing unstructured text and fine-tuning language models.
+My other projects include analyzing time series, classifying pathology image patches, processing unstructured text and fine-tuning large language models.
 
 </details>
 
