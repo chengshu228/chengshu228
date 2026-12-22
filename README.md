@@ -225,7 +225,7 @@ My other projects include analyzing time series, classifying pathology image pat
   </tr>
   <tr>
     <td valign="top" width="76%">
-      <strong>2024.04 – 2024.08</strong>　深圳 / Shenzhen<br>
+      <strong>2024.04 – 2024.08</strong>　深圳市南山区 / Nanshan District, Shenzhen<br>
       <a href="https://chengshu228.github.io/#experience/job/sustech"><strong>南方科技大学</strong> · Southern University of Science and Technology</a><br>
       研究参与人 · 招聘文本 ESG 分类<br>
       Research Collaborator · ESG text classification
@@ -261,7 +261,7 @@ My other projects include analyzing time series, classifying pathology image pat
   </tr>
   <tr>
     <td valign="top" width="76%">
-      <strong>2022.04 – 2022.08</strong>　上海 / Shanghai<br>
+      <strong>2022.04 – 2022.08</strong>　上海市杨浦区 / Yangpu District, Shanghai<br>
       <a href="https://chengshu228.github.io/#experience/job/teaching"><strong>中国科学院大学、复旦大学</strong> · University of Chinese Academy of Sciences &amp; Fudan University</a><br>
       兼职讲师 · Python 与机器学习<br>
       Part-time Lecturer · Python &amp; machine learning
