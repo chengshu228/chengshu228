@@ -16,7 +16,7 @@
 
 我正在为我们的迎宾机器人编排舞蹈，用 Isaac Lab 训练运动控制策略，让它在起舞、转身换步和收尾时保持平衡。宇树 G1 的[六段连跳](https://chengshu228.github.io/assets/g1-six.mp4)是其中一项 MuJoCo 仿真试验。
 
-我研究 VLA、WAM 和世界模型。为评估操作策略，我独立搭建了覆盖 50 项操作任务的 [RoboTwin 2.0](https://github.com/chengshu228/robotwin-eval-kit) 评测环境，部署并比较了 19 个模型的成功率、跨场景泛化能力和 GPU 需求。我还在 MuJoCo 中接入 π0.5 和 GR00T，验证马桶盖开合、垃圾拾取与投放，并通过 ROS 2 将视觉算法部署到商用机器人上。
+我研究 VLA、WAM 和世界模型。为查房机器人筛选**单臂垃圾拾取**策略，我独立搭建了覆盖 50 项通用操作任务的 [RoboTwin 2.0](https://github.com/chengshu228/robotwin-eval-kit) 评测环境，按 19 个模型各自支持的任务比较成功率、跨场景泛化能力和 GPU 需求。我在 MuJoCo 中接入 π0.5 和 GR00T，模拟查房机器人用一只机械臂抓取、移动和投放垃圾。我还通过 ROS 2 将视觉算法部署到商用机器人上。
 
 <details>
 <summary><strong>更多研究经历</strong></summary>
@@ -36,7 +36,7 @@ I’m an embodied AI engineer developing robotics algorithms in Shanghai. I earn
 
 I’m choreographing dances for our reception robot. I train motion policies in Isaac Lab to help it balance as it starts, turns, changes steps and stops. In one experiment, I simulated a [six-part dance](https://chengshu228.github.io/assets/g1-six.mp4) on the Unitree G1 in MuJoCo.
 
-I study vision-language-action (VLA) models, world action models (WAMs) and world models. I built a 50-task [RoboTwin 2.0](https://github.com/chengshu228/robotwin-eval-kit) benchmark to compare 19 models on task success, generalization across scenes and GPU use. In MuJoCo, I tested π0.5 and GR00T on two tasks, opening and closing a toilet lid and picking up and disposing of litter. I use ROS 2 to deploy vision algorithms on commercial robots.
+I study vision-language-action (VLA) models, world action models (WAMs) and world models. To select policies for **single-arm litter pickup** on our room inspection robot, I set up the 50-task [RoboTwin 2.0](https://github.com/chengshu228/robotwin-eval-kit) benchmark. For each of 19 models, I compared success rates on supported tasks, generalization across scenes and GPU requirements. In MuJoCo, I integrated π0.5 and GR00T to simulate a single arm grasping, moving and releasing litter. I use ROS 2 to deploy vision algorithms on commercial robots.
 
 At HKUST, I led algorithm research on a [smart water network project](https://chengshu228.github.io/projects/pipes/) funded by Hong Kong’s Innovation and Technology Fund (ITF) and worked with government and industry partners. I pretrained a leak detector on hydraulic simulations and fine-tuned it on a small set of field observations. It achieved an F1 score of 0.94 in a high-rise residential building.
 
@@ -67,22 +67,28 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 <summary><strong>Five projects in English</strong></summary>
 
 - [**Reception robot · Dance and balance · Unitree G1**](https://github.com/chengshu228/g1-motion-lab) · `Zhonglu` · *Development · Dec 2026 – Present* · [Project details](https://chengshu228.github.io/projects/g1/index.html)<br>
+  **Algorithm Engineer · Motion retargeting and whole-body control** · `Isaac Lab` `PPO` `MuJoCo` `ONNX`<br>
   I’m choreographing dances for our reception robot. I use the Unitree G1 to study balance at the start, between steps and at the end of a routine. In one MuJoCo experiment, a single policy controlled all 29 joints through a [41.2-second six-part dance](https://chengshu228.github.io/assets/g1-six.mp4). This routine has only been tested in simulation. In the [Whip evaluation](https://chengshu228.github.io/assets/whip.mp4) with threefold mid-motion perturbations, the motion ended stably in 62 of 64 trials in Isaac Lab and 56 of 64 in MuJoCo. In a separate [hardware test](https://chengshu228.github.io/articles/g1-wave/), G1 completed 50 consecutive waves using arm control alone. Its built-in controller maintained balance.<br>
   [GitHub · g1-motion-lab](https://github.com/chengshu228/g1-motion-lab) uses synthetic traces to compare tracking error and end-of-motion fluctuations offline.
-- [**Room inspection robot · Litter pickup with a robotic arm**](https://chengshu228.github.io/projects/arm/) · `Zhonglu` · *Development · Oct 2026 – Present*<br>
-  I simulated a robotic arm picking up, moving and releasing litter in MuJoCo. I integrated a controller and the π0.5 and GR00T policies, checked both camera views and also tested toilet lid opening and closing. I’m still evaluating how well vision and arm control work together in real rooms.
+- [**Room inspection robot · Single-arm litter pickup and disposal**](https://chengshu228.github.io/projects/arm/) · `Zhonglu` · *Development · Oct 2026 – Present*<br>
+  **Algorithm Engineer · Single-arm grasping and policy evaluation** · `MuJoCo` `π0.5` `GR00T` `Dual-camera rendering`<br>
+  I integrated a controller and the **π0.5 and GR00T** policies in MuJoCo to simulate **single-arm litter pickup and disposal**. I checked each grasp, transfer and release against two camera views and delivered reusable simulation code, scene configurations and instructions. I’m still evaluating how well vision and arm control work together in real rooms.
 - [**Reception robot · Vision and visitor intent**](https://chengshu228.github.io/projects/vision/) · `Zhonglu` · *Development · Nov 2026 – Present*<br>
-  I use calibrated cameras to distinguish guests waiting for help from passersby. The far-field rule checks whether the same person stays 1.5–2.5 meters from the robot for more than three seconds. I also check body orientation and reset the timer when tracking is ambiguous.
+  **Algorithm Engineer · Vision and visitor intent** · `OpenCV DNN` `ONNX` `ROS 2`<br>
+  I use calibrated cameras to distinguish guests waiting for help from passersby. The far-field rule checks whether the same person stays **1.5–2.5 meters** from the robot for **more than three seconds**. I also check body orientation and reset the timer when tracking is ambiguous.
 - [**Room inspection robot · Object detection**](https://chengshu228.github.io/projects/inspect/) · `Zhonglu` · *Development · Oct 2026 – Present*<br>
+  **Algorithm Engineer · Object recognition and placement checks** · `Object detection` `Geometric checks` `ROS 2`<br>
   I check whether shower heads are back in their holders and whether toiletries are present and correctly placed. I tested the [shower head placement rules](https://chengshu228.github.io/articles/shower-geometry/) offline on 31 manually annotated holder samples. The ROS 2 service returns “unknown” if required points are missing. I audited **630 bounding boxes for toiletries across 252 images**. With manually annotated geometry, the service classified **16/16 validation samples** and **15/15 test samples** correctly. This test covered the geometric rule alone. End-to-end performance on raw images remains unmeasured.
 - [**Fault inversion**](https://github.com/chengshu228/Fault_Inverse_CNN) and [**earthquake sequence modeling**](https://github.com/chengshu228/Earthquake_LSTM) · `Personal project` · *Code updates · Jul 2022 – Oct 2022* · [Project details](https://chengshu228.github.io/projects/fault/index.html)<br>
-  I wrote both codebases myself. I used CNNs to infer fault parameters from station displacements and LSTMs to analyze historical earthquake sequences in Southern California, Japan, and the Sichuan–Yunnan region.
+  **Independent developer · Fault inversion and seismic time series** · `CNN` `LSTM` `Spatiotemporal features`<br>
+  I independently developed and published **both codebases**. I used CNNs to infer fault parameters from station displacements and LSTMs to analyze historical earthquake sequences in Southern California, Japan, and the Sichuan–Yunnan region.
 
 </details>
 
 ### [迎宾机器人 · 舞蹈与平衡控制 · 宇树 G1](https://github.com/chengshu228/g1-motion-lab)
 
-`中露科技`　·　**研发时期 · 2026.12 – 至今**　·　[项目详情](https://chengshu228.github.io/projects/g1/index.html)
+`中露科技`　·　**研发时期 · 2026.12 – 至今**　·　[项目详情](https://chengshu228.github.io/projects/g1/index.html)<br>
+**算法工程师 · 动作重定向与全身控制** · `Isaac Lab` `PPO` `MuJoCo` `ONNX`
 
 我正在为我们的迎宾机器人编排舞蹈，用宇树 G1 测试不同舞步之间的衔接。我把单目视频中的人体动作映射到机器人的 **29 个关节**，用强化学习训练跟踪策略，重点解决起舞、转身换步和收势时的平衡问题。
 
@@ -104,25 +110,28 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 [**GitHub · g1-motion-lab**](https://github.com/chengshu228/g1-motion-lab)　用合成轨迹离线比较全程跟踪误差与动作收尾时的波动。
 
-### [查房机器人 · 机械臂拾取与投放垃圾](https://chengshu228.github.io/projects/arm/)
+### [查房机器人 · 单臂垃圾拾取与投放](https://chengshu228.github.io/projects/arm/)
 
-`中露科技`　·　**研发时期 · 2026.10 – 至今**
+`中露科技`　·　**研发时期 · 2026.10 – 至今**<br>
+**算法工程师 · 单臂抓取与策略验证** · `MuJoCo` `π0.5` `GR00T` `双相机渲染`
 
-我在 MuJoCo 中搭建了垃圾拾取与投放场景，接入控制器和 **π0.5、GR00T** 两种策略。我对照两路相机画面和仿真中的物体运动，逐步检查机械臂能否抓住垃圾、移动到投放位置并松开夹爪。
+我在 MuJoCo 中为查房机器人搭建了**单臂垃圾拾取与投放**场景，接入控制器和 **π0.5、GR00T** 两种策略。我对照两路相机画面和仿真中的物体运动，逐步检查机械臂能否抓住垃圾、移动到投放位置并松开夹爪。
 
-我还搭建了马桶盖开合场景，验证机械臂与盖体的接触和转动。真实客房中的垃圾定位与机械臂协同仍在验证。
+我交付了可复用的仿真代码、场景配置和操作文档，方便在相同条件下复测两种策略。真实客房中的垃圾定位与机械臂协同仍在验证。
 
 ### [迎宾机器人 · 视觉感知与意图判断](https://chengshu228.github.io/projects/vision/)
 
-`中露科技`　·　**研发时期 · 2026.11 – 至今**
+`中露科技`　·　**研发时期 · 2026.11 – 至今**<br>
+**算法工程师 · 视觉感知与意图判断** · `OpenCV DNN` `ONNX` `ROS 2`
 
 我结合相机标定、人体朝向和停留时间，区分路过的行人和等候的访客。远场判定要求访客在 **1.5–2.5 米**范围内连续停留**超过 3 秒**。遇到漏检、跟踪歧义或时间戳异常时，系统重新计时，避免把两个人的停留时间相加。
 
-我还使用 Qwen3-VL 和 SAM 2.1 在图像和视频中定位目标、分割物体并逐帧提取轮廓。联调时，我在视觉测试台、ROS 2 消息和下游接收端逐项核对同一条观测，区分识别误差和传输问题。
+我还使用 Qwen3-VL 和 SAM 2.1 在图像和视频中定位目标、分割物体并逐帧提取轮廓。联调时，我在**视觉测试台、ROS 2 消息和下游接收端**逐项核对同一条观测，区分识别误差和传输问题。
 
 ### [查房机器人 · 物品检测](https://chengshu228.github.io/projects/inspect/)
 
-`中露科技`　·　**研发时期 · 2026.10 – 至今**
+`中露科技`　·　**研发时期 · 2026.10 – 至今**<br>
+**算法工程师 · 客房物品识别与归位判断** · `目标检测` `几何判定` `ROS 2`
 
 我负责识别客房物品，检查花洒是否归位，并按房型核对洗护用品的数量和摆放位置。
 
@@ -132,9 +141,10 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 ### [断层反演](https://github.com/chengshu228/Fault_Inverse_CNN)与[地震序列建模](https://github.com/chengshu228/Earthquake_LSTM)
 
-`个人项目`　·　**代码更新 · 2022.07 – 2022.10**　·　[项目详情](https://chengshu228.github.io/projects/fault/index.html)
+`个人项目`　·　**代码更新 · 2022.07 – 2022.10**　·　[项目详情](https://chengshu228.github.io/projects/fault/index.html)<br>
+**独立开发 · 断层反演与地震时序分析** · `CNN` `LSTM` `时空特征提取`
 
-断层反演和地震序列分析两套代码均由我独立编写。我用[卷积神经网络](https://github.com/chengshu228/Fault_Inverse_CNN)从测站位移反演断层参数，并用 [LSTM](https://github.com/chengshu228/Earthquake_LSTM) 分析南加州、日本和川滇地区的历史地震序列。
+我独立开发并公开了**断层反演和地震序列分析两套代码**。我用[卷积神经网络](https://github.com/chengshu228/Fault_Inverse_CNN)从测站位移反演断层参数，并用 [LSTM](https://github.com/chengshu228/Earthquake_LSTM) 分析南加州、日本和川滇地区的历史地震序列。
 
 ## [其他工程项目 · More engineering projects](https://chengshu228.github.io/#projects)
 
@@ -150,17 +160,17 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 ## [技术文章 · Technical writing](https://chengshu228.github.io/#articles)
 
-### [RoboTwin 双臂操作模型评测 · Evaluating bimanual manipulation models in RoboTwin](https://chengshu228.github.io/articles/robotwin/)
+### [如何用 RoboTwin 为单臂垃圾拾取筛选策略？ · Using RoboTwin to shortlist policies for single-arm litter pickup](https://chengshu228.github.io/articles/robotwin/)
 
 `VLA/WAM`　·　2026.10 至今 / Oct 2026 – Present　·　[GitHub · robotwin-eval-kit](https://github.com/chengshu228/robotwin-eval-kit)
 
-我对比了 **19 个 VLA/WAM 模型**的任务成功率、跨场景表现和 GPU 需求，整理成选型报告。候选模型包括 π0.5、VLAct、OpenWAM、SmolVLA、FastWAM、Efficient-WAM 和 Zero-WAM。
+为查房机器人的单臂垃圾拾取任务筛选策略，我在 RoboTwin 通用基准上对比了 **19 个 VLA/WAM 模型**的任务成功率、跨场景表现和 GPU 需求，整理成选型报告。候选模型包括 π0.5、VLAct、OpenWAM、SmolVLA、FastWAM、Efficient-WAM 和 Zero-WAM。
 
 一轮完整评测包含 **1,000 回合**，即 50 项任务 × 2 种场景（标准、随机化）× 各 10 回合。部分模型只公开了少数任务的权重。我将完整评测、部分任务实测和论文报告的结果分开统计，并注明各自覆盖的任务数和回合数。
 
 文章对比了其中 **12 个模型**在相同任务、场景和回合数下的实测结果。配套 GitHub 示例使用合成数据，演示缺失回合如何影响成功率比较。
 
-I considered **19 VLA/WAM models** for a 50-task benchmark, comparing success rates, generalization and GPU requirements. The article reports results for the **12 models** that completed the same set of trials. Each complete run covers 1,000 episodes across standard and randomized scenes. I report partial runs and results from papers separately. The GitHub example uses synthetic data to show how missing episodes can affect comparisons.
+To shortlist policies for single-arm litter pickup, I compared **19 VLA/WAM models** on the tasks each supported in the 50-task RoboTwin suite. I assessed success rates, generalization and GPU requirements. The article reports results for the **12 models** that completed the same set of trials. Each complete run covers 1,000 episodes across standard and randomized scenes. I report partial runs and results from papers separately. The GitHub example uses synthetic data to show how missing episodes can affect comparisons.
 
 ## [工作与合作 · Work &amp; research](https://chengshu228.github.io/#experience/job)
 
@@ -179,8 +189,8 @@ I considered **19 VLA/WAM models** for a 50-task benchmark, comparing success ra
   </tr>
   <tr>
     <td colspan="2">
-      为酒店服务机器人评测操作策略，搭建机械臂仿真场景，通过 ROS 2 将视觉算法部署到真机。<br>
-      I evaluate manipulation policies, simulate robot arms and deploy vision algorithms on hotel service robots using ROS 2.
+      为查房机器人筛选操作策略，在 MuJoCo 中模拟单臂拾取与投放垃圾，并通过 ROS 2 将视觉算法部署到酒店服务机器人上。<br>
+      I evaluate policies for our room inspection robot, simulate single-arm litter pickup and disposal in MuJoCo, and deploy vision algorithms on hotel service robots using ROS 2.
     </td>
   </tr>
   <tr>
