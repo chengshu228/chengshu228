@@ -433,6 +433,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
     <td valign="top" width="76%">
       <strong>2025.03</strong> · 合作作者 / Co-author<br>
       <a href="https://chengshu228.github.io/papers/california/"><strong>基于 LSTM 神经网络的南加州中期地震预测</strong><br>Medium-term prediction of earthquakes in Southern California using LSTM neural network</a><br>
+      <a href="https://html.rhhz.net/ZGKXYDXXB/1689212769576-766955186.htm"><strong>论文原文 / Article</strong></a> &nbsp; · &nbsp; <a href="https://github.com/chengshu228/Earthquake_LSTM/tree/main/California_V2"><strong>GitHub · 相关代码 / Related code</strong></a><br>
       <em>中国科学院大学学报 / Journal of University of Chinese Academy of Sciences</em> 42(2), 199–208
     </td>
     <td align="right" valign="top">
@@ -466,6 +467,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
     <td valign="top" width="76%">
       <strong>2022.09</strong> · 第一作者 / First author<br>
       <a href="https://chengshu228.github.io/papers/sun/"><strong>基于神经网络预测太阳黑子变化</strong><br>Predicting sunspot variations through neural network</a><br>
+      <a href="https://html.rhhz.net/ZGKXYDXXB/1635324143468-546264003.htm"><strong>论文原文 / Article</strong></a> &nbsp; · &nbsp; <a href="https://github.com/chengshu228/Sunspot_ANN"><strong>GitHub</strong></a><br>
       <em>中国科学院大学学报 / Journal of University of Chinese Academy of Sciences</em> 39(5), 615–626
     </td>
     <td align="right" valign="top">
@@ -477,6 +479,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
     <td valign="top" width="76%">
       <strong>2022.01</strong> · 合作作者 / Co-author<br>
       <a href="https://chengshu228.github.io/papers/sichuan/"><strong>长短时记忆神经网络在中期地震预报中的探索——以川滇地区为例</strong><br>Exploring intermediate-term earthquake forecasting in Sichuan and Yunnan with LSTMs</a><br>
+      <a href="https://www.researchgate.net/publication/359106562_2022_zhangduanshijiyishenjingwangluozaizhongqidezhenyubaozhongdetansuo--yichuandiandequweili"><strong>论文原文（作者版） / Author copy</strong></a> &nbsp; · &nbsp; <a href="https://github.com/chengshu228/Earthquake_LSTM/tree/main/chuandian"><strong>GitHub · 相关代码 / Related code</strong></a><br>
       <em>地球物理学报 / Chinese Journal of Geophysics</em> 65(1), 12–25
     </td>
     <td align="right" valign="top">
@@ -488,6 +491,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
     <td valign="top" width="76%">
       <strong>2022.01</strong> · 合作作者 / Co-author<br>
       <a href="https://chengshu228.github.io/papers/wenchuan/"><strong>运用 LSTM 神经网络对川滇地区的地震中期预报——回溯性预测 2008 年汶川 Ms 8.0 地震的探索</strong><br>A retrospective LSTM study of the 2008 Wenchuan earthquake</a><br>
+      <a href="https://html.rhhz.net/ZGKXYDXXB/1634086078925-441599902.htm"><strong>论文原文 / Article</strong></a> &nbsp; · &nbsp; <a href="https://github.com/chengshu228/Earthquake_LSTM/tree/main/chuandian"><strong>GitHub · 相关代码 / Related code</strong></a><br>
       <em>中国科学院大学学报 / Journal of University of Chinese Academy of Sciences</em> 39(1)
     </td>
     <td align="right" valign="top">
@@ -499,6 +503,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
     <td valign="top" width="76%">
       <strong>2021</strong> · 第一作者 / First author<br>
       <a href="https://chengshu228.github.io/papers/karst/"><strong>华北岩溶泉流量波动的机器学习预测</strong><br>Machine Learning for Predicting Discharge Fluctuation of a Karst Spring in North China</a><br>
+      <a href="https://link.springer.com/article/10.1007/s11600-020-00522-0"><strong>论文原文 / Article</strong></a> &nbsp; · &nbsp; <a href="https://github.com/chengshu228/Spring_LSTM"><strong>GitHub</strong></a><br>
       <em>Acta Geophysica 69, 257–270</em>
     </td>
     <td align="right" valign="top">
