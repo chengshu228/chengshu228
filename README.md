@@ -64,7 +64,7 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 ## [代表项目 · Selected projects](https://chengshu228.github.io/#projects)
 
 <details>
-<summary><strong>Six projects in English</strong></summary>
+<summary><strong>Five projects in English</strong></summary>
 
 - [**Reception robot · Dance and balance · Unitree G1**](https://github.com/chengshu228/g1-motion-lab) · `Zhonglu` · *Development · Dec 2026 – Present* · [Project details](https://chengshu228.github.io/projects/g1/index.html)<br>
   I’m choreographing dances for our reception robot. I use the Unitree G1 to study balance at the start, between steps and at the end of a routine. In one MuJoCo experiment, a single policy controlled all 29 joints through a [41.2-second six-part dance](https://chengshu228.github.io/assets/g1-six.mp4). This routine has only been tested in simulation. In the [Whip evaluation](https://chengshu228.github.io/assets/whip.mp4) with threefold mid-motion perturbations, the motion ended stably in 62 of 64 trials in Isaac Lab and 56 of 64 in MuJoCo. In a separate [hardware test](https://chengshu228.github.io/articles/g1-wave/), G1 completed 50 consecutive waves using arm control alone. Its built-in controller maintained balance.<br>
@@ -75,8 +75,6 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
   I use calibrated cameras to distinguish guests waiting for help from passersby. The far-field rule checks whether the same person stays 1.5–2.5 meters from the robot for more than three seconds. I also check body orientation and reset the timer when tracking is ambiguous.
 - [**Room inspection robot · Object detection**](https://chengshu228.github.io/projects/inspect/) · `Zhonglu` · *Development · Oct 2026 – Present*<br>
   I check whether shower heads are back in their holders and whether toiletries are present and correctly placed. I tested the [shower head placement rules](https://chengshu228.github.io/articles/shower-geometry/) offline on 31 manually annotated holder samples. The ROS 2 service returns “unknown” if required points are missing. I audited **630 bounding boxes for toiletries across 252 images**. With manually annotated geometry, the service classified **16/16 validation samples** and **15/15 test samples** correctly. This test covered the geometric rule alone. End-to-end performance on raw images remains unmeasured.
-- [**Adjustable leader arms for teleoperation**](https://chengshu228.github.io/projects/guide/) · `Personal project` · *Concept design · Sep 2026*<br>
-  I designed a pair of leader arms to match the robot’s joint positions and link lengths. The concept includes a height-adjustable support and interchangeable modules for a dexterous hand or a gripper. Mapping error and control latency still need to be measured on a prototype.
 - [**Fault inversion**](https://github.com/chengshu228/Fault_Inverse_CNN) and [**earthquake sequence modeling**](https://github.com/chengshu228/Earthquake_LSTM) · `Personal project` · *Code updates · Jul 2022 – Oct 2022* · [Project details](https://chengshu228.github.io/projects/fault/index.html)<br>
   I wrote both codebases myself. I used CNNs to infer fault parameters from station displacements and LSTMs to analyze historical earthquake sequences in Southern California, Japan, and the Sichuan–Yunnan region.
 
@@ -132,12 +130,6 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 我还核查了 **252 张图片中的 630 个洗护用品标注框**。按原始场景划分数据后，花洒归位规则在验证集上判对 **16/16**，在测试集上判对 **15/15**。这项结果仅适用于人工标注下的几何规则，从原始图像到归位判断的端到端准确率尚未验证。
 
-### [双臂遥操作 · 可调式引导臂设计](https://chengshu228.github.io/projects/guide/)
-
-`个人项目`　·　**方案设计 · 2026.09**
-
-我按机器人上肢的关节位置、自由度和臂长设计了一对引导臂。操作员可以调节支架高度，手端可更换模块，分别适配灵巧手和夹爪。目前已完成结构方案，动作映射误差和操控延迟还需用样机测量。
-
 ### [断层反演](https://github.com/chengshu228/Fault_Inverse_CNN)与[地震序列建模](https://github.com/chengshu228/Earthquake_LSTM)
 
 `个人项目`　·　**代码更新 · 2022.07 – 2022.10**　·　[项目详情](https://chengshu228.github.io/projects/fault/index.html)
@@ -154,7 +146,7 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 | [**龙子祠泉流量预测**<br>Forecasting Longzici Spring discharge](https://github.com/chengshu228/Spring_LSTM)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/spring/index.html) | **代码归档 · 2022.07**<br>*Code archived · Jul 2022* | `个人项目`<br>`Personal project` |
 | [**用自然语言处理分析公众评论**<br>Studying public comments with NLP](https://github.com/chengshu228/Computational_Communication_NLP)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/nlp/index.html) | **代码公开 · 2022.07**<br>*Code released · Jul 2022* | `个人项目`<br>`Personal project` |
 
-[全部 11 个工程项目 · All 11 engineering projects](https://chengshu228.github.io/#projects) &nbsp; · &nbsp; [学术成果 · Publications](https://chengshu228.github.io/#papers/publications) &nbsp; · &nbsp; [博士论文源码](https://github.com/chengshu228/phd-thesis)
+[全部 10 个工程项目 · All 10 engineering projects](https://chengshu228.github.io/#projects) &nbsp; · &nbsp; [学术成果 · Publications](https://chengshu228.github.io/#papers/publications) &nbsp; · &nbsp; [博士论文源码](https://github.com/chengshu228/phd-thesis)
 
 ## [技术文章 · Technical writing](https://chengshu228.github.io/#articles)
 
