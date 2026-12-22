@@ -145,10 +145,9 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 | :--- | :--- | :---: |
 | [**GitHub 个人网站维护**<br>Maintaining my personal website on GitHub](https://github.com/chengshu228/chengshu228.github.io)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/page/index.html) | **研发时期 · 2024.02 – 至今**<br>*Development · Feb 2024 – Present* | `个人项目`<br>`Personal project` |
 | [**从质谱推断分子结构**<br>From mass spectra to molecular structures](https://github.com/chengshu228/MassSpectra)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/spectra/index.html)<br>[Transformer](https://github.com/chengshu228/MassSpectra/tree/transformer) · [Seq2Seq](https://github.com/chengshu228/MassSpectra/tree/seq2seq) | **模型开发 · 2022.07**<br>*Model development · Jul 2022* | `个人项目`<br>`Personal project` |
-| [**断层反演**](https://github.com/chengshu228/Fault_Inverse_CNN)与[**地震序列建模**](https://github.com/chengshu228/Earthquake_LSTM)<br>[Fault inversion](https://github.com/chengshu228/Fault_Inverse_CNN) and [earthquake sequence modeling](https://github.com/chengshu228/Earthquake_LSTM)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/fault/index.html) | **代码更新 · 2022.07 – 2022.10**<br>*Code updates · Jul 2022 – Oct 2022* | `个人项目`<br>`Personal project` |
 | [**用自然语言处理分析公众评论**<br>Studying public comments with NLP](https://github.com/chengshu228/Computational_Communication_NLP)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/nlp/index.html) | **代码公开 · 2022.07**<br>*Code released · Jul 2022* | `个人项目`<br>`Personal project` |
 
-[全部 8 个工程项目 · All 8 engineering projects](https://chengshu228.github.io/#projects) &nbsp; · &nbsp; [学术成果 · Publications](https://chengshu228.github.io/#papers/publications)
+[全部 7 个工程项目 · All 7 engineering projects](https://chengshu228.github.io/#projects) &nbsp; · &nbsp; [学术成果 · Publications](https://chengshu228.github.io/#papers/publications)
 
 ## [技术文章 · Technical writing](https://chengshu228.github.io/#articles)
 
@@ -458,6 +457,21 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 - **Dissertation and source**　My dissertation is dated **December 2021**. I received my PhD in 2022 and released the **LaTeX source in June 2023**, including the methods, experimental analyses and figures.
 
 [论文详情与引用 / Dissertation and citation](https://chengshu228.github.io/index.html#papers/study/thesis)　·　[博士论文 LaTeX 源码 / Dissertation LaTeX source](https://github.com/chengshu228/phd-thesis)　·　[龙子祠泉论文 / Longzici Spring paper](https://chengshu228.github.io/papers/karst/)　·　[泉流量预测代码 / Forecasting code](https://github.com/chengshu228/Spring_LSTM)
+
+**断层反演与地震序列建模**<br>
+*Fault inversion and earthquake sequence modeling*
+
+**关键词 / Keywords**　`断层反演 / Fault inversion` `地震目录 / Earthquake catalogs` `CNN` `LSTM` `回溯检验 / Retrospective testing`
+
+- **断层反演**　我用卷积神经网络（CNN）学习测站位移的空间分布与断层参数之间的关系，从地表形变观测中反演断层参数。
+- **地震序列建模**　我整理了**南加州、日本和川滇**的历史地震目录，用 LSTM 分析地震活动的时间依赖性。在川滇合作研究中，我们用 80% 的数据训练、20% 的数据测试，对 2010 至 2019 年 6 级及以上地震进行回溯检验，R 评分为 **0.407**。
+
+- **Fault inversion**　I trained a convolutional neural network (CNN) to infer fault parameters from the spatial pattern of ground displacement recorded at monitoring stations.
+- **Earthquake sequence modeling**　I compiled earthquake catalogs for **Southern California, Japan and the Sichuan–Yunnan region** and used LSTMs to study how seismic activity depends on past events. In a collaborative study of Sichuan–Yunnan, we used an 80/20 training and test split. The retrospective test for earthquakes of magnitude 6 or greater in 2010–2019 yielded an R score of **0.407**.
+
+**代码更新 / Code updates**　2022.07 – 2022.10
+
+[研究详情 / Research details](https://chengshu228.github.io/index.html#papers/study/fault)　·　[断层反演代码 / Fault inversion code](https://github.com/chengshu228/Fault_Inverse_CNN)　·　[地震序列建模代码 / Earthquake sequence code](https://github.com/chengshu228/Earthquake_LSTM)
 
 **2020.01 – 2020.12**　·　`核心参与人` / Core contributor　·　项目类别 / Category　其他 / Other
 
@@ -845,7 +859,10 @@ The citation follows the December 2021 title page. The degree was awarded in 202
 - [**泉流量预测 · Spring discharge forecasting**](https://github.com/chengshu228/Spring_LSTM) · [博士论文研究案例 · Dissertation case study](https://chengshu228.github.io/index.html#papers/study/thesis/spring) · [论文与引用 · Paper and citation](https://chengshu228.github.io/papers/karst/)<br>
   国科大博士论文中的龙子祠泉流量预测案例，研究代码于 2022 年 7 月归档。<br>
   I archived the code for the Longzici Spring case study from my UCAS dissertation in July 2022.
-- [**地震目录 · Earthquake catalogs**](https://github.com/chengshu228/Earthquake_LSTM) · [项目详情 · Project details](https://chengshu228.github.io/projects/fault/index.html)<br>
+- [**断层反演 · Fault inversion**](https://github.com/chengshu228/Fault_Inverse_CNN) · [博士研究 · Doctoral research](https://chengshu228.github.io/index.html#papers/at/fault)<br>
+  从测站位移的空间分布反演断层参数。<br>
+  I used a CNN to infer fault parameters from the spatial pattern of station displacements.
+- [**地震目录 · Earthquake catalogs**](https://github.com/chengshu228/Earthquake_LSTM) · [博士研究 · Doctoral research](https://chengshu228.github.io/index.html#papers/at/fault)<br>
   基于历史地震目录回溯检验 LSTM 的预测表现。<br>
   I tested an LSTM retrospectively using historical earthquake catalogs.
 - [**二维渗流 · 2D percolation**](https://github.com/chengshu228/Percolation_Model_ML) · [研究详情 · Research details](https://chengshu228.github.io/projects/lattice/index.html)<br>
