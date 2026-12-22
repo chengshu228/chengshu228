@@ -19,13 +19,13 @@
 我研究 VLA、WAM 和世界模型。为评估操作策略，我独立搭建了覆盖 50 项操作任务的 [RoboTwin 2.0](https://github.com/chengshu228/robotwin-eval-kit) 评测环境，部署并比较了 19 个模型的成功率、跨场景泛化能力和 GPU 需求。我还在 MuJoCo 中接入 π0.5 和 GR00T，验证马桶盖开合、垃圾拾取与投放，并通过 ROS 2 将视觉算法部署到商用机器人上。
 
 <details>
-<summary><strong>更多研究经历 · 从中国科学院大学到香港科技大学</strong></summary>
-
-从博士阶段至今，我积累了 8 年以上机器学习研究与工程实践经验。在中国科学院大学，我研究[太阳黑子、泉流量和地震序列](https://chengshu228.github.io/projects/thesis/)，也用卷积网络识别[二维渗流](https://chengshu228.github.io/projects/lattice/)的临界状态。
-
-在复旦大学，我按中性粒细胞密度对[病理图像块](https://chengshu228.github.io/projects/wsi/)进行分级。随后，我在香港理工大学研究[房地产新闻主题与股价波动](https://chengshu228.github.io/projects/finance/)的关系，在南方科技大学微调 FinBERT，识别[招聘文本](https://chengshu228.github.io/projects/esg/)中的环境与社会信息。
+<summary><strong>更多研究经历</strong></summary>
 
 在香港科技大学，我主导香港创新及科技基金（ITF）资助的[智能管网项目](https://chengshu228.github.io/projects/pipes/)的算法研究，对接政府部门和合作企业。我用水力仿真数据预训练模型，再用少量现场数据微调。高层住宅现场测试中，泄漏检测 F1 达到 0.94。
+
+在南方科技大学，我微调 FinBERT，识别[招聘文本](https://chengshu228.github.io/projects/esg/)中的环境与社会信息。在香港理工大学，我研究[房地产新闻主题与股价波动](https://chengshu228.github.io/projects/finance/)的关系。在复旦大学，我按中性粒细胞密度对[病理图像块](https://chengshu228.github.io/projects/wsi/)进行分级。
+
+在中国科学院大学读博期间，我研究[太阳黑子、泉流量和地震序列](https://chengshu228.github.io/projects/thesis/)，也用卷积网络识别[二维渗流](https://chengshu228.github.io/projects/lattice/)的临界状态。从博士阶段至今，我积累了 8 年以上机器学习研究与工程实践经验。
 
 </details>
 
@@ -38,11 +38,11 @@ I’m choreographing dances for our reception robot. I train motion policies in 
 
 I study vision-language-action (VLA) models, world action models (WAMs) and world models. I built a 50-task [RoboTwin 2.0](https://github.com/chengshu228/robotwin-eval-kit) benchmark to compare 19 models on task success, generalization across scenes and GPU use. In MuJoCo, I tested π0.5 and GR00T on two tasks, opening and closing a toilet lid and picking up and disposing of litter. I use ROS 2 to deploy vision algorithms on commercial robots.
 
-I have over eight years of experience in machine learning research and engineering, including my doctoral work at UCAS. There I studied [sunspot, spring discharge and earthquake records](https://chengshu228.github.io/projects/thesis/) and used convolutional networks to identify phase transitions in [two-dimensional percolation](https://chengshu228.github.io/projects/lattice/).
-
-At Fudan University, I graded [pathology image patches](https://chengshu228.github.io/projects/wsi/) by neutrophil density. At The Hong Kong Polytechnic University, I studied how [real estate news topics](https://chengshu228.github.io/projects/finance/) related to stock price movements. At Southern University of Science and Technology, I fine-tuned FinBERT to identify environmental and social information in [job postings](https://chengshu228.github.io/projects/esg/).
-
 At HKUST, I led algorithm research on a [smart water network project](https://chengshu228.github.io/projects/pipes/) funded by Hong Kong’s Innovation and Technology Fund (ITF) and worked with government and industry partners. I pretrained a leak detector on hydraulic simulations and fine-tuned it on a small set of field observations. It achieved an F1 score of 0.94 in a high-rise residential building.
+
+At Southern University of Science and Technology, I fine-tuned FinBERT to identify environmental and social information in [job postings](https://chengshu228.github.io/projects/esg/). At The Hong Kong Polytechnic University, I studied how [real estate news topics](https://chengshu228.github.io/projects/finance/) related to stock price movements. At Fudan University, I graded [pathology image patches](https://chengshu228.github.io/projects/wsi/) by neutrophil density.
+
+During my PhD at the University of Chinese Academy of Sciences, I studied [sunspot, spring discharge and earthquake records](https://chengshu228.github.io/projects/thesis/) and used convolutional networks to identify phase transitions in [two-dimensional percolation](https://chengshu228.github.io/projects/lattice/). Including my doctoral work, I have over eight years of experience in machine learning research and engineering.
 
 </details>
 
