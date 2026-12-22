@@ -66,29 +66,32 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 <details>
 <summary><strong>Six projects in English</strong></summary>
 
-- [**Reception robot · Vision and visitor intent**](https://chengshu228.github.io/projects/vision/) · `Zhonglu` · *Development · Nov 2026 – Present*<br>
-  I use calibrated cameras to distinguish guests waiting for help from passersby. The far-field rule checks whether the same person stays 1.5–2.5 meters from the robot for more than three seconds. I also check body orientation and reset the timer when tracking is ambiguous.
+- [**RoboTwin 2.0**](https://github.com/chengshu228/robotwin-eval-kit) · `Zhonglu` · *Development · Oct 2026 – Present* · [Project details](https://chengshu228.github.io/projects/robotwin/index.html)<br>
+  I compared 19 VLA/WAM models across a 50-task suite. A full run covers 1,000 episodes. I reported partial runs and published results separately.<br>
+  [GitHub · robotwin-eval-kit](https://github.com/chengshu228/robotwin-eval-kit) uses synthetic episodes to show how missing runs affect success-rate comparisons.
 - [**Reception robot · Dance and balance · Unitree G1**](https://github.com/chengshu228/g1-motion-lab) · `Zhonglu` · *Development · Dec 2026 – Present* · [Project details](https://chengshu228.github.io/projects/g1/index.html)<br>
   I’m choreographing dances for our reception robot. I use the Unitree G1 to study balance at the start, between steps and at the end of a routine. In one MuJoCo experiment, a single policy controlled all 29 joints through a [41.2-second six-part dance](https://chengshu228.github.io/assets/g1-six.mp4). This routine has only been tested in simulation. In the [Whip evaluation](https://chengshu228.github.io/assets/whip.mp4) with threefold mid-motion perturbations, the motion ended stably in 62 of 64 trials in Isaac Lab and 56 of 64 in MuJoCo. In a separate [hardware test](https://chengshu228.github.io/articles/g1-wave/), G1 completed 50 consecutive waves using arm control alone. Its built-in controller maintained balance.<br>
   [GitHub · g1-motion-lab](https://github.com/chengshu228/g1-motion-lab) uses synthetic traces to compare tracking error and end-of-motion fluctuations offline.
-- [**Room inspection robot · Visual checks**](https://chengshu228.github.io/projects/inspect/) · `Zhonglu` · *Development · Oct 2026 – Present*<br>
-  I check whether shower heads are back in their holders and whether toiletries are present and correctly placed. I tested the [shower head placement rules](https://chengshu228.github.io/articles/shower-geometry/) offline on 31 manually annotated holder samples. The ROS 2 service returns “unknown” if required points are missing.
 - [**Room inspection robot · Litter pickup with a robotic arm**](https://chengshu228.github.io/projects/arm/) · `Zhonglu` · *Development · Oct 2026 – Present*<br>
   I simulated a robotic arm picking up, moving and releasing litter in MuJoCo. I integrated a controller and the π0.5 and GR00T policies, checked both camera views and also tested toilet lid opening and closing. I’m still evaluating how well vision and arm control work together in real rooms.
-- [**Leak detection in high-rise buildings**](https://chengshu228.github.io/projects/pipes/) · `HKUST` · *Development · Sep 2024 – Dec 2025*<br>
-  For the ITF smart water network project at HKUST, I pretrained a leak detector on hydraulic simulations and fine-tuned it on field data. It achieved an F1 score of 0.94 in a high-rise residential building.
+- [**Reception robot · Vision and visitor intent**](https://chengshu228.github.io/projects/vision/) · `Zhonglu` · *Development · Nov 2026 – Present*<br>
+  I use calibrated cameras to distinguish guests waiting for help from passersby. The far-field rule checks whether the same person stays 1.5–2.5 meters from the robot for more than three seconds. I also check body orientation and reset the timer when tracking is ambiguous.
+- [**Room inspection robot · Visual checks**](https://chengshu228.github.io/projects/inspect/) · `Zhonglu` · *Development · Oct 2026 – Present*<br>
+  I check whether shower heads are back in their holders and whether toiletries are present and correctly placed. I tested the [shower head placement rules](https://chengshu228.github.io/articles/shower-geometry/) offline on 31 manually annotated holder samples. The ROS 2 service returns “unknown” if required points are missing. I audited **630 toiletry boxes across 252 images**. With manually annotated geometry, the service classified **16/16 validation samples** and **15/15 test samples** correctly. This test covered the geometric rule alone. End-to-end performance on raw images remains unmeasured.
 - [**Fault inversion**](https://github.com/chengshu228/Fault_Inverse_CNN) and [**earthquake sequence modeling**](https://github.com/chengshu228/Earthquake_LSTM) · `Personal project` · *Code updates · Jul 2022 – Oct 2022* · [Project details](https://chengshu228.github.io/projects/fault/index.html)<br>
   I wrote both codebases myself. I used CNNs to infer fault parameters from station displacements and LSTMs to analyze historical earthquake sequences in Southern California, Japan, and the Sichuan–Yunnan region.
 
 </details>
 
-### [迎宾机器人 · 视觉感知与意图判断](https://chengshu228.github.io/projects/vision/)
+### [RoboTwin 2.0 · 双臂操作策略评测](https://github.com/chengshu228/robotwin-eval-kit)
 
-`中露科技`　·　**研发时期 · 2026.11 – 至今**
+`中露科技`　·　**研发时期 · 2026.10 – 至今**　·　[项目详情](https://chengshu228.github.io/projects/robotwin/index.html)
 
-我结合相机标定、人体朝向和停留时间，区分路过的行人和等候的访客。远场判定要求访客在 **1.5–2.5 米**范围内连续停留**超过 3 秒**。遇到漏检、跟踪歧义或时间戳异常时，系统重新计时，避免把两个人的停留时间相加。
+我对比了 **19 个 VLA/WAM 模型**的任务成功率、跨场景表现和 GPU 需求，整理成选型报告。候选模型包括 π0.5、VLAct、OpenWAM、SmolVLA、FastWAM、Efficient-WAM 和 Zero-WAM。
 
-我还使用 Qwen3-VL 和 SAM 2.1 在图像和视频中定位目标、分割物体并逐帧提取轮廓。联调时，我在视觉测试台、ROS 2 消息和下游接收端逐项核对同一条观测，区分识别误差和传输问题。
+一轮完整评测包含 **1,000 回合**，即 50 项任务 × 2 种场景（标准、随机化）× 各 10 回合。部分模型只公开了少数任务的权重。我将完整评测、部分任务实测和论文报告的结果分开统计，并注明各自覆盖的任务数和回合数。
+
+[**GitHub · robotwin-eval-kit**](https://github.com/chengshu228/robotwin-eval-kit)　用合成数据演示缺失回合如何影响成功率比较。
 
 ### [迎宾机器人 · 舞蹈与平衡控制 · 宇树 G1](https://github.com/chengshu228/g1-motion-lab)
 
@@ -114,14 +117,6 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 [**GitHub · g1-motion-lab**](https://github.com/chengshu228/g1-motion-lab)　用合成轨迹离线比较全程跟踪误差与动作收尾时的波动。
 
-### [查房机器人 · 客房物品视觉检查](https://chengshu228.github.io/projects/inspect/)
-
-`中露科技`　·　**研发时期 · 2026.10 – 至今**
-
-我负责识别客房物品，检查花洒是否归位，并按房型核对洗护用品的数量和摆放位置。我还在研究如何从客房图像中识别和定位待清理的垃圾。
-
-判断[花洒是否归位](https://chengshu228.github.io/articles/shower-geometry/)时，我检查手柄与支架的夹角、交点位置和交点到手柄的距离。我把几何规则封装为 ROS 2 服务，用 **31 个手工标注的支架样本**做了离线验证。缺少有效标注时，服务返回“未知”。
-
 ### [查房机器人 · 机械臂拾取与投放垃圾](https://chengshu228.github.io/projects/arm/)
 
 `中露科技`　·　**研发时期 · 2026.10 – 至今**
@@ -130,11 +125,23 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 我还搭建了马桶盖开合场景，验证机械臂与盖体的接触和转动。真实客房中的垃圾定位与机械臂协同仍在验证。
 
-### [高层住宅供水管网泄漏检测](https://chengshu228.github.io/projects/pipes/)
+### [迎宾机器人 · 视觉感知与意图判断](https://chengshu228.github.io/projects/vision/)
 
-`香港科技大学`　·　**研发时期 · 2024.09 – 2025.12**
+`中露科技`　·　**研发时期 · 2026.11 – 至今**
 
-在香港 ITF 智能管网项目中，我用水力仿真数据预训练 1D-CNN，再用少量现场标注数据微调。高层住宅现场测试中，泄漏检测 **F1 达到 0.94**。在另一组[关阀实验](https://chengshu228.github.io/papers/fusion/)中，仅用压力信号的 F1 为 0.9851，加入流量信号后升至 0.9924。这个差值可以帮助判断增设流量传感器是否值得。
+我结合相机标定、人体朝向和停留时间，区分路过的行人和等候的访客。远场判定要求访客在 **1.5–2.5 米**范围内连续停留**超过 3 秒**。遇到漏检、跟踪歧义或时间戳异常时，系统重新计时，避免把两个人的停留时间相加。
+
+我还使用 Qwen3-VL 和 SAM 2.1 在图像和视频中定位目标、分割物体并逐帧提取轮廓。联调时，我在视觉测试台、ROS 2 消息和下游接收端逐项核对同一条观测，区分识别误差和传输问题。
+
+### [查房机器人 · 客房物品视觉检查](https://chengshu228.github.io/projects/inspect/)
+
+`中露科技`　·　**研发时期 · 2026.10 – 至今**
+
+我负责识别客房物品，检查花洒是否归位，并按房型核对洗护用品的数量和摆放位置。我还在研究如何从客房图像中识别和定位待清理的垃圾。
+
+判断[花洒是否归位](https://chengshu228.github.io/articles/shower-geometry/)时，我检查手柄与支架的夹角、交点位置和交点到手柄的距离。我把几何规则封装为 ROS 2 服务，用 **31 个手工标注的支架样本**做了离线验证。缺少有效标注时，服务返回“未知”。
+
+我还核查了 **252 张图片中的 630 个洗护用品标注框**。按原始场景划分数据后，花洒归位规则在验证集上判对 **16/16**，在测试集上判对 **15/15**。这项结果仅适用于人工标注下的几何规则，从原始图像到归位判断的端到端准确率尚未验证。
 
 ### [断层反演](https://github.com/chengshu228/Fault_Inverse_CNN)与[地震序列建模](https://github.com/chengshu228/Earthquake_LSTM)
 
@@ -142,25 +149,7 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 
 断层反演和地震序列分析两套代码均由我独立编写。我用[卷积神经网络](https://github.com/chengshu228/Fault_Inverse_CNN)从测站位移反演断层参数，并用 [LSTM](https://github.com/chengshu228/Earthquake_LSTM) 分析南加州、日本和川滇地区的历史地震序列。
 
-## 其他项目 · More projects
-
-- [**查房机器人 · RoboTwin 2.0 双臂操作策略评测**](https://github.com/chengshu228/robotwin-eval-kit) · `中露科技` · **研发时期 · 2026.10 – 至今** · [项目详情](https://chengshu228.github.io/projects/robotwin/index.html)<br>
-  我对比了 **19 个 VLA/WAM 模型**的任务成功率、跨场景表现和 GPU 需求，整理成选型报告。候选模型包括 π0.5、VLAct、OpenWAM、SmolVLA、FastWAM、Efficient-WAM 和 Zero-WAM。<br>
-  一轮完整评测包含 **1,000 回合**，即 50 项任务 × 2 种场景（标准、随机化）× 各 10 回合。部分模型只公开了少数任务的权重。我将完整评测、部分任务实测和论文报告的结果分开统计，并注明各自覆盖的任务数和回合数。<br>
-  [**GitHub · robotwin-eval-kit**](https://github.com/chengshu228/robotwin-eval-kit)　用合成数据演示缺失回合如何影响成功率比较。<br>
-  *Room inspection robot · RoboTwin 2.0 policy evaluation* · `Zhonglu` · *Development · Oct 2026 – Present*<br>
-  I compared 19 VLA/WAM models across a 50-task suite. A full run covers 1,000 episodes. I reported partial runs and published results separately.<br>
-  [GitHub · robotwin-eval-kit](https://github.com/chengshu228/robotwin-eval-kit) uses synthetic episodes to show how missing runs affect success-rate comparisons.
-- [**病理视觉**](https://chengshu228.github.io/projects/wsi/) · `复旦大学` · **研发时期 · 2022.03 – 2023.04**<br>
-  我用迁移学习按中性粒细胞密度对 **5 万余个病理图像块**进行三级分类，图像块分类准确率为 **96%**。<br>
-  *Pathology images* · `Fudan University` · *Development · Mar 2022 – Apr 2023*<br>
-  I classified over 50,000 image patches into three neutrophil-density grades with 96% patch-level accuracy.
-- [**招聘文本研究**](https://chengshu228.github.io/projects/esg/) · `南方科技大学` · **研发时期 · 2024.04 – 2024.08**<br>
-  我参与清洗约 **3 TB** 非结构化招聘文本，结合大语言模型标注与人工复核，微调 FinBERT 区分环境、社会和非 ESG 文本。<br>
-  *Job posting analysis* · `SUSTech` · *Development · Apr 2024 – Aug 2024*<br>
-  I helped clean around 3 TB of job postings and fine-tuned FinBERT to distinguish environmental, social and non-ESG text.
-
-### [更多工程项目与研发记录 · Project timeline](https://chengshu228.github.io/#projects)
+## [其他工程项目 · More engineering projects](https://chengshu228.github.io/#projects)
 
 | 项目 · Project | 研发时期 / 阶段 · Period / milestone | 归属 · Affiliation |
 | :--- | :--- | :---: |
@@ -168,13 +157,11 @@ During my PhD at the University of Chinese Academy of Sciences, I studied [sunsp
 | [**管网泄漏检测方法综述 · 附表**<br>Leak detection review · Supplementary tables](https://github.com/chengshu228/Challenges-in-Leak-Detection)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/leak/index.html) | **综述附表公开 · 2026.06**<br>*Review tables published · Jun 2026* | `个人项目`<br>`Personal project` |
 | [**GitHub 个人网站维护**<br>Maintaining my personal website on GitHub](https://github.com/chengshu228/chengshu228.github.io)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/page/index.html) | **研发时期 · 2024.02 – 至今**<br>*Development · Feb 2024 – Present* | `个人项目`<br>`Personal project` |
 | [**公开博士论文的 LaTeX 源码**<br>Publishing the source of my dissertation](https://github.com/chengshu228/phd-thesis)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/thesis/index.html) | **源码公开 · 2023.06**<br>*Source released · Jun 2023* | `个人项目`<br>`Personal project` |
-| [**房地产新闻主题与股价波动**](https://chengshu228.github.io/projects/finance/) <br>Real estate news and stock price movements | **研发时期 · 2023.05 – 2024.03**<br>*Development · May 2023 – Mar 2024* | `香港理工大学`<br>`PolyU` |
 | [**从质谱推断分子结构**<br>From mass spectra to molecular structures](https://github.com/chengshu228/MassSpectra)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/spectra/index.html)<br>[Transformer](https://github.com/chengshu228/MassSpectra/tree/transformer) · [Seq2Seq](https://github.com/chengshu228/MassSpectra/tree/seq2seq) | **模型开发 · 2022.07**<br>*Model development · Jul 2022* | `个人项目`<br>`Personal project` |
 | [**龙子祠泉流量预测**<br>Forecasting Longzici Spring discharge](https://github.com/chengshu228/Spring_LSTM)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/spring/index.html) | **代码归档 · 2022.07**<br>*Code archived · Jul 2022* | `个人项目`<br>`Personal project` |
 | [**用自然语言处理分析公众评论**<br>Studying public comments with NLP](https://github.com/chengshu228/Computational_Communication_NLP)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/nlp/index.html) | **代码公开 · 2022.07**<br>*Code released · Jul 2022* | `个人项目`<br>`Personal project` |
-| [**二维渗流模型与临界状态识别**<br>Phase transitions in 2D percolation](https://github.com/chengshu228/Percolation_Model_ML)<br>[项目详情 · Project details](https://chengshu228.github.io/projects/lattice/index.html) | **研发时期 · 2020.01 – 2020.12**<br>*Development · Jan 2020 – Dec 2020* | `中国科学院大学`<br>`UCAS` |
 
-[学术成果 · Publications](https://chengshu228.github.io/#papers/publications) &nbsp; · &nbsp; [泄漏检测综述附表](https://github.com/chengshu228/Challenges-in-Leak-Detection) &nbsp; · &nbsp; [博士论文源码](https://github.com/chengshu228/phd-thesis)
+[全部 13 个工程项目 · All 13 engineering projects](https://chengshu228.github.io/#projects) &nbsp; · &nbsp; [学术成果 · Publications](https://chengshu228.github.io/#papers/publications) &nbsp; · &nbsp; [泄漏检测综述附表](https://github.com/chengshu228/Challenges-in-Leak-Detection) &nbsp; · &nbsp; [博士论文源码](https://github.com/chengshu228/phd-thesis)
 
 ## [工作与合作 · Work &amp; research](https://chengshu228.github.io/#experience/job)
 
@@ -385,15 +372,15 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 **AI for Science 与多模态融合的智能泄漏检测**<br>
 *AI for Science and multimodal learning for leak detection*
 
-- **仿真到现场**　在香港创新及科技基金（ITF）资助的智能管网项目中，我用水力学数值模拟构建数据集，预训练一维卷积神经网络（1D-CNN），再用少量现场标注数据微调。高层住宅现场测试中，泄漏检测 **F1 达到 0.94**。
-- **多模态融合**　我构建多模态卷积神经网络（MCNN），提取并融合压力、振动和流量信号的特征。通过比较不同传感器组合的检测性能和部署成本，评估增加传感器的价值。
-- **物理信息深度学习**　我研究如何把水力学约束引入深度神经网络，探索用混合模型检测管网异常、定位故障并量化泄漏程度。
+- **仿真到现场**　在香港创新及科技基金（ITF）资助的智能管网项目中，我主导算法研究，对接政府、高校和企业。我用水力仿真数据预训练一维卷积神经网络（1D-CNN），再用少量现场标注数据微调。高层住宅现场测试中，泄漏检测 **F1 达到 0.94**。
+- **多模态融合**　我用多模态卷积神经网络（MCNN）比较压力、振动和流量信号的不同组合。在另一组关阀实验中，仅用压力信号时，分类准确率为 **97.53%**，F1 为 **0.9851**。加入流量信号后，F1 升至 **0.9924**。我据此权衡 F1 的绝对增量（**+0.0073**）与加装流量传感器的成本。
+- **泄漏定位与物理约束**　在覆盖 **4 层、12 户**的住宅管网仿真中，多任务模型同时预测楼层、住户和泄漏点。无噪声测试中，三项全部判对的样本占 **95.33%**。我还评估了噪声对定位的影响，探索将水力学约束引入神经网络，用于异常检测、故障定位和泄漏量估计。
 
-- **Sim-to-real transfer**　For a smart water network project funded by Hong Kong’s Innovation and Technology Fund (ITF), I built a dataset from hydraulic simulations, pretrained a 1D convolutional neural network (1D-CNN) and fine-tuned it on a small set of labeled field data. Leak detection achieved **an F1 score of 0.94** in a high-rise residential building.
-- **Sensor fusion**　I built a multimodal convolutional neural network (MCNN) to extract and fuse features from pressure, vibration and flow signals. I compared detection performance and deployment costs across sensor combinations to assess the value of additional sensors.
-- **Physics-informed deep learning**　I explored how to incorporate hydraulic constraints into deep neural networks to detect anomalies, locate faults and estimate leak severity.
+- **Sim-to-real transfer**　I led algorithm research for a smart water network project funded by Hong Kong’s Innovation and Technology Fund (ITF) and worked with government, university and industry partners. I pretrained a 1D convolutional neural network (1D-CNN) on hydraulic simulations and fine-tuned it with a small labeled field dataset. Leak detection reached **an F1 score of 0.94** in a high-rise residential field trial.
+- **Sensor fusion**　I compared combinations of pressure, vibration and flow signals using a multimodal convolutional neural network (MCNN). In a separate closed-valve experiment, pressure alone achieved **97.53%** classification accuracy and an F1 score of **0.9851**. Adding flow raised F1 to **0.9924**. I weighed the absolute F1 gain (**+0.0073**) against the cost of installing a flow sensor.
+- **Leak localization and physics-informed learning**　In a simulated network serving **12 households on 4 floors**, a multitask model identified the floor, household and leak point together in **95.33%** of noise-free test cases. I also assessed how noise affected localization and explored adding hydraulic constraints to neural networks to detect anomalies, locate faults and estimate leak rates.
 
-[项目详情 / Project details](https://chengshu228.github.io/projects/pipes/)　·　[迁移学习研究 / Transfer learning](https://chengshu228.github.io/papers/transfer/)　·　[多模态研究 / Multimodal sensing](https://chengshu228.github.io/papers/fusion/)　·　[物理约束研究 / Physics-informed modeling](https://chengshu228.github.io/papers/iahr-br/)
+[研究详情 / Research details](https://chengshu228.github.io/projects/pipes/)　·　[迁移学习研究 / Transfer learning](https://chengshu228.github.io/papers/transfer/)　·　[多模态研究 / Multimodal sensing](https://chengshu228.github.io/papers/fusion/)　·　[物理约束研究 / Physics-informed modeling](https://chengshu228.github.io/papers/iahr-br/)　·　[综述附表 / Review tables](https://github.com/chengshu228/Challenges-in-Leak-Detection)
 
 #### 南方科技大学 · Southern University of Science and Technology
 
@@ -402,13 +389,13 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 **基于大语言模型与 FinBERT 的招聘文本 ESG 信息识别与分类**<br>
 *Identifying and classifying ESG information in job postings with LLMs and FinBERT*
 
-- **语料与标注**　我参与清洗**约 3 TB** 的非结构化招聘文本，设计提示词，把大语言模型接入自动标注流程，再通过人工复核构建训练集。
-- **文本分类**　我微调金融领域预训练语言模型 FinBERT，自动将文本分为环境、社会和非 ESG 三类。
+- **语料与标注**　我参与清洗了约 **3 TB** 的非结构化招聘文本，设计提示词，让大语言模型按研究定义初步标注文本，再对选作训练样本的标注进行人工复核。
+- **文本分类**　我用复核后的样本微调金融领域预训练语言模型 FinBERT，批量识别环境、社会和非 ESG 三类文本。
 
-- **Corpus and annotation**　I helped clean **about 3 TB** of unstructured job postings and designed prompts for large language models (LLMs) to label training examples automatically. We manually reviewed the labels to build the training set.
-- **Text classification**　I fine-tuned FinBERT, a language model pretrained on financial text, to classify passages as environmental, social or non-ESG.
+- **Corpus and annotation**　I helped clean **about 3 TB** of raw, unstructured job postings. I designed prompts for large language models (LLMs) to assign initial labels using the study definitions. We manually reviewed the labels of the training examples.
+- **Text classification**　I used the reviewed examples to fine-tune FinBERT, a language model pretrained on financial text. It classifies passages in batches as environmental, social or non-ESG.
 
-[项目详情 / Project details](https://chengshu228.github.io/projects/esg/)
+[研究详情 / Research details](https://chengshu228.github.io/projects/esg/)　·　[标注流程示例 / Annotation example](https://chengshu228.github.io/articles/esg-labeling/)
 
 #### 香港理工大学 · The Hong Kong Polytechnic University
 
@@ -417,13 +404,13 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 **基于自然语言处理与深度学习的金融文本分析及多因子预测**<br>
 *Financial text analysis and multifactor forecasting with NLP and deep learning*
 
-- **多源数据融合**　我用主题建模提取房地产市场新闻的语义特征，按时间与结构化金融数据对齐，将新闻主题和市场时间序列纳入同一模型。
-- **多因子预测**　我构建、训练并评估基于长短期记忆网络（LSTM）的多因子预测模型，分析新闻主题变化与股价波动之间的动态关联。
+- **多源数据融合**　我用主题建模提取房地产新闻的语义特征，将新闻主题与结构化金融时间序列按日期对齐，再将两类数据共同输入模型。
+- **多因子预测**　我构建、训练并评估基于长短期记忆网络（LSTM）的多因子预测模型。通过逐段对照新闻主题与同期股价走势，我分析了哪些时期报道重点的变化与股价波动同时出现。
 
-- **Combining text and time series**　I used topic modeling to extract semantic features from real estate news. I aligned these features with structured financial time series by date and modeled both sources together.
-- **Multifactor forecasting**　I built, trained and evaluated a multifactor forecasting model using a long short-term memory network (LSTM) to study how changes in news topics tracked stock price movements over time.
+- **Combining text and time series**　I used topic modeling to extract semantic features from real estate news. I aligned news topics with structured financial time series by date and fed both data sources into the same model.
+- **Multifactor forecasting**　I built, trained and evaluated a multifactor forecasting model using a long short-term memory network (LSTM). I compared news topics and stock prices period by period to identify when shifts in coverage coincided with changes in prices.
 
-[项目详情 / Project details](https://chengshu228.github.io/projects/finance/)
+[研究详情 / Research details](https://chengshu228.github.io/projects/finance/)
 
 #### 复旦大学 · Fudan University
 
@@ -432,13 +419,13 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 **基于迁移学习的全视野病理切片（WSI）图像块分类**<br>
 *Transfer learning for classifying patches from whole-slide pathology images*
 
-- **视觉特征与迁移学习**　我负责全视野病理切片的图像预处理与视觉特征提取，使用迁移学习训练分类模型并评估性能。
-- **图像块自动分级**　我以中性粒细胞密度为依据，将 **5 万余个病理图像块**分为三个等级，图像块三级分类准确率达到 **96%**。
+- **视觉特征与迁移学习**　我开发了全视野病理切片自动分析系统，负责图像预处理、视觉特征提取、迁移学习模型训练与性能评估。
+- **图像块自动分级**　为保留同一切片各区域的差异，我按中性粒细胞密度将 **5 万余个病理图像块**分为三个等级。模型在图像块三级分类任务上的准确率为 **96%**。评估范围限于图像块，未评估整张切片或患者层面的诊断准确率。
 
-- **Visual features and transfer learning**　I preprocessed whole-slide images (WSIs), extracted visual features, trained a classifier using transfer learning and evaluated its performance.
-- **Patch-level grading**　I graded **more than 50,000 pathology image patches** into three levels based on neutrophil density. The model achieved **96% accuracy** on this three-class, patch-level task.
+- **Visual features and transfer learning**　I developed an automated system for analyzing whole-slide images (WSIs). I preprocessed the images, extracted visual features, trained a classifier using transfer learning and evaluated its performance.
+- **Patch-level grading**　To preserve regional differences within each slide, I graded **more than 50,000 pathology image patches** by neutrophil density. The model achieved **96% accuracy** on the three-class patch task. The evaluation covered individual patches only. It did not measure diagnostic accuracy for whole slides or patients.
 
-[项目详情 / Project details](https://chengshu228.github.io/projects/wsi/)
+[研究详情 / Research details](https://chengshu228.github.io/projects/wsi/)　·　[图像块分级示例 / Patch grading example](https://chengshu228.github.io/articles/wsi-map/)
 
 #### 中国科学院大学 · University of Chinese Academy of Sciences
 
@@ -447,15 +434,15 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 **基于生成式模型与深度学习的复杂物理系统研究**<br>
 *Studying complex physical systems with generative models and deep learning*
 
-- **空间结构表征**　我参与蒙特卡洛模拟，构建二维渗流数据集，设计并比较 **4 种 CNN 架构**，研究如何从空间结构中提取特征、预测物理参数并识别临界状态。
+- **空间结构表征**　我参与蒙特卡洛模拟，构建二维渗流数据集，设计并比较 **4 种 CNN 架构**，提取空间特征并预测物理参数。通过阈值分类，卷积网络能够定位从局部连通到整体贯通的相变区间。
 - **生成式模型与鲁棒性**　我构建变分自编码器（VAE）和卷积变分自编码器（cVAE），生成新的渗流结构和扰动样本，评估模型的抗噪性、泛化能力与外推性能。
-- **无监督学习**　我结合主成分分析（PCA）与 K-means 聚类，研究如何在没有标签的情况下提取特征、识别相变临界点。相关论文《Machine Learning Percolation Model》于 2021 年以预印本形式在 arXiv 公开。
+- **无监督学习**　我用主成分分析（PCA）和 K-means 聚类研究无标签数据中的临界现象。PCA 提取了与格点占据概率相关的信息，但未能同样有效地恢复描述系统连通性的序参量。论文《Machine Learning Percolation Model》于 2021 年在 arXiv 公开，代码于 2022 年发布。
 
-- **Spatial representations**　I helped build a two-dimensional percolation dataset using Monte Carlo simulations. I designed and compared **four CNN architectures** for spatial feature extraction, physical parameter prediction and critical-state detection.
+- **Spatial representations**　I helped build a two-dimensional percolation dataset using Monte Carlo simulations. I designed and compared **four CNN architectures** for spatial feature extraction and physical parameter prediction. Threshold-based CNN classifiers identified the transition region where a cluster first spans the lattice.
 - **Generative models and robustness**　I built a variational autoencoder (VAE) and a convolutional variational autoencoder (cVAE) to generate new percolation configurations and perturbed samples. I evaluated noise robustness, generalization and extrapolation.
-- **Unsupervised learning**　I used principal component analysis (PCA) and K-means clustering to explore whether unlabeled data could reveal useful features and the phase transition point. We posted “Machine Learning Percolation Model” as an arXiv preprint in 2021.
+- **Unsupervised learning**　I used principal component analysis (PCA) and K-means clustering to study the transition in unlabeled data. PCA captured information about site occupation probability but did not recover the order parameter that describes connectivity as effectively. We posted “Machine Learning Percolation Model” on arXiv in 2021 and released the code in 2022.
 
-[项目详情 / Project details](https://chengshu228.github.io/projects/lattice/)　·　[预印本 / Preprint](https://arxiv.org/abs/2101.08928)　·　[GitHub](https://github.com/chengshu228/Percolation_Model_ML)
+[研究详情 / Research details](https://chengshu228.github.io/projects/lattice/)　·　[预印本 / Preprint](https://arxiv.org/abs/2101.08928)　·　[GitHub](https://github.com/chengshu228/Percolation_Model_ML)
 
 ### [学术成果 · Publications](https://chengshu228.github.io/#papers/publications)
 
@@ -815,7 +802,7 @@ The citation follows the December 2021 title page. The degree was awarded in 202
 - [**地震目录 · Earthquake catalogs**](https://github.com/chengshu228/Earthquake_LSTM) · [项目详情 · Project details](https://chengshu228.github.io/projects/fault/index.html)<br>
   基于历史地震目录回溯检验 LSTM 的预测表现。<br>
   I tested an LSTM retrospectively using historical earthquake catalogs.
-- [**二维渗流 · 2D percolation**](https://github.com/chengshu228/Percolation_Model_ML) · [项目详情 · Project details](https://chengshu228.github.io/projects/lattice/index.html)<br>
+- [**二维渗流 · 2D percolation**](https://github.com/chengshu228/Percolation_Model_ML) · [研究详情 · Research details](https://chengshu228.github.io/projects/lattice/index.html)<br>
   比较四种卷积网络，并用变分自编码器生成扰动样本，研究渗流临界状态的识别。<br>
   I compared four CNN architectures and used a variational autoencoder to generate perturbed samples for identifying the percolation threshold.
 
