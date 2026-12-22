@@ -332,7 +332,7 @@ My other projects include analyzing time series, classifying pathology image pat
   </tr>
   <tr>
     <td valign="top" width="63%">
-      <strong>2015.09 – 2018.07</strong>　昆明 / Kunming<br>
+      <strong>2015.09 – 2018.07</strong>　昆明市五华区 / Wuhua District, Kunming<br>
       <a href="https://chengshu228.github.io/#experience/education/masters"><strong>云南大学</strong> · Yunnan University</a><br>
       硕士 · 劳动经济学<br>
       Master’s degree · Labor Economics
@@ -346,7 +346,7 @@ My other projects include analyzing time series, classifying pathology image pat
   </tr>
   <tr>
     <td valign="top" width="63%">
-      <strong>2011.09 – 2015.07</strong>　青岛 / Qingdao<br>
+      <strong>2011.09 – 2015.07</strong>　青岛市黄岛区 / Huangdao District, Qingdao<br>
       <a href="https://chengshu228.github.io/#experience/education/bachelors"><strong>青岛理工大学</strong> · Qingdao University of Technology</a><br>
       本科 · 计算机科学（网络工程）<br>
       Bachelor’s degree · Computer Science (Network Engineering)
