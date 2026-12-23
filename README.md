@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://chengshu228.github.io/"><strong>主页&nbsp;Home</strong></a> &nbsp; <a href="https://chengshu228.github.io/#experience">经历&nbsp;CV</a> &nbsp; <a href="https://chengshu228.github.io/#papers">论文&nbsp;Papers</a> &nbsp; <a href="https://chengshu228.github.io/#articles">文章&nbsp;Blog</a>
+  <a href="https://chengshu228.github.io/"><strong>主页&nbsp;Home</strong></a> &nbsp; <a href="https://chengshu228.github.io/#projects">项目&nbsp;Projects</a> &nbsp; <a href="https://chengshu228.github.io/#experience">经历&nbsp;CV</a> &nbsp; <a href="https://chengshu228.github.io/#papers">论文&nbsp;Papers</a> &nbsp; <a href="https://chengshu228.github.io/#articles">文章&nbsp;Blog</a>
 </p>
 
 我在上海研发服务机器人的视觉感知与运动控制算法。博士毕业于中国科学院大学，先后在复旦大学、香港理工大学和香港科技大学从事博士后研究。
@@ -48,6 +48,20 @@ Including my doctoral work, I have **over eight years** of experience in machine
 At the Hong Kong University of Science and Technology, I led algorithm research for a [smart water network project](https://chengshu228.github.io/projects/pipes/) funded by Hong Kong’s Innovation and Technology Fund (ITF) and worked with government agencies and industry partners. I pretrained a leak detection model on hydraulic simulations and fine-tuned it with a small amount of field data. The model achieved an **F1 score of 0.94** in field tests in a high-rise residential building. This approach to transferring a model from simulation to the real world parallels Sim-to-Real in robotics.
 
 Earlier, at Southern University of Science and Technology, I fine-tuned FinBERT to identify environmental and social information in [job postings](https://chengshu228.github.io/projects/esg/). At The Hong Kong Polytechnic University, I studied the relationship between [real estate news topics and stock price movements](https://chengshu228.github.io/projects/finance/). At Fudan University, I graded [pathology image patches](https://chengshu228.github.io/projects/wsi/) by neutrophil density. During my PhD, I used machine learning to study [sunspot activity, spring discharge and earthquake sequences](https://chengshu228.github.io/index.html#papers/study/thesis).
+
+</details>
+
+<details>
+<summary><strong>按研究问题查找代码 · Research code by topic</strong></summary>
+
+| 想看什么 · Topic | 直接打开 · Start here |
+| --- | --- |
+| 管网泄漏检测 · Leak detection | [8 张文献补充表](https://github.com/chengshu228/Challenges-in-Leak-Detection) |
+| 质谱与分子结构 · Molecular structures | [Seq2Seq](https://github.com/chengshu228/MassSpectra/tree/seq2seq) · [Transformer](https://github.com/chengshu228/MassSpectra/tree/transformer) |
+| 时间序列 · Time series | [太阳黑子](https://github.com/chengshu228/Sunspot_ANN) · [龙子祠泉](https://github.com/chengshu228/Spring_LSTM) · [地震序列](https://github.com/chengshu228/Earthquake_LSTM) |
+| 计算物理与反演 · Physics and inversion | [渗流相变](https://github.com/chengshu228/Percolation_Model_ML) · [断层反演](https://github.com/chengshu228/Fault_Inverse_CNN) |
+| 中文文本分析 · Chinese NLP | [评论主题与情感分析](https://github.com/chengshu228/Computational_Communication_NLP) |
+| 博士论文 · Dissertation | [论文 PDF 与 LaTeX 源码](https://github.com/chengshu228/phd-thesis) |
 
 </details>
 
