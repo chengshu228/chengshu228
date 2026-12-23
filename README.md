@@ -344,8 +344,8 @@ To shortlist policies for single-arm litter pickup, I compared **19 VLA/WAM mode
       Research Collaborator · ESG text classification
     </td>
     <td align="right" valign="top">
-      <code>研究合作</code><br>
-      <code>Research collaboration</code>
+      <code>研究合作（兼职）</code><br>
+      <code>Part-time research collaboration</code>
     </td>
   </tr>
   <tr>
