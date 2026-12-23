@@ -552,7 +552,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 - **Leak localization and physics-informed learning**　In a simulated network serving **12 households on 4 floors**, a multitask model identified the floor, household and leak point together in **95.33%** of noise-free test cases. I also assessed how noise affected localization and explored adding hydraulic constraints to neural networks to detect anomalies, locate faults and estimate leak rates.
 - [**Review of water network leak detection methods**](https://chengshu228.github.io/projects/pipes/#review)　As first author, I reviewed **179 peer-reviewed studies** on leak detection, area localization, pinpointing and leak characterization. For each task, I compared results from simulations, test rigs and operating networks. In June 2026, I published **eight supplementary tables** (S1–S8).
 
-[研究详情 / Research details](https://chengshu228.github.io/projects/pipes/)　·　[迁移学习研究 / Transfer learning](https://chengshu228.github.io/papers/transfer/)　·　[多模态研究 / Multimodal sensing](https://chengshu228.github.io/papers/fusion/)　·　[新加坡 IAHR 会议海报 / IAHR poster (Singapore)](https://chengshu228.github.io/papers/iahr-sg/)　·　[物理约束研究 / Physics-informed modeling](https://chengshu228.github.io/papers/iahr-br/)　·　[中国发明专利申请 / Chinese patent application](https://chengshu228.github.io/papers/patent/)　·　[综述论文与引用 / Review paper and citation](https://chengshu228.github.io/papers/review/)　·　[综述附表 S1–S8 / Review tables S1–S8](https://github.com/chengshu228/Challenges-in-Leak-Detection)
+[研究详情 / Research details](https://chengshu228.github.io/projects/pipes/)　·　[迁移学习研究 / Transfer learning](https://chengshu228.github.io/papers/transfer/)　·　[多模态研究 / Multimodal sensing](https://chengshu228.github.io/papers/fusion/)　·　[新加坡 IAHR 会议海报 / IAHR poster (Singapore)](https://chengshu228.github.io/papers/iahr-sg/)　·　[物理约束研究 / Physics-informed modeling](https://chengshu228.github.io/papers/iahr-br/)　·　[中国发明专利（已授权） / Granted Chinese patent](https://chengshu228.github.io/papers/patent/)　·　[综述论文与引用 / Review paper and citation](https://chengshu228.github.io/papers/review/)　·　[综述附表 S1–S8 / Review tables S1–S8](https://github.com/chengshu228/Challenges-in-Leak-Detection)　·　[GitHub 仓库列表 / GitHub repositories](https://github.com/chengshu228?tab=repositories)（项目代码链接待核实 / Project code link unverified）
 
 #### 南方科技大学 · Southern University of Science and Technology
 
@@ -775,28 +775,28 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
   </tr>
   <tr>
     <td valign="top" width="76%">
-      <strong>2026.05</strong> · 共同发明人 / Co-inventor<br>
+      <strong>2026.05 申请 / Filed May 2026</strong> · 共同发明人 / Co-inventor<br>
       <a href="https://chengshu228.github.io/papers/patent/"><strong>用于检测住宅楼供水管网泄漏的系统及方法</strong><br>System and method for detecting leaks in the water supply network of a residential building</a><br>
       <code>住宅供水管网 / Residential water networks</code> <code>泄漏监测 / Leak monitoring</code> <code>仿真预训练 / Simulation pretraining</code> <code>现场微调 / Field fine-tuning</code><br>
       Moez Louati, Oussama Choura, <strong>程术</strong>（<strong>Shu Cheng</strong>） and Sen Li<br>
-      <em>中国发明专利申请号 / Chinese patent application No. 202610610104.7</em><br>
-      用仿真样本训练检测模型，再以楼宇实测数据校准。国家知识产权局于 2026 年 5 月 6 日受理了香港科技大学的这项发明专利申请。<br>
-      The system trains a detector on simulated leaks and calibrates it with building measurements. On May 6, 2026, the China National Intellectual Property Administration accepted the Hong Kong University of Science and Technology’s application for filing.<br>
+      <em>中国发明专利 · 申请号 / Chinese invention patent · Application No. 202610610104.7</em><br>
+      用仿真样本训练检测模型，再以楼宇实测数据校准。香港科技大学于 2026 年 5 月 6 日提出申请。该专利现已获授权。<br>
+      The system trains a detector on simulated leaks and calibrates it with building measurements. The Hong Kong University of Science and Technology filed the application on May 6, 2026. The patent has since been granted.<br>
       <details><summary>研究方法与结果 · Methods and findings</summary>
         <p>用物理仿真生成带标签的运行与泄漏样本，训练基础网络。部署到目标建筑前，再利用现场观测校准网络参数，随后对运行数据进行异常识别。</p>
-        <p>这项发明专利申请（申请号 202610610104.7）已获受理，涵盖住宅楼供水管网泄漏检测系统及其使用方法。</p>
+        <p>这项中国发明专利已获授权，涵盖住宅楼供水管网泄漏检测系统及其使用方法。申请号为 202610610104.7。</p>
         <p>Physical simulations generate labelled operating and leak scenarios for pretraining. Measurements from the target building then adapt the network before it classifies anomalies in operational data.</p>
-        <p>Invention patent application No. 202610610104.7 has been accepted for filing. It covers a system and method for detecting leaks in residential water supply networks.</p>
+        <p>China granted an invention patent for the system and method for detecting leaks in residential water supply networks (application No. 202610610104.7).</p>
       </details>
-      <details><summary>引用格式 · Cite this application</summary>
-        <p>Louati, M., Choura, O., Cheng, S., &amp; Li, S. (2026). <em>System and method for detecting leaks in the water supply network of a residential building</em> (Chinese patent application No. 202610610104.7). The Hong Kong University of Science and Technology.</p>
-        <details><summary>BibTeX</summary><pre>@misc{Louati2026Residential,&#10;  author = {Louati, Moez and Choura, Oussama and Cheng, Shu and Li, Sen},&#10;  title = {{System and method for detecting leaks in the water supply network of a residential building}},&#10;  year = {2026},&#10;  howpublished = {Chinese invention patent application No. 202610610104.7},&#10;  note = {Filed May 6, 2026 by The Hong Kong University of Science and Technology}&#10;}</pre></details>
+      <details><summary>引用格式 · Cite this patent</summary>
+        <p>Louati, M., Choura, O., Cheng, S., &amp; Li, S. (2026). <em>System and method for detecting leaks in the water supply network of a residential building</em> (Granted Chinese invention patent, application No. 202610610104.7). The Hong Kong University of Science and Technology.</p>
+        <details><summary>BibTeX</summary><pre>@misc{Louati2026Residential,&#10;  author = {Louati, Moez and Choura, Oussama and Cheng, Shu and Li, Sen},&#10;  title = {{System and method for detecting leaks in the water supply network of a residential building}},&#10;  year = {2026},&#10;  howpublished = {Granted Chinese invention patent, application No. 202610610104.7},&#10;  note = {Filed May 6, 2026 by The Hong Kong University of Science and Technology}&#10;}</pre></details>
         <a href="https://chengshu228.github.io/papers/patent/">复制 APA、BibTeX 或申请号 · Copy APA, BibTeX or application number</a>
       </details>
     </td>
     <td align="right" valign="top">
-      <code>申请已受理</code><br>
-      <code>Accepted for filing</code>
+      <code>已授权</code><br>
+      <code>Granted</code>
     </td>
   </tr>
   <tr>
