@@ -59,6 +59,8 @@ A leak detector trained on hydraulic simulations and fine-tuned on field data ac
 
 [全部文章](https://chengshu228.github.io/articles/) · [All articles](https://chengshu228.github.io/en/articles/)
 
+[前沿科学研究](https://chengshu228.github.io/articles/#articles/field/frontier-science) · [Frontier Science Research](https://chengshu228.github.io/en/articles/#articles/field/frontier-science)
+
 ## 研究经历 · Background
 
 中国科学院大学博士，拥有 8 年以上机器学习研究与应用经验（含博士阶段）。曾在复旦大学和香港科技大学从事博士后研究，在香港理工大学担任助理研究员。
