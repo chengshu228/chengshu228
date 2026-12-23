@@ -11,9 +11,45 @@
   <a href="https://chengshu228.github.io/"><strong>主页&nbsp;Home</strong></a> &nbsp; <a href="https://chengshu228.github.io/#experience">经历&nbsp;CV</a> &nbsp; <a href="https://chengshu228.github.io/#papers">论文&nbsp;Papers</a> &nbsp; <a href="https://chengshu228.github.io/#articles">文章&nbsp;Blog</a>
 </p>
 
-我为迎宾机器人开发视觉算法，判断访客是否在等候，也为它编排舞蹈。宇树 G1 的六段连跳是其中一项 MuJoCo 仿真试验。我还负责查房机器人的物品检测、垃圾识别与定位，并在仿真中验证单臂拾取与投放。
+我在上海研发服务机器人的视觉感知与运动控制算法。博士毕业于中国科学院大学，先后在复旦大学、香港理工大学和香港科技大学从事博士后研究。
 
-I choreograph dances for our reception robot and build vision algorithms to identify visitors waiting for help. In one MuJoCo experiment, I tested a six-part routine on a simulated Unitree G1. For our room inspection robot, I develop algorithms to detect objects and locate litter, then test single-arm pickup and disposal in simulation.
+我正在为**迎宾机器人**编排舞蹈，用 Isaac Lab 训练运动控制策略，让机器人在起舞、转身换步和收尾时保持平衡。宇树 G1 的[六段连跳](https://chengshu228.github.io/assets/g1-six.mp4)已在 MuJoCo 中完成仿真试验。我还通过 ROS 2 将人物属性识别、表情识别等视觉算法部署到商用机器人上，并完成了相机标定和接口联调。
+
+在**查房机器人**项目中，我负责基于客房图像的垃圾识别、定位与单臂抓取。我研究视觉语言动作模型（VLA）、世界动作模型（WAM）和世界模型。
+
+我独立搭建了覆盖 **50 项通用操作任务**的 [RoboTwin 2.0](https://github.com/chengshu228/robotwin-eval-kit) 评测环境，按各模型支持的任务，比较了 **19 个模型**的成功率、跨场景表现和 GPU 需求。我在 MuJoCo 中接入 π0.5 和 GR00T，对比了两者在单臂抓取、移动和投放垃圾任务上的表现。
+
+<details>
+<summary><strong>更多研究经历</strong></summary>
+
+从博士阶段至今，我积累了 **8 年以上**的机器学习研究与工程实践经验。
+
+在香港科技大学，我主导了香港创新及科技基金（ITF）资助的[智能管网项目](https://chengshu228.github.io/projects/pipes/)的算法研究，并对接政府部门和合作企业。我先用水力仿真数据预训练模型，再用少量现场数据微调。在高层住宅现场测试中，泄漏检测的 **F1 分数达到 0.94**。这套从仿真迁移到真实场景的方法，与机器人领域的 Sim-to-Real 相通。
+
+此前，我在南方科技大学微调 FinBERT，识别[招聘文本](https://chengshu228.github.io/projects/esg/)中的环境与社会信息。在香港理工大学，我研究[房地产新闻主题与股价波动](https://chengshu228.github.io/projects/finance/)的关系。在复旦大学，我按中性粒细胞密度对[病理图像块](https://chengshu228.github.io/projects/wsi/)进行分级。博士期间，我用机器学习研究[太阳黑子、泉流量和地震序列](https://chengshu228.github.io/index.html#papers/study/thesis)。
+
+</details>
+
+<details>
+<summary><strong>About me · English</strong></summary>
+
+I develop visual perception and motion control algorithms for service robots in Shanghai. I earned my PhD at the University of Chinese Academy of Sciences and went on to conduct postdoctoral research at Fudan University, The Hong Kong Polytechnic University and the Hong Kong University of Science and Technology.
+
+I choreograph dances for a **reception robot** and train motion control policies in Isaac Lab to keep it balanced as it starts, turns, changes steps and comes to a stop. I tested a [six-part dance routine](https://chengshu228.github.io/assets/g1-six.mp4) on a simulated Unitree G1 in MuJoCo. I also used ROS 2 to deploy vision algorithms for person attribute recognition and facial expression recognition on commercial robots, calibrated the cameras and tested the interfaces end to end.
+
+For a **room inspection robot**, I work on detecting and locating litter in guest-room images and guiding a single arm to pick it up. I study vision-language-action models (VLAs), world action models (WAMs) and world models.
+
+I independently set up a [RoboTwin 2.0](https://github.com/chengshu228/robotwin-eval-kit) benchmark covering **50 general manipulation tasks**. I evaluated **19 models** on the tasks each supported, comparing success rates, performance across scenes and GPU requirements. I integrated π0.5 and GR00T into MuJoCo and compared how the two policies guided a single arm to grasp, move and release litter.
+
+**More research experience**
+
+Including my doctoral work, I have **over eight years** of experience in machine learning research and engineering.
+
+At the Hong Kong University of Science and Technology, I led algorithm research for a [smart water network project](https://chengshu228.github.io/projects/pipes/) funded by Hong Kong’s Innovation and Technology Fund (ITF) and worked with government agencies and industry partners. I pretrained a leak detection model on hydraulic simulations and fine-tuned it with a small amount of field data. The model achieved an **F1 score of 0.94** in field tests in a high-rise residential building. This approach to transferring a model from simulation to the real world parallels Sim-to-Real in robotics.
+
+Earlier, at Southern University of Science and Technology, I fine-tuned FinBERT to identify environmental and social information in [job postings](https://chengshu228.github.io/projects/esg/). At The Hong Kong Polytechnic University, I studied the relationship between [real estate news topics and stock price movements](https://chengshu228.github.io/projects/finance/). At Fudan University, I graded [pathology image patches](https://chengshu228.github.io/projects/wsi/) by neutrophil density. During my PhD, I used machine learning to study [sunspot activity, spring discharge and earthquake sequences](https://chengshu228.github.io/index.html#papers/study/thesis).
+
+</details>
 
 ## 代表项目 · Selected projects
 
@@ -181,36 +217,7 @@ To shortlist policies for single-arm litter pickup, I compared **19 VLA/WAM mode
 
 ## 个人经历与研究 · Experience and research
 
-<details>
-<summary><strong>关于我 · About me</strong></summary>
-
-我是一名具身智能算法工程师，现于上海从事机器人算法研发。博士毕业于中国科学院大学，曾在香港科技大学、香港理工大学和复旦大学从事科学研究。
-
-我正在为我们的迎宾机器人编排舞蹈，用 Isaac Lab 训练运动控制策略，让它在起舞、转身换步和收尾时保持平衡。宇树 G1 的[六段连跳](https://chengshu228.github.io/assets/g1-six.mp4)是其中一项 MuJoCo 仿真试验。
-
-我研究 VLA、WAM 和世界模型。在查房机器人项目中，我负责从客房图像中识别并定位垃圾。为筛选**单臂垃圾拾取**策略，我独立搭建了覆盖 50 项通用操作任务的 [RoboTwin 2.0](https://github.com/chengshu228/robotwin-eval-kit) 评测环境，按 19 个模型各自支持的任务比较成功率、跨场景泛化能力和 GPU 需求。我在 MuJoCo 中接入 π0.5 和 GR00T，模拟查房机器人用一只机械臂抓取、移动和投放垃圾。我还通过 ROS 2 将视觉算法部署到商用机器人上。
-
-在香港科技大学，我主导香港创新及科技基金（ITF）资助的[智能管网项目](https://chengshu228.github.io/projects/pipes/)的算法研究，对接政府部门和合作企业。我用水力仿真数据预训练模型，再用少量现场数据微调。高层住宅现场测试中，泄漏检测 F1 达到 0.94。
-
-在南方科技大学，我微调 FinBERT，识别[招聘文本](https://chengshu228.github.io/projects/esg/)中的环境与社会信息。在香港理工大学，我研究[房地产新闻主题与股价波动](https://chengshu228.github.io/projects/finance/)的关系。在复旦大学做博士后期间，我按中性粒细胞密度对[病理图像块](https://chengshu228.github.io/projects/wsi/)进行分级，也研究了如何[从质谱推断分子结构](https://chengshu228.github.io/index.html#papers/at/spectra)。
-
-在中国科学院大学读博期间，我研究[太阳黑子、泉流量和地震序列](https://chengshu228.github.io/index.html#papers/study/thesis)，也用卷积网络识别[二维渗流](https://chengshu228.github.io/projects/lattice/)的临界状态。我还用自然语言处理方法分析了[中文公众评论](https://chengshu228.github.io/index.html#papers/at/nlp)中的话题和情感。从博士阶段至今，我积累了 8 年以上机器学习研究与工程实践经验。
-
-I’m an embodied AI engineer developing robotics algorithms in Shanghai. I earned my PhD at the University of Chinese Academy of Sciences and conducted research at the Hong Kong University of Science and Technology (HKUST), The Hong Kong Polytechnic University and Fudan University.
-
-I’m choreographing dances for our reception robot. I train motion policies in Isaac Lab to help it balance as it starts, turns, changes steps and stops. In one experiment, I simulated a [six-part dance](https://chengshu228.github.io/assets/g1-six.mp4) on the Unitree G1 in MuJoCo.
-
-I study vision-language-action (VLA) models, world action models (WAMs) and world models. For our room inspection robot, I work on identifying and locating litter in guest-room images. To select policies for **single-arm litter pickup**, I set up the 50-task [RoboTwin 2.0](https://github.com/chengshu228/robotwin-eval-kit) benchmark. For each of 19 models, I compared success rates on supported tasks, generalization across scenes and GPU requirements. In MuJoCo, I integrated π0.5 and GR00T to simulate a single arm grasping, moving and releasing litter. I use ROS 2 to deploy vision algorithms on commercial robots.
-
-At HKUST, I led algorithm research on a [smart water network project](https://chengshu228.github.io/projects/pipes/) funded by Hong Kong’s Innovation and Technology Fund (ITF) and worked with government and industry partners. I pretrained a leak detector on hydraulic simulations and fine-tuned it on a small set of field observations. It achieved an F1 score of 0.94 in a high-rise residential building.
-
-At Southern University of Science and Technology, I fine-tuned FinBERT to identify environmental and social information in [job postings](https://chengshu228.github.io/projects/esg/). At The Hong Kong Polytechnic University, I studied how [real estate news topics](https://chengshu228.github.io/projects/finance/) related to stock price movements. As a postdoctoral researcher at Fudan University, I graded [pathology image patches](https://chengshu228.github.io/projects/wsi/) by neutrophil density and studied how to [infer molecular structures from mass spectra](https://chengshu228.github.io/index.html#papers/at/spectra).
-
-During my PhD at the University of Chinese Academy of Sciences, I studied [sunspot, spring discharge and earthquake records](https://chengshu228.github.io/index.html#papers/study/thesis) and used convolutional networks to identify phase transitions in [two-dimensional percolation](https://chengshu228.github.io/projects/lattice/). I also used natural language processing to study topics and sentiment in [Chinese public comments](https://chengshu228.github.io/index.html#papers/at/nlp). Including my doctoral work, I have over eight years of experience in machine learning research and engineering.
-
 [完整介绍 · Full profile](https://chengshu228.github.io/#about)　·　[工程项目 · Engineering projects](https://chengshu228.github.io/#projects)
-
-</details>
 
 <details>
 <summary><strong>核心技术 · Core technologies</strong></summary>
