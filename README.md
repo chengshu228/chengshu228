@@ -286,6 +286,10 @@ To shortlist policies for single-arm litter pickup, I compared **19 VLA/WAM mode
   </tr>
   <tr>
     <td colspan="2">
+      <p>
+        <code>VLA/WAM</code> <code>π0.5</code> <code>GR00T</code> <code>机器人视觉</code> <code>运动控制</code> <code>机械臂</code> <code>视觉感知</code> <code>物理仿真</code> <code>系统与部署</code><br>
+        <code>Robot vision</code> <code>Motion control</code> <code>Robotic arms</code> <code>Visual perception</code> <code>Physics simulation</code> <code>Systems &amp; deployment</code>
+      </p>
       为查房机器人筛选操作策略，在 MuJoCo 中模拟单臂拾取与投放垃圾，并通过 ROS 2 将视觉算法部署到酒店服务机器人上。<br>
       I evaluate policies for our room inspection robot, simulate single-arm litter pickup and disposal in MuJoCo, and deploy vision algorithms on hotel service robots using ROS 2.
     </td>
