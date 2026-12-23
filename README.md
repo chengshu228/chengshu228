@@ -15,9 +15,9 @@
 
 我正在为**迎宾机器人**编排舞蹈，用 Isaac Lab 训练运动控制策略，让机器人在起舞、转身换步和收尾时保持平衡。宇树 G1 的[六段连跳](https://chengshu228.github.io/assets/g1-six.mp4)已在 MuJoCo 中完成仿真试验。我还通过 ROS 2 将人物属性识别、表情识别等视觉算法部署到商用机器人上，并完成了相机标定和接口联调。
 
-在**查房机器人**项目中，我负责基于客房图像的垃圾识别、定位与单臂抓取。我研究视觉语言动作模型（VLA）、世界动作模型（WAM）和世界模型。
+在**查房机器人**项目中，我负责基于客房图像的垃圾识别、定位与单臂抓取。我在 MuJoCo 中接入 π0.5 和 GR00T，对比了两者在单臂抓取、移动和投放垃圾任务上的表现。
 
-我独立搭建了覆盖 **50 项通用操作任务**的 [RoboTwin 2.0](https://github.com/chengshu228/robotwin-eval-kit) 评测环境，按各模型支持的任务，比较了 **19 个模型**的成功率、跨场景表现和 GPU 需求。我在 MuJoCo 中接入 π0.5 和 GR00T，对比了两者在单臂抓取、移动和投放垃圾任务上的表现。
+我研究视觉语言动作模型（VLA）、世界动作模型（WAM）和世界模型。我独立搭建了覆盖 **50 项通用操作任务**的 [RoboTwin 2.0](https://github.com/chengshu228/robotwin-eval-kit) 评测环境，按各模型支持的任务，比较了 **19 个模型**的成功率、跨场景表现和 GPU 需求。
 
 <details>
 <summary><strong>更多研究经历</strong></summary>
@@ -37,9 +37,9 @@ I develop visual perception and motion control algorithms for service robots in 
 
 I choreograph dances for a **reception robot** and train motion control policies in Isaac Lab to keep it balanced as it starts, turns, changes steps and comes to a stop. I tested a [six-part dance routine](https://chengshu228.github.io/assets/g1-six.mp4) on a simulated Unitree G1 in MuJoCo. I also used ROS 2 to deploy vision algorithms for person attribute recognition and facial expression recognition on commercial robots, calibrated the cameras and tested the interfaces end to end.
 
-For a **room inspection robot**, I work on detecting and locating litter in guest-room images and guiding a single arm to pick it up. I study vision-language-action models (VLAs), world action models (WAMs) and world models.
+For a **room inspection robot**, I work on detecting and locating litter in guest-room images and guiding a single arm to pick it up. I integrated π0.5 and GR00T into MuJoCo and compared how the two policies guided a single arm to grasp, move and release litter.
 
-I independently set up a [RoboTwin 2.0](https://github.com/chengshu228/robotwin-eval-kit) benchmark covering **50 general manipulation tasks**. I evaluated **19 models** on the tasks each supported, comparing success rates, performance across scenes and GPU requirements. I integrated π0.5 and GR00T into MuJoCo and compared how the two policies guided a single arm to grasp, move and release litter.
+I study vision-language-action models (VLAs), world action models (WAMs) and world models. I independently set up a [RoboTwin 2.0](https://github.com/chengshu228/robotwin-eval-kit) benchmark covering **50 general manipulation tasks**. I evaluated **19 models** on the tasks each supported, comparing success rates, performance across scenes and GPU requirements.
 
 **More research experience**
 
