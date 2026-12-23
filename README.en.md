@@ -3,7 +3,7 @@
 <p align="center">
 <a href="https://chengshu228.github.io/en/">
   <picture>
-    <source media="(max-width: 600px)" srcset="./profile-mobile.svg">
+    <source media="(max-width: 600px)" srcset="./profile-mobile-en.svg">
     <img width="100%" src="./profile.svg" alt="Shu Cheng · Embodied AI engineer · PhD, University of Chinese Academy of Sciences">
   </picture>
 </a>
@@ -16,15 +16,18 @@
   <a href="mailto:cheng.shu228@mail.com">Email</a>
 </p>
 
+<p align="center">
+  <a href="#selected-work">Work</a> &middot; <a href="#research-code">Code</a> &middot; <a href="#selected-writing">Writing</a> &middot; <a href="#background">Bio</a>
+</p>
+
 I build perception and motion control systems for service robots in Shanghai. My work spans vision-language-action models (VLAs), world models and world action models (WAMs). I compare manipulation policies in simulation and test visitor recognition and waiting-intent detection on physical robots.
 
 `Isaac Lab` `MuJoCo` `RoboTwin 2.0` `ROS 2` `PyTorch` `ONNX`
 
 ## Selected work
 
+**[Dance and balance control on the Unitree G1](https://chengshu228.github.io/en/projects/g1/)**<br>
 <a href="https://chengshu228.github.io/assets/g1-six.mp4"><img align="right" width="31%" src="https://raw.githubusercontent.com/chengshu228/chengshu228.github.io/main/assets/g1-six-cover.webp" alt="Watch the G1 dance in MuJoCo"></a>
-
-**[Dance and balance control on the Unitree G1](https://chengshu228.github.io/en/projects/g1/)**  
 A single policy controlled 29 joints through a 41.2-second, six-part dance sequence in MuJoCo. The robot tracked the full routine in all 1,152 main simulation trials.  
 [Watch the simulation](https://chengshu228.github.io/assets/g1-six.mp4) · [Waving on hardware](https://chengshu228.github.io/en/articles/g1-wave/)
 
@@ -57,7 +60,32 @@ A leak detector pretrained on hydraulic simulations and fine-tuned with a small 
 - [Interpreting segmentation weights](https://chengshu228.github.io/en/articles/object-segmentation/)
 - [Remote control of a physical G1](https://chengshu228.github.io/en/articles/g1-wave/)
 
-[All articles](https://chengshu228.github.io/en/articles/)
+<details>
+<summary>All 19 articles</summary>
+
+1. [Teleoperation Data Collection with PICO 4 Ultra and Unitree G1](https://chengshu228.github.io/en/articles/pico-g1-teleoperation/)
+2. [An Embodied AI Roadmap for ACT, VLA, WAM and Robot Evaluation](https://chengshu228.github.io/en/articles/embodied-ai-roadmap/)
+3. [How to read robotics papers in English: Three passes and the Feynman technique](https://chengshu228.github.io/en/articles/robotics-paper-reading/)
+4. [A Review of Simulators for Robot Reinforcement Learning](https://chengshu228.github.io/en/articles/robot-rl-simulators/)
+5. [Collecting data for embodied AI at scale](https://chengshu228.github.io/en/articles/embodied-data/)
+6. [Robot hardware basics for a 0.5 kg lift](https://chengshu228.github.io/en/articles/robot-hardware/)
+7. [AI-assisted annotation with X-AnyLabeling and YOLO model training](https://chengshu228.github.io/en/articles/room-annotation/)
+8. [Before a big decision, ask AI to argue against you](https://chengshu228.github.io/en/articles/decision-prompts/)
+9. [Three prompts for paper presentations and codebase walkthroughs](https://chengshu228.github.io/en/articles/research-prompts/)
+10. [Object recognition and segmentation · Why does a stationary basket get 255?](https://chengshu228.github.io/en/articles/object-segmentation/)
+11. [Using RoboTwin to shortlist policies for single-arm litter pickup](https://chengshu228.github.io/en/articles/robotwin/)
+12. [How should an LLM look up two accuracies from the same paper?](https://chengshu228.github.io/en/articles/review-retrieval/)
+13. [How long should a VLA action chunk run in MuJoCo?](https://chengshu228.github.io/en/articles/action-clock/)
+14. [Using an LLM to label ESG topics in job postings](https://chengshu228.github.io/en/articles/esg-labeling/)
+15. [Does 83.3% beat 70% in a RoboTwin evaluation?](https://chengshu228.github.io/en/articles/robotwin-coverage/)
+16. [How can a reception agent avoid greeting the same visitor twice?](https://chengshu228.github.io/en/articles/greeting-agent/)
+17. [How agents make decisions in vision testing and robot grasping](https://chengshu228.github.io/en/articles/agent-loop/)
+18. [Two ways to update robot software](https://chengshu228.github.io/en/articles/robot-updates/)
+19. [How to make a Unitree G1 wave from a remote GPU server](https://chengshu228.github.io/en/articles/g1-wave/)
+
+</details>
+
+[Browse by topic](https://chengshu228.github.io/en/articles/)
 
 [Frontier Science Research](https://chengshu228.github.io/en/articles/#articles/field/frontier-science)
 
