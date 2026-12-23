@@ -340,8 +340,8 @@ To shortlist policies for single-arm litter pickup, I compared **19 VLA/WAM mode
     <td valign="top" width="76%">
       <strong>2024.04 – 2024.08</strong>　深圳市南山区 / Nanshan District, Shenzhen<br>
       <a href="https://chengshu228.github.io/#experience/job/sustech"><strong>南方科技大学</strong> · Southern University of Science and Technology</a><br>
-      研究参与人 · 招聘文本 ESG 分类<br>
-      Research Collaborator · ESG text classification
+      研究参与人 · 自然语言处理与大语言模型<br>
+      Research Collaborator · Natural language processing and large language models
     </td>
     <td align="right" valign="top">
       <code>研究合作（兼职）</code><br>
@@ -358,8 +358,8 @@ To shortlist policies for single-arm litter pickup, I compared **19 VLA/WAM mode
     <td valign="top" width="76%">
       <strong>2023.05 – 2024.03</strong>　香港油尖旺区 / Yau Tsim Mong District, Hong Kong<br>
       <a href="https://chengshu228.github.io/#experience/job/polyu"><strong>香港理工大学</strong> · The Hong Kong Polytechnic University</a><br>
-      助理研究员 · 自然语言处理<br>
-      Research Associate · Natural language processing
+      助理研究员 · 自然语言处理与金融时间序列<br>
+      Research Associate · NLP and financial time series
     </td>
     <td align="right" valign="top">
       <code>任职</code><br>
@@ -535,7 +535,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 
 #### 香港科技大学 · The Hong Kong University of Science and Technology
 
-**2024.09 – 2025.12**　·　`子课题负责人` / Subproject lead　·　项目类别 / Category　RTH项目 / RTH project
+**2024.09 – 2025.12**　·　`博士后` / Postdoc　·　`子课题负责人` / Subproject lead　·　项目类别 / Category　RTH项目 / RTH project
 
 **AI for Science 与多模态融合的智能泄漏检测**<br>
 *AI for Science and multimodal learning for leak detection*
@@ -556,7 +556,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 
 #### 南方科技大学 · Southern University of Science and Technology
 
-**2024.04 – 2024.08**　·　`参与人` / Contributor　·　项目类别 / Category　其他 / Other
+**2024.04 – 2024.08**　·　`研究参与人` / Research Collaborator
 
 **基于大语言模型与 FinBERT 的招聘文本 ESG 信息识别与分类**<br>
 *Identifying and classifying ESG information in job postings with LLMs and FinBERT*
@@ -671,7 +671,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 
 [研究详情 / Research details](https://chengshu228.github.io/index.html#papers/study/nlp)　·　[评论分析代码 / Comment analysis code](https://github.com/chengshu228/Computational_Communication_NLP)
 
-**2020.01 – 2020.12**　·　`核心参与人` / Core contributor　·　项目类别 / Category　其他 / Other
+**2020.01 – 2020.12**　·　`核心参与人` / Core contributor
 
 **基于生成式模型与深度学习的复杂物理系统研究**<br>
 *Studying complex physical systems with generative models and deep learning*
@@ -680,11 +680,11 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 
 - **空间结构表征**　我参与蒙特卡洛模拟，构建二维渗流数据集，设计并比较 **4 种 CNN 架构**，提取空间特征并预测物理参数。通过阈值分类，卷积网络能够定位从局部连通到整体贯通的相变区间。
 - **生成式模型与鲁棒性**　我构建变分自编码器（VAE）和卷积变分自编码器（cVAE），生成新的渗流结构和扰动样本，评估模型的抗噪性、泛化能力与外推性能。
-- **无监督学习**　我用主成分分析（PCA）和 K-means 聚类研究无标签数据中的临界现象。PCA 提取了与格点占据概率相关的信息，但未能同样有效地恢复描述系统连通性的序参量。论文《Machine Learning Percolation Model》于 2021 年在 arXiv 公开，代码于 2022 年发布。
+- **无监督学习**　我用主成分分析（PCA）和 K-means 聚类研究无标签数据中的临界现象。第一主成分与渗流参数 p 呈显著线性相关，与两个序参量均未呈现显著线性相关性。论文《Machine Learning Percolation Model》于 2021 年在 arXiv 公开，代码于 2022 年发布。
 
 - **Spatial representations**　I helped build a two-dimensional percolation dataset using Monte Carlo simulations. I designed and compared **four CNN architectures** for spatial feature extraction and physical parameter prediction. Threshold-based CNN classifiers identified the transition region where a cluster first spans the lattice.
 - **Generative models and robustness**　I built a variational autoencoder (VAE) and a convolutional variational autoencoder (cVAE) to generate new percolation configurations and perturbed samples. I evaluated noise robustness, generalization and extrapolation.
-- **Unsupervised learning**　I used principal component analysis (PCA) and K-means clustering to study the transition in unlabeled data. PCA captured information about site occupation probability but did not recover the order parameter that describes connectivity as effectively. We posted “Machine Learning Percolation Model” on arXiv in 2021 and released the code in 2022.
+- **Unsupervised learning**　I used principal component analysis (PCA) and K-means clustering to study the transition in unlabeled data. The first principal component showed a statistically significant linear correlation with the percolation parameter p, but no significant linear correlation with either order parameter. We posted “Machine Learning Percolation Model” on arXiv in 2021 and released the code in 2022.
 
 [研究详情 / Research details](https://chengshu228.github.io/projects/lattice/)　·　[预印本 / Preprint](https://arxiv.org/abs/2101.08928)　·　[GitHub](https://github.com/chengshu228/Percolation_Model_ML)
 
@@ -698,14 +698,40 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 <table>
   <tr>
     <td valign="top" width="76%">
+      <strong>2026.05 申请 / Filed May 2026</strong> · 共同发明人 / Co-inventor<br>
+      <a href="https://chengshu228.github.io/papers/patent/"><strong>用于检测住宅楼供水管网泄漏的系统及方法</strong><br>System and method for detecting leaks in the water supply network of a residential building</a><br>
+      <code>住宅供水管网 / Residential water networks</code> <code>泄漏监测 / Leak monitoring</code> <code>仿真预训练 / Simulation pretraining</code> <code>现场微调 / Field fine-tuning</code><br>
+      Moez Louati, Oussama Choura, <strong>程术</strong>（<strong>Shu Cheng</strong>） and Sen Li<br>
+      <em>中国发明专利 · 申请号 / Chinese invention patent · Application No. 202610610104.7</em><br>
+      用仿真样本训练检测模型，再以楼宇实测数据校准。香港科技大学于 2026 年 5 月 6 日提出申请。该专利现已获授权。<br>
+      The system trains a detector on simulated leaks and calibrates it with building measurements. The Hong Kong University of Science and Technology filed the application on May 6, 2026. The patent has since been granted.<br>
+      <details><summary>研究方法与结果 · Methods and findings</summary>
+        <p>用物理仿真生成带标签的运行与泄漏样本，训练基础网络。部署到目标建筑前，再利用现场观测校准网络参数，随后对运行数据进行异常识别。</p>
+        <p>这项中国发明专利已获授权，涵盖住宅楼供水管网泄漏检测系统及其使用方法。申请号为 202610610104.7。</p>
+        <p>Physical simulations generate labelled operating and leak scenarios for pretraining. Measurements from the target building then adapt the network before it classifies anomalies in operational data.</p>
+        <p>China granted an invention patent for the system and method for detecting leaks in residential water supply networks (application No. 202610610104.7).</p>
+      </details>
+      <details><summary>引用格式 · Cite this patent</summary>
+        <p>Louati, M., Choura, O., Cheng, S., &amp; Li, S. (2026). <em>System and method for detecting leaks in the water supply network of a residential building</em> (Granted Chinese invention patent, application No. 202610610104.7). The Hong Kong University of Science and Technology.</p>
+        <details><summary>BibTeX</summary><pre>@misc{Louati2026Residential,&#10;  author = {Louati, Moez and Choura, Oussama and Cheng, Shu and Li, Sen},&#10;  title = {{System and method for detecting leaks in the water supply network of a residential building}},&#10;  year = {2026},&#10;  howpublished = {Granted Chinese invention patent, application No. 202610610104.7},&#10;  note = {Filed May 6, 2026 by The Hong Kong University of Science and Technology}&#10;}</pre></details>
+        <a href="https://chengshu228.github.io/papers/patent/">复制 APA、BibTeX 或申请号 · Copy APA, BibTeX or application number</a>
+      </details>
+    </td>
+    <td align="right" valign="top">
+      <code>已授权</code><br>
+      <code>Granted</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="76%">
       <strong>2026</strong> · 第一作者 / First author<br>
       <a href="https://chengshu228.github.io/papers/review/"><strong>供水管网智能泄漏检测的挑战与研究方向</strong><br>AI-Based Leak Detection in Water Distribution Systems: A Review of Challenges and Future Directions</a><br>
       <code>供水管网泄漏 / Water network leaks</code> <code>PRISMA</code> <code>数据稀缺 / Data scarcity</code> <code>传感器噪声 / Sensor noise</code><br>
       <strong>程术</strong>（<strong>Shu Cheng</strong>） &amp; Moez Louati<br>
       <em>Journal of Pipeline Systems Engineering and Practice</em><br>
       DOI <code>10.1061/JPSEA2/PSENG-2298</code><br>
-      综述纳入 179 篇研究，分析现场数据稀缺、噪声和多源不确定性如何影响管网泄漏检测。<br>
-      We reviewed 179 studies to examine how scarce field data, noise and multiple sources of uncertainty affect leak detection.<br>
+      综述纳入 179 篇研究，其中 138 篇来自数据库检索，41 篇来自引文追踪。我分析了现场数据稀缺、噪声和多源不确定性对管网泄漏检测的影响。<br>
+      We reviewed 179 studies, including 138 identified through database searches and 41 through citation tracking. We examined how limited field data, noise and other sources of uncertainty affect leak detection.<br>
       <a href="https://github.com/chengshu228/Challenges-in-Leak-Detection">8 张文献附表 / 8 supplementary tables</a> · <a href="https://scholar.google.com/scholar?q=%22AI-Based%20Leak%20Detection%20in%20Water%20Distribution%20Systems%3A%20A%20Review%20of%20Challenges%20and%20Future%20Directions%22">Google Scholar</a> · <a href="https://search.crossref.org/search/works?q=10.1061%2FJPSEA2%2FPSENG-2298">Crossref</a>
       <details><summary>引用格式 · Cite this paper</summary>
         <p>Cheng, S., &amp; Louati, M. (in press). AI-based leak detection in water distribution systems: A review of challenges and future directions. <em>Journal of Pipeline Systems Engineering and Practice</em>. https://doi.org/10.1061/JPSEA2/PSENG-2298</p>
@@ -775,47 +801,21 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
   </tr>
   <tr>
     <td valign="top" width="76%">
-      <strong>2026.05 申请 / Filed May 2026</strong> · 共同发明人 / Co-inventor<br>
-      <a href="https://chengshu228.github.io/papers/patent/"><strong>用于检测住宅楼供水管网泄漏的系统及方法</strong><br>System and method for detecting leaks in the water supply network of a residential building</a><br>
-      <code>住宅供水管网 / Residential water networks</code> <code>泄漏监测 / Leak monitoring</code> <code>仿真预训练 / Simulation pretraining</code> <code>现场微调 / Field fine-tuning</code><br>
-      Moez Louati, Oussama Choura, <strong>程术</strong>（<strong>Shu Cheng</strong>） and Sen Li<br>
-      <em>中国发明专利 · 申请号 / Chinese invention patent · Application No. 202610610104.7</em><br>
-      用仿真样本训练检测模型，再以楼宇实测数据校准。香港科技大学于 2026 年 5 月 6 日提出申请。该专利现已获授权。<br>
-      The system trains a detector on simulated leaks and calibrates it with building measurements. The Hong Kong University of Science and Technology filed the application on May 6, 2026. The patent has since been granted.<br>
-      <details><summary>研究方法与结果 · Methods and findings</summary>
-        <p>用物理仿真生成带标签的运行与泄漏样本，训练基础网络。部署到目标建筑前，再利用现场观测校准网络参数，随后对运行数据进行异常识别。</p>
-        <p>这项中国发明专利已获授权，涵盖住宅楼供水管网泄漏检测系统及其使用方法。申请号为 202610610104.7。</p>
-        <p>Physical simulations generate labelled operating and leak scenarios for pretraining. Measurements from the target building then adapt the network before it classifies anomalies in operational data.</p>
-        <p>China granted an invention patent for the system and method for detecting leaks in residential water supply networks (application No. 202610610104.7).</p>
-      </details>
-      <details><summary>引用格式 · Cite this patent</summary>
-        <p>Louati, M., Choura, O., Cheng, S., &amp; Li, S. (2026). <em>System and method for detecting leaks in the water supply network of a residential building</em> (Granted Chinese invention patent, application No. 202610610104.7). The Hong Kong University of Science and Technology.</p>
-        <details><summary>BibTeX</summary><pre>@misc{Louati2026Residential,&#10;  author = {Louati, Moez and Choura, Oussama and Cheng, Shu and Li, Sen},&#10;  title = {{System and method for detecting leaks in the water supply network of a residential building}},&#10;  year = {2026},&#10;  howpublished = {Granted Chinese invention patent, application No. 202610610104.7},&#10;  note = {Filed May 6, 2026 by The Hong Kong University of Science and Technology}&#10;}</pre></details>
-        <a href="https://chengshu228.github.io/papers/patent/">复制 APA、BibTeX 或申请号 · Copy APA, BibTeX or application number</a>
-      </details>
-    </td>
-    <td align="right" valign="top">
-      <code>已授权</code><br>
-      <code>Granted</code>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="76%">
-      <strong>2026</strong> · 共同第一作者 / Co-first author<br>
+      <strong>2026 年在审稿 / 2026 manuscript under review</strong> · 共同第一作者 / Co-first author<br>
       <a href="https://chengshu228.github.io/papers/percolation/"><strong>二维渗流模型与临界状态识别</strong><br>Machine Learning Percolation Model</a><br>
       <code>渗流临界点 / Percolation threshold</code> <code>临界状态识别 / Critical state classification</code> <code>变分自编码器 / VAE</code> <code>主成分分析 / PCA</code><br>
       <a href="https://arxiv.org/abs/2101.08928"><strong>预印本 / Preprint (2021)</strong></a> &nbsp; · &nbsp; <a href="https://github.com/chengshu228/Percolation_Model_ML"><strong>GitHub</strong></a>
       <strong>程术</strong>（<strong>Shu Cheng</strong>）, Fei He, Huai Zhang, Ka-Di Zhu and Yaolin Shi<br>
-      <em>arXiv:2101.08928 · 2021 年预印本 / 2021 preprint</em><br>
+      <em>2021 年 arXiv 预印本 / 2021 arXiv preprint · 2101.08928</em><br>
       预印本 DOI / Preprint DOI <a href="https://doi.org/10.48550/arXiv.2101.08928"><code>10.48550/arXiv.2101.08928</code></a><br>
-      用蒙特卡洛模拟生成二维格点，比较四种卷积网络与无监督方法。阈值分类可定位临界区间，主成分分析未能恢复序参量。<br>
-      We generated 2D lattices by Monte Carlo simulation and compared four CNNs with unsupervised methods. Threshold classification located the transition region, while PCA did not recover the order parameter.<br>
+      用蒙特卡洛模拟生成二维格点，比较四种卷积网络与无监督方法。阈值分类可定位临界区间。第一主成分与渗流参数 p 呈显著线性相关，与两个序参量均未呈现显著线性相关性。<br>
+      We generated 2D lattices by Monte Carlo simulation and compared four CNNs with unsupervised methods. Threshold classification located the transition region. The first principal component showed a statistically significant linear correlation with the percolation parameter p, but no significant linear correlation with either order parameter.<br>
       <a href="https://scholar.google.com/scholar?q=%22Machine%20Learning%20Percolation%20Model%22">Google Scholar</a> · <a href="https://commons.datacite.org/doi.org/10.48550/arxiv.2101.08928">DataCite record</a>
       <details><summary>研究方法与结果 · Methods and findings</summary>
         <p>用卷积网络回归物理量并进行阈值分类，用 VAE 和卷积 VAE 生成新构型以检验抗噪与外推能力。无标签实验则使用主成分分析（PCA）和 K-means 探索格点结构。</p>
-        <p>前三种卷积网络能够估计论文考察的物理量，第四种网络通过阈值分类定位临界区间。PCA 提取了与渗透率相关的信息，但未能恢复序参量。预印本与代码分别于 2021 年和 2022 年公开。</p>
+        <p>前三种卷积网络能够估计论文考察的物理量，第四种网络通过阈值分类定位临界区间。第一主成分与渗流参数 p 呈显著线性相关，与两个序参量均未呈现显著线性相关性。预印本与代码分别于 2021 年和 2022 年公开。</p>
         <p>We used CNNs for regression and threshold classification. A VAE and a convolutional VAE generated new configurations for noise and extrapolation tests. We also explored unlabelled patterns using PCA and K-means.</p>
-        <p>The first three CNNs estimated the physical quantities studied, while the fourth located the transition region through threshold classification. PCA captured information about permeability but did not recover the order parameter. The preprint and code were released in 2021 and 2022, respectively.</p>
+        <p>The first three CNNs estimated the physical quantities studied, while the fourth located the transition region through threshold classification. The first principal component showed a statistically significant linear correlation with the percolation parameter p, but no significant linear correlation with either order parameter. The preprint and code were released in 2021 and 2022, respectively.</p>
       </details>
       <details><summary>引用格式 · Cite this paper</summary>
         <p>Cheng, S., He, F., Zhang, H., Zhu, K.-D., &amp; Shi, Y. (2021). <em>Machine learning percolation model</em> [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2101.08928</p>
@@ -830,31 +830,30 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
   </tr>
   <tr>
     <td valign="top" width="76%">
-      <strong>2025.03</strong> · 合作作者 / Co-author<br>
-      <a href="https://chengshu228.github.io/papers/california/"><strong>基于 LSTM 神经网络的南加州中期地震预测</strong><br>Medium-term prediction of earthquakes in Southern California using LSTM neural network</a><br>
-      <code>南加州地震 / Southern California earthquakes</code> <code>时空特征 / Spatiotemporal features</code> <code>LSTM</code> <code>回溯检验 / Retrospective testing</code><br>
-      <a href="https://html.rhhz.net/ZGKXYDXXB/1689212769576-766955186.htm"><strong>论文原文 / Article</strong></a> &nbsp; · &nbsp; <a href="https://github.com/chengshu228/Earthquake_LSTM/tree/main/California_V2"><strong>GitHub · 相关代码 / Related code</strong></a><br>
-      Yixuan Wang, Huai Zhang, Yaolin Shi and <strong>程术</strong>（<strong>Shu Cheng</strong>）<br>
-      <em>中国科学院大学学报 42(2), 199–208 / Journal of University of Chinese Academy of Sciences 42(2), 199–208</em><br>
-      DOI <a href="https://doi.org/10.7523/j.ucas.2023.068"><code>10.7523/j.ucas.2023.068</code></a><br>
-      从 1932–2021 年南加州地震目录提取 11 项指标。回溯检验中，使用 24 个月输入的模型 2 在震级 ≥ 6 的测试任务中取得 0.62 的 R 评分。<br>
-      We derived 11 indicators from the 1932–2021 Southern California catalogue. In retrospective testing, model 2 used 24 months of history and scored R = 0.62 for events of magnitude 6 or greater.<br>
-      <a href="https://scholar.google.com/scholar?q=%22%E5%9F%BA%E4%BA%8ELSTM%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%E7%9A%84%E5%8D%97%E5%8A%A0%E5%B7%9E%E4%B8%AD%E6%9C%9F%E5%9C%B0%E9%9C%87%E9%A2%84%E6%B5%8B%22">Google Scholar</a> · <a href="https://xueshu.baidu.com/s?wd=%E5%9F%BA%E4%BA%8E%20LSTM%20%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%E7%9A%84%E5%8D%97%E5%8A%A0%E5%B7%9E%E4%B8%AD%E6%9C%9F%E5%9C%B0%E9%9C%87%E9%A2%84%E6%B5%8B">百度学术检索 / Baidu Scholar</a>
+      <strong>2025.11</strong> · 第一作者 / First author<br>
+      <a href="https://chengshu228.github.io/papers/iahr-br/"><strong>高层建筑供水系统的物理约束混合学习与泄漏诊断</strong><br>Physics-Informed Hybrid Learning for Predictive Leak Diagnostics in High-Rise Water Systems</a><br>
+      <code>水力瞬变 / Hydraulic transients</code> <code>小波系数 / Wavelet coefficients</code> <code>物理约束学习 / Physics-informed learning</code> <code>泄漏量估计 / Leak rate estimation</code><br>
+      <strong>程术</strong>（<strong>Shu Cheng</strong>）, Oussama Choura and Moez Louati<br>
+      <em>IAHR 瞬变流国际会议论文 · 巴西 / Paper at the International IAHR Meeting on Transient Flows · Brazil</em><br>
+      尚无可核实的 DOI / No verified DOI<br>
+      将瞬变流方程约束引入卷积网络，融合压力与振动来估计泄漏概率、位置和泄漏量。论文发表时现场验证仍在进行。<br>
+      We combined flow equations with pressure and vibration signals to estimate leak probability, location and size. Field validation was ongoing at publication.<br>
+      <a href="https://files.abrhidro.org.br/Eventos/Trabalhos/277/IAHR0003-1-20260115-223118.pdf">会议论文 PDF / Conference paper (PDF)</a> · <a href="https://anais.abrhidro.org.br/job.php?Job=18789">会议记录 / Conference record</a> · <a href="https://www.iahr.org/library/infor?pid=41053">IAHR 会议数据库 / IAHR conference library</a> · <a href="https://scholar.google.com/scholar?q=%22Physics-Informed%20Hybrid%20Learning%20for%20Predictive%20Leak%20Diagnostics%20in%20High-Rise%20Water%20Systems%22">Google Scholar</a> · <a href="https://search.crossref.org/search/works?q=Physics-Informed%20Hybrid%20Learning%20for%20Predictive%20Leak%20Diagnostics%20in%20High-Rise%20Water%20Systems">Crossref 检索 / Search Crossref</a>
       <details><summary>研究方法与结果 · Methods and findings</summary>
-        <p>从历史目录构建 11 项地震活动指标，以随后一年的最大震级为目标。设置 3 种模型配置，对照 12 个月与 24 个月的输入窗口，并在扩大研究区后复测。</p>
-        <p>在 2002 年 3 月至 2021 年 9 月的回溯测试中，模型 2 对 6 级及以上地震的 R 评分为 0.62。研究还分析了 2010 年 4 月的 7.2 级地震个例。该分数对应特定模型与历史区间，不能据此确认实时预报能力。</p>
-        <p>We derived 11 seismicity indicators and targeted the largest magnitude over the following year. Three configurations compared 12- and 24-month input windows and tested an expanded study area.</p>
-        <p>For events of magnitude 6 or higher, model 2 achieved a retrospective R score of 0.62 on the March 2002 to September 2021 test period. The study also examined the April 2010 magnitude 7.2 event. These historical results do not establish real-time forecasting skill.</p>
+        <p>方案用瞬变压力波的小波系数初始化卷积核，再融合以 1 kHz 采样的压力信号与振动信号。多任务输出层分别估计泄漏概率、楼层与住户位置以及泄漏量。</p>
+        <p>论文提出用香港科技大学第 4 座的现场实测数据进行评估，计划用 30% 的数据做迁移适配，保留 70% 用于验证。论文发表时现场验证仍在进行，尚未报告最终的现场准确率。</p>
+        <p>The design initializes convolutional filters with wavelet coefficients from pressure transients. It fuses pressure sampled at 1 kHz with vibration signals and predicts leak probability, floor and flat, and leak size.</p>
+        <p>The paper proposed using 30% of the field measurements from Tower 4 at HKUST for model adaptation and reserving 70% for validation. Field validation was ongoing at publication, and the paper reported no final field accuracy.</p>
       </details>
       <details><summary>引用格式 · Cite this paper</summary>
-        <p>Wang, Y., Zhang, H., Shi, Y., &amp; Cheng, S. (2025). Medium-term prediction of earthquakes in Southern California using LSTM neural network. <em>Journal of University of Chinese Academy of Sciences, 42</em>(2), 199–208. https://doi.org/10.7523/j.ucas.2023.068</p>
-        <details><summary>BibTeX</summary><pre>@article{Wang2025California,&#10;  author = {Wang, Yixuan and Zhang, Huai and Shi, Yaolin and Cheng, Shu},&#10;  title = {{Medium-term prediction of earthquakes in Southern California using LSTM neural network}},&#10;  journal = {Journal of University of Chinese Academy of Sciences},&#10;  year = {2025},&#10;  volume = {42},&#10;  number = {2},&#10;  pages = {199--208},&#10;  doi = {10.7523/j.ucas.2023.068},&#10;  language = {Chinese}&#10;}</pre></details>
-        <a href="https://chengshu228.github.io/papers/california/">复制 APA、BibTeX 或 DOI · Copy APA, BibTeX or DOI</a>
+        <p>Cheng, S., Choura, O., &amp; Louati, M. (2025). Physics-informed hybrid learning for predictive leak diagnostics in high-rise water systems. In <em>Proceedings of the 1st International Meeting on Transient Flows</em>. IAHR. https://anais.abrhidro.org.br/job.php?Job=18789</p>
+        <details><summary>BibTeX</summary><pre>@inproceedings{Cheng2025Vitoria,&#10;  author = {Cheng, Shu and Choura, Oussama and Louati, Moez},&#10;  title = {{Physics-Informed Hybrid Learning for Predictive Leak Diagnostics in High-Rise Water Systems}},&#10;  booktitle = {Proceedings of the 1st International Meeting on Transient Flows},&#10;  year = {2025},&#10;  address = {Vitória, Brazil},&#10;  url = {https://anais.abrhidro.org.br/job.php?Job=18789}&#10;}</pre></details>
+        <a href="https://chengshu228.github.io/papers/iahr-br/">复制 APA 或 BibTeX · Copy APA or BibTeX</a>
       </details>
     </td>
     <td align="right" valign="top">
-      <code>已发表</code><br>
-      <code>Published</code>
+      <code>会议</code><br>
+      <code>Conference</code>
     </td>
   </tr>
   <tr>
@@ -887,30 +886,31 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
   </tr>
   <tr>
     <td valign="top" width="76%">
-      <strong>2025.11</strong> · 第一作者 / First author<br>
-      <a href="https://chengshu228.github.io/papers/iahr-br/"><strong>高层建筑供水系统的物理约束混合学习与泄漏诊断</strong><br>Physics-Informed Hybrid Learning for Predictive Leak Diagnostics in High-Rise Water Systems</a><br>
-      <code>水力瞬变 / Hydraulic transients</code> <code>小波系数 / Wavelet coefficients</code> <code>物理约束学习 / Physics-informed learning</code> <code>泄漏量估计 / Leak rate estimation</code><br>
-      <strong>程术</strong>（<strong>Shu Cheng</strong>）, Oussama Choura and Moez Louati<br>
-      <em>IAHR 瞬变流国际会议 · 巴西 / International IAHR Meeting on Transient Flows · Brazil</em><br>
-      尚无可核实的 DOI / No verified DOI<br>
-      将瞬变流方程约束引入卷积网络，融合压力与振动来估计泄漏概率、位置和泄漏量。论文发表时现场验证仍在进行。<br>
-      We combined flow equations with pressure and vibration signals to estimate leak probability, location and size. Field validation was ongoing at publication.<br>
-      <a href="https://files.abrhidro.org.br/Eventos/Trabalhos/277/IAHR0003-1-20260115-223118.pdf">会议论文 PDF / Conference paper (PDF)</a> · <a href="https://anais.abrhidro.org.br/job.php?Job=18789">会议记录 / Conference record</a> · <a href="https://www.iahr.org/library/infor?pid=41053">IAHR 会议数据库 / IAHR conference library</a> · <a href="https://scholar.google.com/scholar?q=%22Physics-Informed%20Hybrid%20Learning%20for%20Predictive%20Leak%20Diagnostics%20in%20High-Rise%20Water%20Systems%22">Google Scholar</a> · <a href="https://search.crossref.org/search/works?q=Physics-Informed%20Hybrid%20Learning%20for%20Predictive%20Leak%20Diagnostics%20in%20High-Rise%20Water%20Systems">Crossref 检索 / Search Crossref</a>
+      <strong>2025.03</strong> · 合作作者 / Co-author<br>
+      <a href="https://chengshu228.github.io/papers/california/"><strong>基于 LSTM 神经网络的南加州中期地震预测</strong><br>Medium-term prediction of earthquakes in Southern California using LSTM neural network</a><br>
+      <code>南加州地震 / Southern California earthquakes</code> <code>时空特征 / Spatiotemporal features</code> <code>LSTM</code> <code>回溯检验 / Retrospective testing</code><br>
+      <a href="https://html.rhhz.net/ZGKXYDXXB/1689212769576-766955186.htm"><strong>论文原文 / Article</strong></a> &nbsp; · &nbsp; <a href="https://github.com/chengshu228/Earthquake_LSTM/tree/main/California_V2"><strong>GitHub · 相关代码 / Related code</strong></a><br>
+      Yixuan Wang, Huai Zhang, Yaolin Shi and <strong>程术</strong>（<strong>Shu Cheng</strong>）<br>
+      <em>中国科学院大学学报 42(2), 199–208 / Journal of University of Chinese Academy of Sciences 42(2), 199–208</em><br>
+      DOI <a href="https://doi.org/10.7523/j.ucas.2023.068"><code>10.7523/j.ucas.2023.068</code></a><br>
+      从 1932–2021 年南加州地震目录提取 11 项指标。回溯检验中，使用 24 个月输入的模型 2 在震级 ≥ 6 的测试任务中取得 0.62 的 R 评分。<br>
+      We derived 11 indicators from the 1932–2021 Southern California catalogue. In retrospective testing, model 2 used 24 months of history and scored R = 0.62 for events of magnitude 6 or greater.<br>
+      <a href="https://scholar.google.com/scholar?q=%22%E5%9F%BA%E4%BA%8ELSTM%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%E7%9A%84%E5%8D%97%E5%8A%A0%E5%B7%9E%E4%B8%AD%E6%9C%9F%E5%9C%B0%E9%9C%87%E9%A2%84%E6%B5%8B%22">Google Scholar</a> · <a href="https://xueshu.baidu.com/s?wd=%E5%9F%BA%E4%BA%8E%20LSTM%20%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%E7%9A%84%E5%8D%97%E5%8A%A0%E5%B7%9E%E4%B8%AD%E6%9C%9F%E5%9C%B0%E9%9C%87%E9%A2%84%E6%B5%8B">百度学术检索 / Baidu Scholar</a>
       <details><summary>研究方法与结果 · Methods and findings</summary>
-        <p>方案用瞬变压力波的小波系数初始化卷积核，再融合以 1 kHz 采样的压力信号与振动信号。多任务输出层分别估计泄漏概率、楼层与住户位置以及泄漏量。</p>
-        <p>会议论文给出了检测、定位和定量估计的联合诊断方案。文中说明现场验证仍在进行，尚未报告最终的现场准确率。</p>
-        <p>The design initializes convolutional filters with wavelet coefficients from pressure transients. It fuses pressure sampled at 1 kHz with vibration signals and predicts leak probability, floor and flat, and leak size.</p>
-        <p>The conference paper outlines a joint approach to detection, localization and leak quantification. Field validation was ongoing at the time of publication, so the paper does not report a final field accuracy.</p>
+        <p>从历史目录构建 11 项地震活动指标，以随后一年的最大震级为目标。设置 3 种模型配置，对照 12 个月与 24 个月的输入窗口，并在扩大研究区后复测。</p>
+        <p>在 2002 年 3 月至 2021 年 9 月的回溯测试中，模型 2 对 6 级及以上地震的 R 评分为 0.62。研究还分析了 2010 年 4 月的 7.2 级地震个例。该分数对应特定模型与历史区间，不能据此确认实时预报能力。</p>
+        <p>We derived 11 seismicity indicators and targeted the largest magnitude over the following year. Three configurations compared 12- and 24-month input windows and tested an expanded study area.</p>
+        <p>For events of magnitude 6 or higher, model 2 achieved a retrospective R score of 0.62 on the March 2002 to September 2021 test period. The study also examined the April 2010 magnitude 7.2 event. These historical results do not establish real-time forecasting skill.</p>
       </details>
       <details><summary>引用格式 · Cite this paper</summary>
-        <p>Cheng, S., Choura, O., &amp; Louati, M. (2025). Physics-informed hybrid learning for predictive leak diagnostics in high-rise water systems. In <em>Proceedings of the 1st International Meeting on Transient Flows</em>. IAHR. https://anais.abrhidro.org.br/job.php?Job=18789</p>
-        <details><summary>BibTeX</summary><pre>@inproceedings{Cheng2025Vitoria,&#10;  author = {Cheng, Shu and Choura, Oussama and Louati, Moez},&#10;  title = {{Physics-Informed Hybrid Learning for Predictive Leak Diagnostics in High-Rise Water Systems}},&#10;  booktitle = {Proceedings of the 1st International Meeting on Transient Flows},&#10;  year = {2025},&#10;  address = {Vitória, Brazil},&#10;  url = {https://anais.abrhidro.org.br/job.php?Job=18789}&#10;}</pre></details>
-        <a href="https://chengshu228.github.io/papers/iahr-br/">复制 APA 或 BibTeX · Copy APA or BibTeX</a>
+        <p>Wang, Y., Zhang, H., Shi, Y., &amp; Cheng, S. (2025). Medium-term prediction of earthquakes in Southern California using LSTM neural network. <em>Journal of University of Chinese Academy of Sciences, 42</em>(2), 199–208. https://doi.org/10.7523/j.ucas.2023.068</p>
+        <details><summary>BibTeX</summary><pre>@article{Wang2025California,&#10;  author = {Wang, Yixuan and Zhang, Huai and Shi, Yaolin and Cheng, Shu},&#10;  title = {{Medium-term prediction of earthquakes in Southern California using LSTM neural network}},&#10;  journal = {Journal of University of Chinese Academy of Sciences},&#10;  year = {2025},&#10;  volume = {42},&#10;  number = {2},&#10;  pages = {199--208},&#10;  doi = {10.7523/j.ucas.2023.068},&#10;  language = {Chinese}&#10;}</pre></details>
+        <a href="https://chengshu228.github.io/papers/california/">复制 APA、BibTeX 或 DOI · Copy APA, BibTeX or DOI</a>
       </details>
     </td>
     <td align="right" valign="top">
-      <code>会议</code><br>
-      <code>Conference</code>
+      <code>已发表</code><br>
+      <code>Published</code>
     </td>
   </tr>
   <tr>
@@ -985,9 +985,9 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
       <a href="https://scholar.google.com/scholar?q=%22%E8%BF%90%E7%94%A8LSTM%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%E5%AF%B9%E5%B7%9D%E6%BB%87%E5%9C%B0%E5%8C%BA%E7%9A%84%E5%9C%B0%E9%9C%87%E4%B8%AD%E6%9C%9F%E9%A2%84%E6%8A%A5%E2%80%94%E2%80%94%E5%9B%9E%E6%BA%AF%E6%80%A7%E9%A2%84%E6%B5%8B2008%E5%B9%B4%E6%B1%B6%E5%B7%9DMS8.0%E5%9C%B0%E9%9C%87%E7%9A%84%E6%8E%A2%E7%B4%A2%22">Google Scholar</a> · <a href="https://xueshu.baidu.com/s?wd=%E8%BF%90%E7%94%A8%20LSTM%20%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%E5%AF%B9%E5%B7%9D%E6%BB%87%E5%9C%B0%E5%8C%BA%E7%9A%84%E5%9C%B0%E9%9C%87%E4%B8%AD%E6%9C%9F%E9%A2%84%E6%8A%A5%E2%80%94%E2%80%94%E5%9B%9E%E6%BA%AF%E6%80%A7%E9%A2%84%E6%B5%8B%202008%20%E5%B9%B4%E6%B1%B6%E5%B7%9D%20Ms%208.0%20%E5%9C%B0%E9%9C%87%E7%9A%84%E6%8E%A2%E7%B4%A2">百度学术检索 / Baidu Scholar</a>
       <details><summary>研究方法与结果 · Methods and findings</summary>
         <p>把 1970 至 2019 年地震目录转成包含 16 项指标的时空序列，训练 LSTM 估计随后一年的最大震级。通过扩大区域、改变损失函数中大震样本的权重进行对照。</p>
-        <p>按时间顺序用前 70% 的数据训练、后 30% 测试，70.2% 的测试样本误差在 ±0.5 级以内，18.7% 高估、11.1% 低估。三项比例描述整个测试集，不能解释为 2008 年汶川地震的发生概率。</p>
+        <p>按时间顺序用前 70% 的数据训练，后 30% 测试。测试集中，70.2% 的样本震级误差在 ±0.5 级以内，18.7% 的样本高估超过 0.5 级，11.1% 的样本低估超过 0.5 级。三项比例描述整个测试集，不能解释为 2008 年汶川地震的发生概率。</p>
         <p>We transformed the 1970–2019 catalogue into sequences of 16 indicators and trained an LSTM to estimate the following year’s maximum magnitude. We then expanded the region and varied the weights of large events in the loss function.</p>
-        <p>With the first 70% of the data used for training and the remaining 30% for testing, 70.2% of estimates were within ±0.5 magnitude, 18.7% were too high and 11.1% too low. These proportions describe the full test set and do not give the probability of the 2008 Wenchuan earthquake.</p>
+        <p>The first 70% of the time series was used for training and the remaining 30% for testing. Of the test estimates, 70.2% were within ±0.5 magnitude units of the observed value, 18.7% were more than 0.5 units too high, and 11.1% were more than 0.5 units too low. These proportions describe the full test set and do not give the probability of the 2008 Wenchuan earthquake.</p>
       </details>
       <details><summary>引用格式 · Cite this paper</summary>
         <p>Shi, Y., Li, L., &amp; Cheng, S. (2022). Application of LSTM neural network for intermediate-term earthquake prediction: Retrospective prediction of 2008 Wenchuan Mₛ8.0 earthquake. <em>Journal of University of Chinese Academy of Sciences, 39</em>(1), 1–12. https://doi.org/10.7523/j.ucas.2021.0063</p>
@@ -1014,9 +1014,9 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
       <a href="https://scholar.google.com/scholar?q=%22Machine%20learning%20for%20predicting%20discharge%20fluctuation%20of%20a%20karst%20spring%20in%20North%20China%22">Google Scholar</a> · <a href="https://search.crossref.org/search/works?q=10.1007%2Fs11600-020-00522-0">Crossref 检索 / Search Crossref</a>
       <details><summary>研究方法与结果 · Methods and findings</summary>
         <p>统一归一化降水和流量记录，比较多层感知机（MLP）、长短期记忆网络（LSTM）和支持向量回归（SVR）。分别计算均方误差、平均绝对误差和均方根误差（RMSE）。</p>
-        <p>在归一化数据上，MLP、LSTM 和 SVR 的 RMSE 分别为 0.0318、0.0329 和 0.1991。两种神经网络的误差均低于 SVR，MLP 比 LSTM 低 0.0011。该差异针对龙子祠泉的观测数据和本文设置。</p>
+        <p>在归一化数据上，MLP、LSTM 和 SVR 的 RMSE 分别为 0.0318、0.0329 和 0.1991。两种神经网络的 RMSE 均低于 SVR，MLP 比 LSTM 低 0.0011。MLP 和 LSTM 的归一化平均绝对误差（MAE）分别为 0.0254 和 0.0272。该差异针对龙子祠泉的观测数据和本文设置。</p>
         <p>I normalized the precipitation and discharge series and compared a multilayer perceptron (MLP), an LSTM and support vector regression (SVR). The evaluation used mean squared error, mean absolute error and root mean squared error (RMSE).</p>
-        <p>On the normalized scale, RMSE was 0.0318 for the MLP, 0.0329 for the LSTM and 0.1991 for SVR. Both neural networks had lower error than SVR. The MLP led the LSTM by 0.0011 on this spring dataset under the study protocol.</p>
+        <p>On the normalized scale, RMSE was 0.0318 for the MLP, 0.0329 for the LSTM and 0.1991 for SVR. Both neural networks had lower RMSE than SVR. On this dataset, the MLP’s RMSE was 0.0011 lower than the LSTM’s. Normalized mean absolute error (MAE) was 0.0254 for the MLP and 0.0272 for the LSTM.</p>
       </details>
       <details><summary>引用格式 · Cite this paper</summary>
         <p>Cheng, S., Qiao, X., Shi, Y., &amp; Wang, D. (2021). Machine learning for predicting discharge fluctuation of a karst spring in North China. <em>Acta Geophysica, 69</em>(1), 257–270. https://doi.org/10.1007/s11600-020-00522-0</p>
