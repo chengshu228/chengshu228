@@ -470,7 +470,7 @@ To shortlist policies for single-arm litter pickup, I compared **19 VLA/WAM mode
         <code>时空建模</code> <code>多尺度预测</code> <code>CNN</code> <code>LSTM</code> <code>支持向量回归</code> <code>非线性建模</code> <code>多源数据融合</code> <code>震级分类</code><br>
         <code>Spatiotemporal modeling</code> <code>Multiscale forecasting</code> <code>Support vector regression</code> <code>Nonlinear modeling</code> <code>Multi-source data fusion</code> <code>Earthquake magnitude classification</code>
       </p>
-      <p>在石耀霖院士指导下，我比较了不同长度的观测记录对太阳黑子活动、泉流量和地震预测结果的影响。以龙子祠泉为例，我分析了 <strong>32 年的降水和流量记录</strong>，发现仅用前一个月的流量就能较好地预测次月流量。我以第一作者发表了多篇论文，并于 2023 年公开了博士论文的 LaTeX 源码。</p>
+      <p>在<strong>石耀霖院士</strong>指导下，我比较了不同长度的观测记录对太阳黑子活动、泉流量和地震预测结果的影响。以龙子祠泉为例，我分析了 <strong>32 年的降水和流量记录</strong>，发现仅用前一个月的流量就能较好地预测次月流量。我以第一作者发表了多篇论文，并于 2023 年公开了博士论文的 LaTeX 源码。</p>
       <p>With my doctoral advisor Yaolin Shi, I studied how the length of the observation record affected forecasts of sunspot activity, spring discharge and earthquakes. Using <strong>32 years of rainfall and discharge records</strong> from Longzici Spring, I found that the previous month’s discharge alone was a good predictor of the next month’s flow. I published several first-author papers and released the LaTeX source for my dissertation in 2023.</p>
     </td>
   </tr>
@@ -527,7 +527,7 @@ To shortlist policies for single-arm litter pickup, I compared **19 VLA/WAM mode
 <details>
 <summary><strong>科研经历 · Research projects</strong></summary>
 
-我在云南大学学习计量经济学与多因素分析。博士期间，我师从石耀霖院士，研究多尺度时间序列，参与了两项国家自然科学基金联合项目。后来，我把机器学习方法用于高层建筑供水管网的泄漏检测。
+我在云南大学学习计量经济学与多因素分析。博士期间，我师从<strong>石耀霖院士</strong>，研究多尺度时间序列，参与了两项国家自然科学基金联合项目。后来，我把机器学习方法用于高层建筑供水管网的泄漏检测。
 
 At Yunnan University, I studied econometrics and multivariable analysis. During my PhD, I studied multiscale time series under Prof. Yaolin Shi and contributed to two joint projects funded by the National Natural Science Foundation of China. I later applied machine learning to detect leaks in high-rise water systems.
 
