@@ -155,13 +155,13 @@ To check the actual pickup sequence, I integrated **π0.5 and GR00T** into the s
 
 ### [迎宾机器人｜视觉感知与意图判断](https://chengshu228.github.io/projects/vision/index.html)
 
-`相机标定` `地面投影测距` `人体朝向判断` `停留时间分析` `等候意图判断`
+`访客属性识别` `相机标定` `地面投影测距` `朝向与停留时间` `等候意图判断`
 
-结合访客的距离、朝向和停留时间区分路过与等候，并在**视觉测试台、ROS 2 消息和接收端**逐项核对同一次观测。
+我为迎宾机器人开发了**访客属性识别**模块，用于估计访客年龄、识别儿童，并分析面部表情和着装。机器人结合距离、身体朝向和停留时间，判断访客是路过还是在等候服务。
 
 > [**Reception robot · Vision and visitor intent**](https://chengshu228.github.io/projects/vision/index.html)<br>
-> `Camera calibration` `Ground-plane ranging` `Body orientation` `Dwell time analysis` `Waiting vs. passing`<br>
-> I used distance, orientation and dwell time to identify waiting visitors, then checked each observation across **the vision test bench, ROS 2 messages and receiving service**.
+> `Visitor attributes` `Camera calibration` `Ground-plane ranging` `Orientation and dwell time` `Waiting vs. passing`<br>
+> I built vision modules to **estimate visitors’ ages, detect children and recognize facial expressions and clothing**. The robot uses distance, body orientation and dwell time to distinguish passersby from visitors waiting for assistance.
 
 [访客跟踪与问候 · Greeting logic](https://chengshu228.github.io/articles/greeting-agent/)
 
@@ -179,6 +179,8 @@ To check the actual pickup sequence, I integrated **π0.5 and GR00T** into the s
 **Algorithm Engineer · Vision and visitor intent**
 
 I use calibrated cameras to distinguish guests waiting for help from passersby. The far-field rule checks whether the same person stays **1.5–2.5 meters** from the robot for **more than three seconds**. I also check body orientation and reset the timer when tracking is ambiguous.
+
+During integration, I compared the same observation across the **vision test bench, ROS 2 messages and receiving service** to distinguish recognition errors from transmission problems.
 
 </details>
 
