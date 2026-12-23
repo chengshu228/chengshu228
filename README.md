@@ -229,7 +229,7 @@ I check whether shower heads are back in their holders and whether toiletries ar
 
 ### [如何用 RoboTwin 为单臂垃圾拾取筛选策略？ · Using RoboTwin to shortlist policies for single-arm litter pickup](https://chengshu228.github.io/articles/robotwin/)
 
-**关键词 / Keywords**　`RoboTwin 2.0` `单臂垃圾拾取 / Single-arm litter pickup` `VLA/WAM` `策略筛选 / Policy selection` `场景随机化 / Scene randomization`
+`RoboTwin 2.0` `单臂垃圾拾取 / Single-arm litter pickup` `VLA/WAM` `策略筛选 / Policy selection` `场景随机化 / Scene randomization`
 
 `VLA/WAM`　·　2026.10 至今 / Oct 2026 – Present　·　[GitHub · robotwin-eval-kit](https://github.com/chengshu228/robotwin-eval-kit)
 
@@ -535,12 +535,12 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 
 #### 香港科技大学 · The Hong Kong University of Science and Technology
 
-**2024.09 – 2025.12**　·　`子课题负责人` / Subproject lead　·　项目类别 / Category　香港科技创新署（ITF）资助的RTH项目 / ITF-funded Research Talent Hub (RTH) project
+**2024.09 – 2025.12**　·　`子课题负责人` / Subproject lead　·　项目类别 / Category　RTH项目 / RTH project
 
 **AI for Science 与多模态融合的智能泄漏检测**<br>
 *AI for Science and multimodal learning for leak detection*
 
-**关键词 / Keywords**　`水力仿真 / Hydraulic simulation` `多传感器融合 / Sensor fusion` `Sim-to-Real 迁移 / Sim-to-real transfer` `1D-CNN 检漏 / 1D-CNN leak detection` `多任务漏点定位 / Multitask leak localization`
+`水力仿真 / Hydraulic simulation` `多传感器融合 / Sensor fusion` `Sim-to-Real 迁移 / Sim-to-real transfer` `1D-CNN 检漏 / 1D-CNN leak detection` `多任务漏点定位 / Multitask leak localization`
 
 - **仿真到现场**　在香港创新及科技基金（ITF）资助的智能管网项目中，我主导算法研究，对接政府、高校和企业。我用水力仿真数据预训练一维卷积神经网络（1D-CNN），再用少量现场标注数据微调。高层住宅现场测试中，泄漏检测 **F1 达到 0.94**。
 - **多模态融合**　我用多模态卷积神经网络（MCNN）比较压力、振动和流量信号的不同组合。在另一组关阀实验中，仅用压力信号时，分类准确率为 **97.53%**，F1 为 **0.9851**。加入流量信号后，F1 升至 **0.9924**。我结合检测效果与部署成本，评估是否需要加装流量传感器。
@@ -561,7 +561,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 **基于大语言模型与 FinBERT 的招聘文本 ESG 信息识别与分类**<br>
 *Identifying and classifying ESG information in job postings with LLMs and FinBERT*
 
-**关键词 / Keywords**　`招聘文本 / Job postings` `ESG 分类 / ESG classification` `大模型辅助标注 / LLM-assisted labeling` `FinBERT 微调 / FinBERT fine-tuning`
+`招聘文本 / Job postings` `ESG 分类 / ESG classification` `大模型辅助标注 / LLM-assisted labeling` `FinBERT 微调 / FinBERT fine-tuning`
 
 - **语料与标注**　我参与清洗了约 **3 TB** 的非结构化招聘文本，设计提示词，让大语言模型按研究定义初步标注文本，再对选作训练样本的标注进行人工复核。
 - **文本分类**　我用复核后的样本微调金融领域预训练语言模型 FinBERT，批量识别环境、社会和非 ESG 三类文本。
@@ -578,7 +578,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 **基于自然语言处理与深度学习的金融文本分析及多因子预测**<br>
 *Financial text analysis and multifactor forecasting with NLP and deep learning*
 
-**关键词 / Keywords**　`房地产新闻 / Real estate news` `股价波动 / Stock price movements` `主题建模 / Topic modeling` `LSTM`
+`房地产新闻 / Real estate news` `股价波动 / Stock price movements` `主题建模 / Topic modeling` `LSTM`
 
 - **多源数据融合**　我用主题建模提取房地产新闻的语义特征，将新闻主题与结构化金融时间序列按日期对齐，再将两类数据共同输入模型。
 - **多因子预测**　我构建、训练并评估基于长短期记忆网络（LSTM）的多因子预测模型。通过逐段对照新闻主题与同期股价走势，我分析了哪些时期报道重点的变化与股价波动同时出现。
@@ -597,7 +597,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 **基于迁移学习的全视野病理切片（WSI）图像块分类**<br>
 *Transfer learning for classifying patches from whole-slide pathology images*
 
-**关键词 / Keywords**　`全视野病理切片 / Whole-slide images` `中性粒细胞密度 / Neutrophil density` `图像块分级 / Patch grading` `迁移学习 / Transfer learning`
+`全视野病理切片 / Whole-slide images` `中性粒细胞密度 / Neutrophil density` `图像块分级 / Patch grading` `迁移学习 / Transfer learning`
 
 - **视觉特征与迁移学习**　我开发了全视野病理切片自动分析系统，负责图像预处理、视觉特征提取、迁移学习模型训练与性能评估。
 - **图像块自动分级**　为保留同一切片各区域的差异，我按中性粒细胞密度将 **5 万余个病理图像块**分为三个等级。模型在图像块三级分类任务上的准确率为 **96%**。评估范围限于图像块，未评估整张切片或患者层面的诊断准确率。
@@ -612,7 +612,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 **从质谱推断分子结构**<br>
 *From mass spectra to molecular structures*
 
-**关键词 / Keywords**　`质谱 / Mass spectrometry` `分子结构 / Molecular structure` `SMILES` `Seq2Seq` `Transformer`
+`质谱 / Mass spectrometry` `分子结构 / Molecular structure` `SMILES` `Seq2Seq` `Transformer`
 
 - **从谱峰到分子结构**　我将每条质谱与对应分子的 **SMILES 字符串**配对，用这些样本训练 **Seq2Seq 和 Transformer**。两种模型都能根据谱峰序列逐个生成 SMILES 符号，给出候选分子结构。
 - **研究成果**　我公开了两套模型的数据预处理、训练和推理代码，可分别查看谱峰如何编码、候选结构如何生成。分子鉴定准确率仍需实验验证。
@@ -629,7 +629,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 **博士论文 · 自然时间序列的机器学习建模**<br>
 *Doctoral dissertation · Machine learning for natural time series*
 
-**关键词 / Keywords**　`自然时间序列 / Natural time series` `太阳黑子 / Sunspots` `龙子祠泉 / Longzici Spring` `泉流量预测 / Spring discharge forecasting` `地震预报 / Earthquake prediction` `LSTM`
+`自然时间序列 / Natural time series` `太阳黑子 / Sunspots` `龙子祠泉 / Longzici Spring` `泉流量预测 / Spring discharge forecasting` `地震预报 / Earthquake prediction` `LSTM`
 
 - **时间序列预测**　博士期间，我以**太阳黑子、泉流量和地震目录**为例，比较不同长度的观测记录对预测结果的影响。南加州地震目录的回溯检验则显示，部分模型在训练集上误差很小，在测试集上却出现明显偏差。
 - [**龙子祠泉流量预测**](https://chengshu228.github.io/index.html#papers/study/thesis/spring)　我用龙子祠泉 **32 年的降水和流量记录**，比较不同长度的历史数据对次月流量预测的影响。仅用前一个月的流量就能较好地预测下一个月。在归一化数据上，多层感知机（MLP）、长短期记忆网络（LSTM）和支持向量回归（SVR）的均方根误差分别为 **0.0318、0.0329 和 0.1991**。
@@ -644,7 +644,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 **断层反演与地震序列建模**<br>
 *Fault inversion and earthquake sequence modeling*
 
-**关键词 / Keywords**　`断层反演 / Fault inversion` `地震目录 / Earthquake catalogs` `CNN` `LSTM` `回溯检验 / Retrospective testing`
+`断层反演 / Fault inversion` `地震目录 / Earthquake catalogs` `CNN` `LSTM` `回溯检验 / Retrospective testing`
 
 - **断层反演**　我用卷积神经网络（CNN）学习测站位移的空间分布与断层参数之间的关系，从地表形变观测中反演断层参数。
 - **地震序列建模**　我整理了**南加州、日本和川滇**的历史地震目录，用 LSTM 分析地震活动的时间依赖性。在川滇合作研究中，我们用 80% 的数据训练、20% 的数据测试，对 2010 至 2019 年 6 级及以上地震进行回溯检验，R 评分为 **0.407**。
@@ -659,7 +659,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 **用自然语言处理分析公众评论**<br>
 *Analyzing public comments with natural language processing*
 
-**关键词 / Keywords**　`自然语言处理 / Natural language processing` `主题建模 / Topic modeling` `情感分析 / Sentiment analysis` `Jieba` `LDA` `Gensim` `SnowNLP`
+`自然语言处理 / Natural language processing` `主题建模 / Topic modeling` `情感分析 / Sentiment analysis` `Jieba` `LDA` `Gensim` `SnowNLP`
 
 - **主题建模**　我用 Jieba 对中文评论分词，再用潜在狄利克雷分配（LDA）提取讨论主题。我用前 **80%** 的语料训练模型，在余下的 **20%** 上比较主题数从 **1 到 9** 时的困惑度。
 - **情感分析与可视化**　我用 SnowNLP 为每条评论计算情感得分，比较全部评论和不同类别评论的情感分布，并公开了提取关键词、绘制词云和展示情感分布的代码。
@@ -676,7 +676,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 **基于生成式模型与深度学习的复杂物理系统研究**<br>
 *Studying complex physical systems with generative models and deep learning*
 
-**关键词 / Keywords**　`二维渗流 / 2D percolation` `蒙特卡洛模拟 / Monte Carlo simulation` `卷积神经网络 / CNN` `抗噪测试 / Noise robustness`
+`二维渗流 / 2D percolation` `蒙特卡洛模拟 / Monte Carlo simulation` `卷积神经网络 / CNN` `抗噪测试 / Noise robustness`
 
 - **空间结构表征**　我参与蒙特卡洛模拟，构建二维渗流数据集，设计并比较 **4 种 CNN 架构**，提取空间特征并预测物理参数。通过阈值分类，卷积网络能够定位从局部连通到整体贯通的相变区间。
 - **生成式模型与鲁棒性**　我构建变分自编码器（VAE）和卷积变分自编码器（cVAE），生成新的渗流结构和扰动样本，评估模型的抗噪性、泛化能力与外推性能。
@@ -700,7 +700,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
     <td valign="top" width="76%">
       <strong>2026</strong> · 第一作者 / First author<br>
       <a href="https://chengshu228.github.io/papers/review/"><strong>供水管网智能泄漏检测的挑战与研究方向</strong><br>AI-Based Leak Detection in Water Distribution Systems: A Review of Challenges and Future Directions</a><br>
-      <strong>关键词 / Keywords</strong>　<code>供水管网泄漏 / Water network leaks</code> <code>PRISMA</code> <code>数据稀缺 / Data scarcity</code> <code>传感器噪声 / Sensor noise</code><br>
+      <code>供水管网泄漏 / Water network leaks</code> <code>PRISMA</code> <code>数据稀缺 / Data scarcity</code> <code>传感器噪声 / Sensor noise</code><br>
       Shu Cheng &amp; Moez Louati<br>
       <em>Journal of Pipeline Systems Engineering and Practice</em><br>
       DOI <code>10.1061/JPSEA2/PSENG-2298</code><br>
@@ -721,7 +721,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
     <td valign="top" width="76%">
       <strong>2026</strong> · 第一作者 / First author<br>
       <a href="https://chengshu228.github.io/papers/transfer/"><strong>从水力仿真到高层建筑现场的泄漏检测</strong><br>A Transfer Learning-Based Leak Detection Solution for Field Application in High-Rise Building Water Networks</a><br>
-      <strong>关键词 / Keywords</strong>　<code>高层建筑泄漏检测 / High-rise leak detection</code> <code>水力仿真 / Hydraulic simulation</code> <code>1D-CNN</code> <code>迁移学习 / Transfer learning</code><br>
+      <code>高层建筑泄漏检测 / High-rise leak detection</code> <code>水力仿真 / Hydraulic simulation</code> <code>1D-CNN</code> <code>迁移学习 / Transfer learning</code><br>
       Shu Cheng, Oussama Choura and Moez Louati<br>
       <em>迁移学习 / Transfer learning</em><br>
       尚无可核实的 DOI / No verified DOI<br>
@@ -749,7 +749,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
     <td valign="top" width="76%">
       <strong>2026</strong> · 第一作者 / First author<br>
       <a href="https://chengshu228.github.io/papers/fusion/"><strong>压力信号能否独立完成高层建筑泄漏检测？</strong><br>Beyond Multimodal Fusion: The Cost-Effectiveness of Single Signals for Leak Detection in High-Rise Buildings</a><br>
-      <strong>关键词 / Keywords</strong>　<code>泄漏检测 / Leak detection</code> <code>压力与流量 / Pressure and flow</code> <code>多模态卷积网络 / Multimodal CNN</code> <code>传感器成本效益 / Sensor cost-effectiveness</code><br>
+      <code>泄漏检测 / Leak detection</code> <code>压力与流量 / Pressure and flow</code> <code>多模态卷积网络 / Multimodal CNN</code> <code>传感器成本效益 / Sensor cost-effectiveness</code><br>
       Shu Cheng, Oussama Choura and Moez Louati<br>
       <em>多模态感知 / Multimodal sensing</em><br>
       尚无可核实的 DOI / No verified DOI<br>
@@ -777,7 +777,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
     <td valign="top" width="76%">
       <strong>2026.05</strong> · 共同发明人 / Co-inventor<br>
       <a href="https://chengshu228.github.io/papers/patent/"><strong>用于检测住宅楼供水管网泄漏的系统及方法</strong><br>System and method for detecting leaks in the water supply network of a residential building</a><br>
-      <strong>关键词 / Keywords</strong>　<code>住宅供水管网 / Residential water networks</code> <code>泄漏监测 / Leak monitoring</code> <code>仿真预训练 / Simulation pretraining</code> <code>现场微调 / Field fine-tuning</code><br>
+      <code>住宅供水管网 / Residential water networks</code> <code>泄漏监测 / Leak monitoring</code> <code>仿真预训练 / Simulation pretraining</code> <code>现场微调 / Field fine-tuning</code><br>
       Moez Louati, Oussama Choura, Shu Cheng and Sen Li<br>
       <em>中国发明专利申请号 / Chinese patent application No. 202610610104.7</em><br>
       用仿真样本训练检测模型，再以楼宇实测数据校准。香港科技大学于 2026 年 5 月 6 日提交住宅供水管网泄漏检测系统及方法的发明专利申请。<br>
@@ -804,7 +804,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
     <td valign="top" width="76%">
       <strong>2026</strong> · 共同第一作者 / Co-first author<br>
       <a href="https://chengshu228.github.io/papers/percolation/"><strong>二维渗流模型与临界状态识别</strong><br>Machine Learning Percolation Model</a><br>
-      <strong>关键词 / Keywords</strong>　<code>渗流临界点 / Percolation threshold</code> <code>临界状态识别 / Critical state classification</code> <code>变分自编码器 / VAE</code> <code>主成分分析 / PCA</code><br>
+      <code>渗流临界点 / Percolation threshold</code> <code>临界状态识别 / Critical state classification</code> <code>变分自编码器 / VAE</code> <code>主成分分析 / PCA</code><br>
       <a href="https://arxiv.org/abs/2101.08928"><strong>预印本 / Preprint (2021)</strong></a> &nbsp; · &nbsp; <a href="https://github.com/chengshu228/Percolation_Model_ML"><strong>GitHub</strong></a>
       Shu Cheng, Fei He, Huai Zhang, Ka-Di Zhu and Yaolin Shi<br>
       <em>arXiv:2101.08928 · 2021 年预印本 / 2021 preprint</em><br>
@@ -833,7 +833,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
     <td valign="top" width="76%">
       <strong>2025.03</strong> · 合作作者 / Co-author<br>
       <a href="https://chengshu228.github.io/papers/california/"><strong>基于 LSTM 神经网络的南加州中期地震预测</strong><br>Medium-term prediction of earthquakes in Southern California using LSTM neural network</a><br>
-      <strong>关键词 / Keywords</strong>　<code>南加州地震 / Southern California earthquakes</code> <code>时空特征 / Spatiotemporal features</code> <code>LSTM</code> <code>回溯检验 / Retrospective testing</code><br>
+      <code>南加州地震 / Southern California earthquakes</code> <code>时空特征 / Spatiotemporal features</code> <code>LSTM</code> <code>回溯检验 / Retrospective testing</code><br>
       <a href="https://html.rhhz.net/ZGKXYDXXB/1689212769576-766955186.htm"><strong>论文原文 / Article</strong></a> &nbsp; · &nbsp; <a href="https://github.com/chengshu228/Earthquake_LSTM/tree/main/California_V2"><strong>GitHub · 相关代码 / Related code</strong></a><br>
       Yixuan Wang, Huai Zhang, Yaolin Shi and Shu Cheng<br>
       <em>中国科学院大学学报 42(2), 199–208 / Journal of University of Chinese Academy of Sciences 42(2), 199–208</em><br>
@@ -862,7 +862,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
     <td valign="top" width="76%">
       <strong>2025.06</strong> · 第一作者 / First author<br>
       <a href="https://chengshu228.github.io/papers/iahr-sg/"><strong>基于机器学习的建筑供水管道泄漏检测</strong><br>Machine Learning for Building Water Pipeline Leak Detection</a><br>
-      <strong>关键词 / Keywords</strong>　<code>供水管网仿真 / Water network simulation</code> <code>漏点定位 / Leak localization</code> <code>多任务卷积网络 / Multitask CNN</code> <code>楼层与住户识别 / Floor and unit identification</code><br>
+      <code>供水管网仿真 / Water network simulation</code> <code>漏点定位 / Leak localization</code> <code>多任务卷积网络 / Multitask CNN</code> <code>楼层与住户识别 / Floor and unit identification</code><br>
       Shu Cheng, Oussama Choura and Moez Louati<br>
       <em>第 41 届 IAHR 世界大会海报 · 新加坡 / Poster at the 41st IAHR World Congress · Singapore</em><br>
       尚无可核实的 DOI / No verified DOI<br>
@@ -890,7 +890,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
     <td valign="top" width="76%">
       <strong>2025.11</strong> · 第一作者 / First author<br>
       <a href="https://chengshu228.github.io/papers/iahr-br/"><strong>高层建筑供水系统的物理约束混合学习与泄漏诊断</strong><br>Physics-Informed Hybrid Learning for Predictive Leak Diagnostics in High-Rise Water Systems</a><br>
-      <strong>关键词 / Keywords</strong>　<code>水力瞬变 / Hydraulic transients</code> <code>小波系数 / Wavelet coefficients</code> <code>物理约束学习 / Physics-informed learning</code> <code>泄漏量估计 / Leak rate estimation</code><br>
+      <code>水力瞬变 / Hydraulic transients</code> <code>小波系数 / Wavelet coefficients</code> <code>物理约束学习 / Physics-informed learning</code> <code>泄漏量估计 / Leak rate estimation</code><br>
       Shu Cheng, Oussama Choura and Moez Louati<br>
       <em>IAHR 瞬变流国际会议 · 巴西 / International IAHR Meeting on Transient Flows · Brazil</em><br>
       尚无可核实的 DOI / No verified DOI<br>
@@ -918,7 +918,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
     <td valign="top" width="76%">
       <strong>2022.09</strong> · 第一作者 / First author<br>
       <a href="https://chengshu228.github.io/papers/sun/"><strong>基于神经网络预测太阳黑子变化</strong><br>Predicting sunspot variations through neural network</a><br>
-      <strong>关键词 / Keywords</strong>　<code>太阳黑子周期 / Sunspot cycles</code> <code>LSTM</code> <code>1D-CNN</code> <code>蝴蝶图重建 / Butterfly diagram reconstruction</code><br>
+      <code>太阳黑子周期 / Sunspot cycles</code> <code>LSTM</code> <code>1D-CNN</code> <code>蝴蝶图重建 / Butterfly diagram reconstruction</code><br>
       <a href="https://html.rhhz.net/ZGKXYDXXB/1635324143468-546264003.htm"><strong>论文原文 / Article</strong></a> &nbsp; · &nbsp; <a href="https://github.com/chengshu228/Sunspot_ANN"><strong>GitHub</strong></a><br>
       Shu Cheng, Yaolin Shi and Huai Zhang<br>
       <em>中国科学院大学学报 39(5), 615–626 / Journal of University of Chinese Academy of Sciences 39(5), 615–626</em><br>
@@ -947,7 +947,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
     <td valign="top" width="76%">
       <strong>2022.01</strong> · 合作作者 / Co-author<br>
       <a href="https://chengshu228.github.io/papers/sichuan/"><strong>长短时记忆神经网络在中期地震预报中的探索——以川滇地区为例</strong><br>Exploration of long short-term memory neural network in intermediate earthquake forecast: A case study in Sichuan-Yunnan region</a><br>
-      <strong>关键词 / Keywords</strong>　<code>川滇地震活动 / Sichuan–Yunnan seismicity</code> <code>滑动时空窗口 / Sliding space-time windows</code> <code>LSTM</code> <code>年最大震级 / Annual maximum magnitude</code><br>
+      <code>川滇地震活动 / Sichuan–Yunnan seismicity</code> <code>滑动时空窗口 / Sliding space-time windows</code> <code>LSTM</code> <code>年最大震级 / Annual maximum magnitude</code><br>
       <a href="https://www.researchgate.net/publication/359106562_2022_zhangduanshijiyishenjingwangluozaizhongqidezhenyubaozhongdetansuo--yichuandiandequweili"><strong>论文原文（作者版） / Author copy</strong></a> &nbsp; · &nbsp; <a href="https://github.com/chengshu228/Earthquake_LSTM/tree/main/chuandian"><strong>GitHub · 相关代码 / Related code</strong></a><br>
       Linfang Li, Yaolin Shi and Shu Cheng<br>
       <em>地球物理学报 65(1), 12–25 / Chinese Journal of Geophysics 65(1), 12–25</em><br>
@@ -976,7 +976,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
     <td valign="top" width="76%">
       <strong>2022.01</strong> · 合作作者 / Co-author<br>
       <a href="https://chengshu228.github.io/papers/wenchuan/"><strong>运用 LSTM 神经网络对川滇地区的地震中期预报——回溯性预测 2008 年汶川 Ms 8.0 地震的探索</strong><br>Application of LSTM neural network for intermediate-term earthquake prediction: Retrospective prediction of 2008 Wenchuan Mₛ8.0 earthquake</a><br>
-      <strong>关键词 / Keywords</strong>　<code>汶川地震 / Wenchuan earthquake</code> <code>LSTM</code> <code>强震样本加权 / Large-event weighting</code> <code>震级误差 / Magnitude error</code><br>
+      <code>汶川地震 / Wenchuan earthquake</code> <code>LSTM</code> <code>强震样本加权 / Large-event weighting</code> <code>震级误差 / Magnitude error</code><br>
       <a href="https://html.rhhz.net/ZGKXYDXXB/1634086078925-441599902.htm"><strong>论文原文 / Article</strong></a> &nbsp; · &nbsp; <a href="https://github.com/chengshu228/Earthquake_LSTM/tree/main/chuandian"><strong>GitHub · 相关代码 / Related code</strong></a><br>
       Yaolin Shi, Linfang Li and Shu Cheng<br>
       <em>中国科学院大学学报 39(1), 1–12 / Journal of University of Chinese Academy of Sciences 39(1), 1–12</em><br>
@@ -1005,7 +1005,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
     <td valign="top" width="76%">
       <strong>2021</strong> · 第一作者 / First author<br>
       <a href="https://chengshu228.github.io/papers/karst/"><strong>华北岩溶泉流量波动的机器学习预测</strong><br>Machine learning for predicting discharge fluctuation of a karst spring in North China</a><br>
-      <strong>关键词 / Keywords</strong>　<code>龙子祠泉 / Longzici Spring</code> <code>泉流量预测 / Discharge forecasting</code> <code>MLP</code> <code>LSTM</code> <code>SVR</code><br>
+      <code>龙子祠泉 / Longzici Spring</code> <code>泉流量预测 / Discharge forecasting</code> <code>MLP</code> <code>LSTM</code> <code>SVR</code><br>
       <a href="https://link.springer.com/article/10.1007/s11600-020-00522-0"><strong>论文原文 / Article</strong></a> &nbsp; · &nbsp; <a href="https://github.com/chengshu228/Spring_LSTM"><strong>GitHub</strong></a><br>
       Shu Cheng, Xiaojuan Qiao, Yaolin Shi and Dawei Wang<br>
       <em>Acta Geophysica 69(1), 257–270</em><br>
@@ -1040,7 +1040,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 [《基于机器学习的时间序列分析：以太阳黑子、泉流量和地震预报为例》](https://github.com/chengshu228/phd-thesis)<br>
 [*Time series analysis based on machine learning: The cases of sunspot, spring discharge and earthquake prediction*](https://github.com/chengshu228/phd-thesis)
 
-**关键词 / Keywords**　`自然时间序列 / Natural time series` `太阳黑子 / Sunspots` `龙子祠泉 / Longzici Spring` `泉流量预测 / Spring discharge forecasting` `地震预报 / Earthquake prediction` `LSTM`
+`自然时间序列 / Natural time series` `太阳黑子 / Sunspots` `龙子祠泉 / Longzici Spring` `泉流量预测 / Spring discharge forecasting` `地震预报 / Earthquake prediction` `LSTM`
 
 太阳黑子实验中，LSTM 与一维卷积组合的预测表现略优于单一模型。龙子祠泉实验中，仅使用前一个月的流量就能较好地预测下一个月。南加州地震实验则暴露出过拟合，部分模型在训练集上误差很小，在测试集上误差却明显增大。
 
