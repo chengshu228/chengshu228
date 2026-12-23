@@ -217,14 +217,52 @@ I check whether shower heads are back in their holders and whether toiletries ar
 
 ## 技术文章 · Technical writing
 
-- [如何用 RoboTwin 为单臂垃圾拾取筛选策略？](https://chengshu228.github.io/articles/robotwin/)　Shortlisting policies for single-arm pickup
-- [用 GPU 服务器远程控制宇树 G1 挥手](https://chengshu228.github.io/articles/g1-wave/)　Remote control of the G1 on hardware
-- [迎宾机器人如何避免反复问好？](https://chengshu228.github.io/articles/greeting-agent/)　Avoiding repeated greetings
+<table>
+  <thead>
+    <tr><th align="left">文章 · Article</th><th align="left">方向 · Topic</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="78%"><a href="https://chengshu228.github.io/articles/robotwin/"><strong>如何用 RoboTwin 为单臂垃圾拾取筛选策略？</strong><br>Using RoboTwin to shortlist policies for single-arm litter pickup</a></td>
+      <td>VLA/WAM</td>
+    </tr>
+    <tr>
+      <td width="78%"><a href="https://chengshu228.github.io/articles/review-retrieval/"><strong>同一篇论文有两个准确率，大模型该怎么查表？</strong><br>How should an LLM look up two accuracies from the same paper?</a></td>
+      <td>大语言模型<br>Large Language Models</td>
+    </tr>
+    <tr>
+      <td width="78%"><a href="https://chengshu228.github.io/articles/action-clock/"><strong>在 MuJoCo 里，VLA 的一段动作该跑多久？</strong><br>How long should a VLA action chunk run in MuJoCo?</a></td>
+      <td>VLA/WAM</td>
+    </tr>
+    <tr>
+      <td width="78%"><a href="https://chengshu228.github.io/articles/esg-labeling/"><strong>怎样用大语言模型给招聘文本标注 ESG 议题</strong><br>Using an LLM to label ESG topics in job postings</a></td>
+      <td>大语言模型<br>Large Language Models</td>
+    </tr>
+    <tr>
+      <td width="78%"><a href="https://chengshu228.github.io/articles/robotwin-coverage/"><strong>RoboTwin 评测中，83.3% 的成功率一定比 70% 好吗？</strong><br>Does 83.3% beat 70% in a RoboTwin evaluation?</a></td>
+      <td>VLA/WAM</td>
+    </tr>
+    <tr>
+      <td width="78%"><a href="https://chengshu228.github.io/articles/greeting-agent/"><strong>迎宾 Agent 如何避免向同一位访客反复问好？</strong><br>How can a reception agent avoid greeting the same visitor twice?</a></td>
+      <td>Agent</td>
+    </tr>
+    <tr>
+      <td width="78%"><a href="https://chengshu228.github.io/articles/agent-loop/"><strong>Agent 如何做决策？从视觉模型评测到机器人抓取</strong><br>How agents make decisions in vision testing and robot grasping</a></td>
+      <td>Agent</td>
+    </tr>
+    <tr>
+      <td width="78%"><a href="https://chengshu228.github.io/articles/robot-updates/"><strong>机器人代码库的两种更新方式</strong><br>Two ways to update robot software</a></td>
+      <td>工程实践<br>Engineering Practice</td>
+    </tr>
+    <tr>
+      <td width="78%"><a href="https://chengshu228.github.io/articles/g1-wave/"><strong>用 GPU 服务器远程控制宇树 G1 挥手</strong><br>How to make a Unitree G1 wave from a remote GPU server</a></td>
+      <td>工程实践<br>Engineering Practice</td>
+    </tr>
+  </tbody>
+</table>
 
 <details>
 <summary>RoboTwin 评测方法与样本范围 · Benchmark design and coverage</summary>
-
-### [如何用 RoboTwin 为单臂垃圾拾取筛选策略？ · Using RoboTwin to shortlist policies for single-arm litter pickup](https://chengshu228.github.io/articles/robotwin/)
 
 `RoboTwin 2.0` `单臂垃圾拾取 / Single-arm litter pickup` `VLA/WAM` `策略筛选 / Policy selection` `场景随机化 / Scene randomization`
 
