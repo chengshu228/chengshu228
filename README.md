@@ -368,8 +368,12 @@ To shortlist policies for single-arm litter pickup, I compared **19 VLA/WAM mode
   </tr>
   <tr>
     <td colspan="2">
-      结合房地产新闻主题与金融时间序列，构建 LSTM 多因子模型，研究股价波动。<br>
-      I built a multifactor LSTM model using real estate news topics and financial time series to study stock price movements.
+      <p>
+        <code>房地产新闻</code> <code>主题建模</code> <code>语义特征提取</code> <code>时序对齐</code> <code>时间序列分析</code> <code>LSTM</code> <code>多因子建模</code> <code>股价波动分析</code><br>
+        <code>Real estate news</code> <code>Topic modeling</code> <code>Semantic features</code> <code>Temporal alignment</code> <code>Time series analysis</code> <code>Multifactor modeling</code> <code>Stock price analysis</code>
+      </p>
+      <p>作为项目核心参与人，我用主题模型提取不同时期房地产新闻的报道重点。我将各主题的关注度与同期市场数据按时间对齐，<strong>训练并评估 LSTM 多因子预测模型</strong>。我逐段对照新闻主题和股价走势，分析报道重点发生转移时股价如何波动。</p>
+      <p>As a core member of the research team, I used topic modeling to track shifts in real estate news coverage. I aligned the prominence of each topic with market data from the same period, then <strong>trained and evaluated a multifactor LSTM forecasting model</strong>. I compared the two time series to identify periods when shifts in coverage coincided with stock price fluctuations.</p>
     </td>
   </tr>
   <tr>
@@ -386,8 +390,12 @@ To shortlist policies for single-arm litter pickup, I compared **19 VLA/WAM mode
   </tr>
   <tr>
     <td colspan="2">
-      我在复旦大学做博士后期间为中国科学院大学和复旦大学进行在线兼职授课，面向硕士、博士研究生讲授 Python 编程、数据分析与机器学习，负责课程设计和实践案例开发。<br>
-      During my postdoctoral fellowship at Fudan University, I taught part-time online courses in Python programming, data analysis and machine learning to master’s and doctoral students at the University of Chinese Academy of Sciences and Fudan University. I designed the curriculum and developed hands-on case studies.
+      <p>
+        <code>Python</code> <code>数据处理</code> <code>数据分析</code> <code>机器学习</code> <code>算法实现</code> <code>课程设计</code> <code>编程案例开发</code> <code>研究生教学</code><br>
+        <code>Data preparation</code> <code>Data analysis</code> <code>Machine learning</code> <code>Algorithm implementation</code> <code>Curriculum design</code> <code>Coding exercises</code> <code>Graduate teaching</code>
+      </p>
+      <p>在复旦大学做博士后期间，我为中国科学院大学和复旦大学的 <strong>80 余名硕博研究生</strong>在线讲授 Python、数据分析与机器学习。我设计了课程和配套编程案例，把算法原理拆解为具体的编程步骤。学生从整理和分析原始数据入手，逐步用 Python 编写并运行机器学习算法。</p>
+      <p>During my postdoctoral fellowship at Fudan University, I taught Python, data analysis and machine learning online to <strong>more than 80 master’s and doctoral students</strong> across Fudan and the University of Chinese Academy of Sciences. I designed the curriculum and wrote exercises that broke each algorithm down into programming steps. Students started with raw data, prepared and analyzed it, then implemented and ran the algorithms in Python.</p>
     </td>
   </tr>
   <tr>
@@ -404,8 +412,12 @@ To shortlist policies for single-arm litter pickup, I compared **19 VLA/WAM mode
   </tr>
   <tr>
     <td colspan="2">
-      开发全视野病理切片分析系统，按中性粒细胞密度对 5 万余个图像块进行三级分类。另用 Seq2Seq 和 Transformer 从质谱生成候选分子结构。<br>
-      I developed a whole-slide imaging system that classified over 50,000 pathology image patches into three grades by neutrophil density. I also used Seq2Seq and Transformer models to generate candidate molecular structures from mass spectra.
+      <p>
+        <code>全视野切片</code> <code>视觉特征提取</code> <code>迁移学习</code> <code>图像分类</code> <code>质谱建模</code> <code>Seq2Seq</code> <code>Transformer</code> <code>SMILES</code><br>
+        <code>Whole-slide imaging</code> <code>Visual feature extraction</code> <code>Transfer learning</code> <code>Image classification</code> <code>Mass spectral modeling</code>
+      </p>
+      <p>在国家级医学影像研究项目中，我开发了全视野病理切片分析系统，按图像块分析同一张切片不同区域的中性粒细胞密度。我用迁移学习训练模型，按密度将 <strong>5 万余个图像块</strong>分为三级，<strong>图像块分类准确率达到 96%</strong>。我还将质谱峰序列与分子的 SMILES 字符串配对，用 Seq2Seq 和 Transformer 从质谱生成候选分子结构。</p>
+      <p>For a national medical imaging project, I built a whole-slide image analysis system that analyzed individual patches to capture local differences in neutrophil density. Using transfer learning, I trained a model to assign <strong>over 50,000 image patches</strong> to three density grades, achieving <strong>96% patch-level accuracy</strong>. In a separate study, I paired mass spectra with SMILES strings and used Seq2Seq and Transformer models to generate candidate molecular structures from spectra.</p>
     </td>
   </tr>
   <tr>
@@ -422,8 +434,12 @@ To shortlist policies for single-arm litter pickup, I compared **19 VLA/WAM mode
   </tr>
   <tr>
     <td colspan="2">
-      整合多个城市十年的气象记录，分析降雨和气温的变化趋势。<br>
-      I combined ten years of weather data from several cities to study rainfall and temperature trends.
+      <p>
+        <code>气象数据整合</code> <code>时空数据分析</code> <code>跨城市比较</code> <code>Holt-Winters</code> <code>季节性建模</code> <code>机器学习</code> <code>降雨预测</code> <code>气温预测</code><br>
+        <code>Weather data integration</code> <code>Spatiotemporal analysis</code> <code>Cross-city comparisons</code> <code>Seasonal modeling</code> <code>Machine learning</code> <code>Rainfall forecasting</code> <code>Temperature forecasting</code>
+      </p>
+      <p>我按城市和观测时间整理了国内多个城市 <strong>10 年的降雨和气温记录</strong>，统一了数据格式。这套数据集既能用于追踪单个城市的长期变化，也便于比较不同城市同期的降雨和气温。我用 Holt-Winters 指数平滑法刻画趋势和季节性，并结合机器学习方法预测降雨和气温走势。</p>
+      <p>I combined <strong>10 years of rainfall and temperature records</strong> from several Chinese cities into a single dataset organized by city and observation time. This allowed me to track long-term changes within each city and compare cities over the same period. I used Holt-Winters exponential smoothing to model trends and seasonal patterns, alongside machine learning methods to forecast rainfall and temperature.</p>
     </td>
   </tr>
 </table>
@@ -449,6 +465,16 @@ To shortlist policies for single-arm litter pickup, I compared **19 VLA/WAM mode
     </td>
   </tr>
   <tr>
+    <td colspan="2">
+      <p>
+        <code>时空建模</code> <code>多尺度预测</code> <code>CNN</code> <code>LSTM</code> <code>支持向量回归</code> <code>非线性建模</code> <code>多源数据融合</code> <code>震级分类</code><br>
+        <code>Spatiotemporal modeling</code> <code>Multiscale forecasting</code> <code>Support vector regression</code> <code>Nonlinear modeling</code> <code>Multi-source data fusion</code> <code>Earthquake magnitude classification</code>
+      </p>
+      <p>在石耀霖院士指导下，我比较了不同长度的观测记录对太阳黑子活动、泉流量和地震预测结果的影响。以龙子祠泉为例，我分析了 <strong>32 年的降水和流量记录</strong>，发现仅用前一个月的流量就能较好地预测次月流量。我以第一作者发表了多篇论文，并于 2023 年公开了博士论文的 LaTeX 源码。</p>
+      <p>With my doctoral advisor Yaolin Shi, I studied how the length of the observation record affected forecasts of sunspot activity, spring discharge and earthquakes. Using <strong>32 years of rainfall and discharge records</strong> from Longzici Spring, I found that the previous month’s discharge alone was a good predictor of the next month’s flow. I published several first-author papers and released the LaTeX source for my dissertation in 2023.</p>
+    </td>
+  </tr>
+  <tr>
     <td valign="top" width="63%">
       <strong>2015.09 – 2018.07</strong>　昆明市五华区 / Wuhua District, Kunming<br>
       <a href="https://chengshu228.github.io/#experience/education/masters"><strong>云南大学</strong> · Yunnan University</a><br>
@@ -463,6 +489,16 @@ To shortlist policies for single-arm litter pickup, I compared **19 VLA/WAM mode
     </td>
   </tr>
   <tr>
+    <td colspan="2">
+      <p>
+        <code>计量经济学</code> <code>概率统计</code> <code>运筹学</code> <code>微观经济学</code> <code>宏观经济学</code> <code>统计建模</code> <code>多因素分析</code> <code>实证研究</code><br>
+        <code>Econometrics</code> <code>Probability and statistics</code> <code>Operations research</code> <code>Microeconomics</code> <code>Macroeconomics</code> <code>Statistical modeling</code> <code>Multivariable analysis</code> <code>Empirical research</code>
+      </p>
+      <p>从计算机科学转入劳动经济学后，我系统学习了计量经济学、概率统计、运筹学以及微观和宏观经济学。在实证研究中，我把劳动经济学问题转化为可以用数据检验的假设。我用<strong>多因素统计模型</strong>考察各变量与经济指标的关系，再结合观测数据解释模型结果。</p>
+      <p>After moving from computer science to labor economics, I studied econometrics, probability and statistics, operations research, microeconomics and macroeconomics. In empirical work, I translated labor economics questions into hypotheses I could test with data. I used <strong>multivariable statistical models</strong> to examine how several factors jointly related to economic outcomes and interpreted the results in light of the observations.</p>
+    </td>
+  </tr>
+  <tr>
     <td valign="top" width="63%">
       <strong>2011.09 – 2015.07</strong>　青岛市黄岛区 / Huangdao District, Qingdao<br>
       <a href="https://chengshu228.github.io/#experience/education/bachelors"><strong>青岛理工大学</strong> · Qingdao University of Technology</a><br>
@@ -472,6 +508,16 @@ To shortlist policies for single-arm litter pickup, I compared **19 VLA/WAM mode
     <td align="right" valign="top">
       <code>省重点</code><br>
       <code>Provincial Key University</code>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <p>
+        <code>C / C++</code> <code>Java</code> <code>程序设计</code> <code>数据结构</code> <code>计算机网络</code> <code>数据库原理</code> <code>SQL / Oracle</code> <code>数字信号处理</code><br>
+        <code>Programming</code> <code>Data structures</code> <code>Computer networks</code> <code>Database systems</code> <code>Digital signal processing</code>
+      </p>
+      <p>在网络工程专业，我学习了计算机网络、数据库原理和数字信号处理。在编程实践中，我用 C、C++ 和 Java 练习程序设计和数据结构，并<strong>用 SQL 管理和查询 Oracle 数据库</strong>。这些训练为我后来从事软件开发、数据建模和机器人系统联调打下了基础。</p>
+      <p>My network engineering coursework covered computer networks, database systems and digital signal processing. I practiced programming and working with data structures in C, C++ and Java, and <strong>used SQL to manage and query Oracle databases</strong>. I later drew on this training in software development, data modeling and robot systems integration.</p>
     </td>
   </tr>
 </table>
