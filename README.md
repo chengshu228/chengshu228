@@ -52,6 +52,7 @@ A leak detector trained on hydraulic simulations and fine-tuned on field data ac
 
 ## 技术文章 · Selected writing
 
+- [具身智能数据采集｜路线、方法与规模化思考](https://chengshu228.github.io/articles/embodied-data/) · [Collecting data for embodied AI at scale](https://chengshu228.github.io/en/articles/embodied-data/)
 - [83.3% 的成功率一定比 70% 好吗？](https://chengshu228.github.io/articles/robotwin-coverage/) · [Comparing policies with unequal task coverage](https://chengshu228.github.io/en/articles/robotwin-coverage/)
 - [如何判断物品分割结果中的高权重区域？](https://chengshu228.github.io/articles/object-segmentation/) · [Interpreting segmentation weights](https://chengshu228.github.io/en/articles/object-segmentation/)
 - [从 GPU 服务器向 G1 下发挥手任务](https://chengshu228.github.io/articles/g1-wave/) · [Remote control of a physical G1](https://chengshu228.github.io/en/articles/g1-wave/)
