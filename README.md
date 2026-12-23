@@ -287,11 +287,13 @@ To shortlist policies for single-arm litter pickup, I compared **19 VLA/WAM mode
   <tr>
     <td colspan="2">
       <p>
-        <code>VLA/WAM</code> <code>π0.5</code> <code>GR00T</code> <code>机器人视觉</code> <code>运动控制</code> <code>机械臂</code> <code>视觉感知</code> <code>物理仿真</code> <code>系统与部署</code><br>
-        <code>Robot vision</code> <code>Motion control</code> <code>Robotic arms</code> <code>Visual perception</code> <code>Physics simulation</code> <code>Systems &amp; deployment</code>
+        <code>VLA/WAM</code> <code>π0.5</code> <code>GR00T</code> <code>机器人视觉感知</code> <code>运动控制</code> <code>机械臂</code> <code>物理仿真</code> <code>系统与部署</code><br>
+        <code>Robot visual perception</code> <code>Motion control</code> <code>Robotic arms</code> <code>Physics simulation</code> <code>Systems &amp; deployment</code>
       </p>
-      为查房机器人筛选操作策略，在 MuJoCo 中模拟单臂拾取与投放垃圾，并通过 ROS 2 将视觉算法部署到酒店服务机器人上。<br>
-      I evaluate policies for our room inspection robot, simulate single-arm litter pickup and disposal in MuJoCo, and deploy vision algorithms on hotel service robots using ROS 2.
+      <p>我为酒店<strong>迎宾机器人</strong>开发并部署了 ROS 2 视觉模块，用于估计访客年龄、识别儿童、分析面部表情和着装。机器人结合距离、朝向和停留时间，判断访客是否在等候服务。我还在 Isaac Lab 中训练迎宾舞蹈的控制策略，在 MuJoCo 中测试宇树 G1 转身换步时的平衡。</p>
+      <p>在<strong>查房机器人</strong>项目中，我负责物品检测与归位判断，以及垃圾识别与定位。例如，我根据花洒手柄与支架卡口的相对位置和角度判断花洒是否放好。为筛选单臂拾取策略，我独立搭建了覆盖 50 项操作任务的 RoboTwin 2.0 评测环境，按 19 个 VLA/WAM 模型各自支持的任务比较成功率和 GPU 需求。随后，我在 MuJoCo 中对比了 π0.5 和 GR00T 控制机械臂抓取、移动和投放垃圾的表现。</p>
+      <p>For our <strong>hotel reception robot</strong>, I developed and deployed ROS 2 vision modules to estimate visitors’ ages, detect children and recognize facial expressions and clothing. The robot uses distance, body orientation and dwell time to tell who is waiting for assistance. I also trained a dance policy in Isaac Lab and tested the Unitree G1’s balance during turns and step changes in MuJoCo.</p>
+      <p>For our <strong>room inspection robot</strong>, I work on detecting items, checking their placement and locating litter. One check uses the angle and position of a shower head’s handle to tell whether it sits correctly in its holder. To select a single-arm pickup policy, I built a RoboTwin 2.0 benchmark covering 50 manipulation tasks and compared success rates and GPU requirements for 19 VLA/WAM models on the tasks each supported. In MuJoCo, I compared how π0.5 and GR00T controlled the arm as it grasped, moved and released litter.</p>
     </td>
   </tr>
   <tr>
