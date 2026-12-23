@@ -359,7 +359,7 @@ To shortlist policies for single-arm litter pickup, I compared **19 VLA/WAM mode
       <strong>2023.05 – 2024.03</strong>　香港油尖旺区 / Yau Tsim Mong District, Hong Kong<br>
       <a href="https://chengshu228.github.io/#experience/job/polyu"><strong>香港理工大学</strong> · The Hong Kong Polytechnic University</a><br>
       助理研究员 · 自然语言处理<br>
-      Research Assistant · Natural language processing
+      Research Associate · Natural language processing
     </td>
     <td align="right" valign="top">
       <code>任职</code><br>
