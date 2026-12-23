@@ -535,7 +535,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 
 #### 香港科技大学 · The Hong Kong University of Science and Technology
 
-**2024.09 – 2025.12**　·　`博士后` / Postdoc　·　`子课题负责人` / Subproject lead　·　项目类别 / Category　RTH项目 / RTH project
+**2024.09 – 2025.12**　·　`博士后` / Postdoc　·　`子课题负责人` / Subproject lead　·　RTH项目 / RTH project
 
 **AI for Science 与多模态融合的智能泄漏检测**<br>
 *AI for Science and multimodal learning for leak detection*
