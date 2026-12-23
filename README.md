@@ -634,7 +634,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 - [**Forecasting discharge at Longzici Spring**](https://chengshu228.github.io/index.html#papers/study/thesis/spring)　I used **32 years of rainfall and discharge records** at Longzici Spring to test how much history was needed to forecast the next month’s discharge. The previous month’s discharge alone gave a good forecast. On normalized data, root mean squared error was **0.0318 for the MLP, 0.0329 for the LSTM and 0.1991 for support vector regression**.
 - **Dissertation and source**　My dissertation is dated **December 2021**. I received my PhD in 2022 and released the **LaTeX source in June 2023**, including the methods, experimental analyses and figures.
 
-[论文详情与引用 / Dissertation and citation](https://chengshu228.github.io/index.html#papers/study/thesis)　·　[博士论文 LaTeX 源码 / Dissertation LaTeX source](https://github.com/chengshu228/phd-thesis)　·　[龙子祠泉论文 / Longzici Spring paper](https://chengshu228.github.io/papers/karst/)　·　[泉流量预测代码 / Forecasting code](https://github.com/chengshu228/Spring_LSTM)
+[论文详情与引用 / Dissertation and citation](https://chengshu228.github.io/index.html#papers/study/thesis)　·　[博士论文 LaTeX 源码 / Dissertation LaTeX source](https://github.com/chengshu228/phd-thesis)　·　[泉流量预测代码 / Forecasting code](https://github.com/chengshu228/Spring_LSTM)
 
 **断层反演与地震序列建模**<br>
 *Fault inversion and earthquake sequence modeling*
@@ -1063,7 +1063,7 @@ The citation follows the December 2021 title page. The degree was awarded in 202
 - [**太阳活动 · Solar activity**](https://github.com/chengshu228/Sunspot_ANN) · [论文详情 · Paper details](https://chengshu228.github.io/papers/sun/)<br>
   分析 300 多年的太阳黑子观测数据，按 13 个纬度带重建蝴蝶图。<br>
   I used over 300 years of sunspot observations to reconstruct the solar butterfly diagram across 13 latitude bands.
-- [**泉流量预测 · Spring discharge forecasting**](https://github.com/chengshu228/Spring_LSTM) · [博士论文研究案例 · Dissertation case study](https://chengshu228.github.io/index.html#papers/study/thesis/spring) · [论文与引用 · Paper and citation](https://chengshu228.github.io/papers/karst/)<br>
+- [**泉流量预测 · Spring discharge forecasting**](https://github.com/chengshu228/Spring_LSTM) · [博士论文研究案例 · Dissertation case study](https://chengshu228.github.io/index.html#papers/study/thesis/spring)<br>
   国科大博士论文中的龙子祠泉流量预测案例，研究代码于 2022 年 7 月归档。<br>
   I archived the code for the Longzici Spring case study from my UCAS dissertation in July 2022.
 - [**断层反演 · Fault inversion**](https://github.com/chengshu228/Fault_Inverse_CNN) · [博士研究 · Doctoral research](https://chengshu228.github.io/index.html#papers/at/fault)<br>
