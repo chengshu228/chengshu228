@@ -605,7 +605,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 - **Visual features and transfer learning**　I developed an automated system for analyzing whole-slide images (WSIs). I preprocessed the images, extracted visual features, trained a classifier using transfer learning and evaluated its performance.
 - **Patch-level grading**　To preserve regional differences within each slide, I graded **more than 50,000 pathology image patches** by neutrophil density. The model achieved **96% accuracy** on the three-class patch task. The evaluation covered individual patches only. It did not measure diagnostic accuracy for whole slides or patients.
 
-[研究详情 / Research details](https://chengshu228.github.io/projects/wsi/)　·　[图像块分级示例 / Patch grading example](https://chengshu228.github.io/articles/wsi-map/)
+[研究详情 / Research details](https://chengshu228.github.io/projects/wsi/)
 
 **2022.07**　·　`模型开发` / Model development
 
