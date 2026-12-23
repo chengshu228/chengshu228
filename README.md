@@ -50,6 +50,7 @@
 
 ## 技术文章
 
+- [机器人英文论文精读｜三遍阅读、费曼讲解与学术英语](https://chengshu228.github.io/articles/robotics-paper-reading/)
 - [具身智能数据采集｜路线、方法与规模化思考](https://chengshu228.github.io/articles/embodied-data/)
 - [83.3% 的成功率一定比 70% 好吗？](https://chengshu228.github.io/articles/robotwin-coverage/)
 - [如何判断物品分割结果中的高权重区域？](https://chengshu228.github.io/articles/object-segmentation/)
