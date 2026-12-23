@@ -57,6 +57,8 @@ A leak detector pretrained on hydraulic simulations and fine-tuned with a small 
 
 [All articles](https://chengshu228.github.io/en/articles/)
 
+[Frontier Science Research](https://chengshu228.github.io/en/articles/#articles/field/frontier-science)
+
 ## Background
 
 I earned my PhD at the University of Chinese Academy of Sciences. My 8+ years in machine learning include doctoral research, postdoctoral work at Fudan University and HKUST, and a Research Associate role at The Hong Kong Polytechnic University.
