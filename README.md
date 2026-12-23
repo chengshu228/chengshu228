@@ -782,7 +782,6 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
       <em>中国发明专利申请号 / Chinese patent application No. 202610610104.7</em><br>
       用仿真样本训练检测模型，再以楼宇实测数据校准。国家知识产权局于 2026 年 5 月 6 日受理了香港科技大学的这项发明专利申请。<br>
       The system trains a detector on simulated leaks and calibrates it with building measurements. On May 6, 2026, the China National Intellectual Property Administration accepted the Hong Kong University of Science and Technology’s application for filing.<br>
-      <a href="https://patents.google.com/?q=202610610104.7">按申请号检索 / Search by application number</a> · <a href="https://patents.google.com/?q=%22%E7%94%A8%E4%BA%8E%E6%A3%80%E6%B5%8B%E4%BD%8F%E5%AE%85%E6%A5%BC%E4%BE%9B%E6%B0%B4%E7%AE%A1%E7%BD%91%E6%B3%84%E6%BC%8F%E7%9A%84%E7%B3%BB%E7%BB%9F%E5%8F%8A%E6%96%B9%E6%B3%95%22">按中文题名检索 / Search by Chinese title</a>
       <details><summary>研究方法与结果 · Methods and findings</summary>
         <p>用物理仿真生成带标签的运行与泄漏样本，训练基础网络。部署到目标建筑前，再利用现场观测校准网络参数，随后对运行数据进行异常识别。</p>
         <p>这项发明专利申请（申请号 202610610104.7）已获受理，涵盖住宅楼供水管网泄漏检测系统及其使用方法。</p>
