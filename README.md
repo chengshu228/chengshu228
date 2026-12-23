@@ -891,7 +891,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
       DOI <a href="https://doi.org/10.7523/j.ucas.2023.068"><code>10.7523/j.ucas.2023.068</code></a><br>
       从 1932–2021 年南加州地震目录提取 11 项指标。回溯检验中，使用 24 个月输入的模型 2 在震级 ≥ 6 的测试任务中取得 0.62 的 R 评分。<br>
       We derived 11 indicators from the 1932–2021 Southern California catalogue. In retrospective testing, model 2 used 24 months of history and scored R = 0.62 for events of magnitude 6 or greater.<br>
-      <a href="https://scholar.google.com/scholar?q=%22%E5%9F%BA%E4%BA%8ELSTM%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%E7%9A%84%E5%8D%97%E5%8A%A0%E5%B7%9E%E4%B8%AD%E6%9C%9F%E5%9C%B0%E9%9C%87%E9%A2%84%E6%B5%8B%22">Google Scholar</a> · <a href="https://xueshu.baidu.com/s?wd=%E5%9F%BA%E4%BA%8E%20LSTM%20%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%E7%9A%84%E5%8D%97%E5%8A%A0%E5%B7%9E%E4%B8%AD%E6%9C%9F%E5%9C%B0%E9%9C%87%E9%A2%84%E6%B5%8B">百度学术检索 / Baidu Scholar</a>
+      <a href="https://scholar.google.com/scholar?q=%22%E5%9F%BA%E4%BA%8ELSTM%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%E7%9A%84%E5%8D%97%E5%8A%A0%E5%B7%9E%E4%B8%AD%E6%9C%9F%E5%9C%B0%E9%9C%87%E9%A2%84%E6%B5%8B%22">Google Scholar</a>
       <details><summary>研究方法与结果 · Methods and findings</summary>
         <p>从历史目录构建 11 项地震活动指标，以随后一年的最大震级为目标。设置 3 种模型配置，对照 12 个月与 24 个月的输入窗口，并在扩大研究区后复测。</p>
         <p>在 2002 年 3 月至 2021 年 9 月的回溯测试中，模型 2 对 6 级及以上地震的 R 评分为 0.62。研究还分析了 2010 年 4 月的 7.2 级地震个例。该分数对应特定模型与历史区间，不能据此确认实时预报能力。</p>
@@ -920,7 +920,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
       DOI <a href="https://doi.org/10.7523/j.ucas.2021.0068"><code>10.7523/j.ucas.2021.0068</code></a><br>
       结合 LSTM 和一维卷积，按 13 个纬度带重建太阳黑子蝴蝶图。论文对第 25 太阳周年均黑子数的峰值预测为 163.4。<br>
       We reconstructed the sunspot butterfly diagram across 13 latitude bands with LSTMs and 1D convolutions. The paper forecast a peak annual mean sunspot number of 163.4 for cycle 25.<br>
-      <a href="https://scholar.google.com/scholar?q=%22%E5%9F%BA%E4%BA%8E%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%E9%A2%84%E6%B5%8B%E5%A4%AA%E9%98%B3%E9%BB%91%E5%AD%90%E5%8F%98%E5%8C%96%22">Google Scholar</a> · <a href="https://xueshu.baidu.com/s?wd=%E5%9F%BA%E4%BA%8E%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%E9%A2%84%E6%B5%8B%E5%A4%AA%E9%98%B3%E9%BB%91%E5%AD%90%E5%8F%98%E5%8C%96">百度学术检索 / Baidu Scholar</a>
+      <a href="https://scholar.google.com/scholar?q=%22%E5%9F%BA%E4%BA%8E%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%E9%A2%84%E6%B5%8B%E5%A4%AA%E9%98%B3%E9%BB%91%E5%AD%90%E5%8F%98%E5%8C%96%22">Google Scholar</a>
       <details><summary>研究方法与结果 · Methods and findings</summary>
         <p>用 LSTM 和一维卷积网络分析不同时间分辨率的记录。数量序列用于估计周期峰值，面积记录按 13 个纬度带分别建模，再沿纬度排列各带的月度结果。</p>
         <p>重建了黑子面积随时间与纬度变化的蝴蝶图。论文对第 25 太阳周给出的年均黑子数峰值预测为 163.4（2025 年），月均峰值预测为 245.9（2024 年 10 月）。两项均为论文发表时的预测值，年均和月均采用不同的时间尺度。</p>
@@ -949,7 +949,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
       DOI <a href="https://doi.org/10.6038/cjg2022P0086"><code>10.6038/cjg2022P0086</code></a><br>
       以 16 项地震活动指标估计 9 个子区下一年的最大震级。在 8∶2 时间划分下，2010–2019 年震级 ≥ 6 的回溯检验 R 评分为 0.407。<br>
       We used 16 indicators to estimate the next year’s maximum magnitude in nine subregions. With an 80/20 time split, the 2010–2019 retrospective R score was 0.407 for magnitudes of 6 or greater.<br>
-      <a href="https://people.ucas.edu.cn/~0002017">作者成果目录 / Author bibliography</a> · <a href="https://scholar.google.com/scholar?q=%22%E9%95%BF%E7%9F%AD%E6%97%B6%E8%AE%B0%E5%BF%86%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%E5%9C%A8%E4%B8%AD%E6%9C%9F%E5%9C%B0%E9%9C%87%E9%A2%84%E6%8A%A5%E4%B8%AD%E7%9A%84%E6%8E%A2%E7%B4%A2%E2%80%94%E2%80%94%E4%BB%A5%E5%B7%9D%E6%BB%87%E5%9C%B0%E5%8C%BA%E4%B8%BA%E4%BE%8B%22">Google Scholar</a> · <a href="https://xueshu.baidu.com/s?wd=%E9%95%BF%E7%9F%AD%E6%97%B6%E8%AE%B0%E5%BF%86%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%E5%9C%A8%E4%B8%AD%E6%9C%9F%E5%9C%B0%E9%9C%87%E9%A2%84%E6%8A%A5%E4%B8%AD%E7%9A%84%E6%8E%A2%E7%B4%A2%E2%80%94%E2%80%94%E4%BB%A5%E5%B7%9D%E6%BB%87%E5%9C%B0%E5%8C%BA%E4%B8%BA%E4%BE%8B">百度学术检索 / Baidu Scholar</a>
+      <a href="https://people.ucas.edu.cn/~0002017">作者成果目录 / Author bibliography</a> · <a href="https://scholar.google.com/scholar?q=%22%E9%95%BF%E7%9F%AD%E6%97%B6%E8%AE%B0%E5%BF%86%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%E5%9C%A8%E4%B8%AD%E6%9C%9F%E5%9C%B0%E9%9C%87%E9%A2%84%E6%8A%A5%E4%B8%AD%E7%9A%84%E6%8E%A2%E7%B4%A2%E2%80%94%E2%80%94%E4%BB%A5%E5%B7%9D%E6%BB%87%E5%9C%B0%E5%8C%BA%E4%B8%BA%E4%BE%8B%22">Google Scholar</a>
       <details><summary>研究方法与结果 · Methods and findings</summary>
         <p>用滑动时空窗口计算 16 项指标，估计 9 个子区域随后一年的最大震级。按时间顺序分别采用 7∶3 和 8∶2 的训练集与测试集划分，记录不同震级阈值下的表现。</p>
         <p>采用 80% 训练、20% 测试的划分时，2010 至 2019 年 6 级及以上地震回溯检验的 R 评分为 0.407。该评分对应特定时间段、阈值及样本划分。</p>
@@ -978,7 +978,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
       DOI <a href="https://doi.org/10.7523/j.ucas.2021.0063"><code>10.7523/j.ucas.2021.0063</code></a><br>
       改变研究区和大震样本权重，检验汶川地震回溯结果。按时间以 7∶3 划分数据时，完整测试集中 70.2% 的震级估计误差在 ±0.5 级以内。<br>
       We varied the study area and weights for large earthquakes to test the Wenchuan case. With a chronological 70/30 split, 70.2% of all test estimates fell within ±0.5 magnitude units.<br>
-      <a href="https://scholar.google.com/scholar?q=%22%E8%BF%90%E7%94%A8LSTM%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%E5%AF%B9%E5%B7%9D%E6%BB%87%E5%9C%B0%E5%8C%BA%E7%9A%84%E5%9C%B0%E9%9C%87%E4%B8%AD%E6%9C%9F%E9%A2%84%E6%8A%A5%E2%80%94%E2%80%94%E5%9B%9E%E6%BA%AF%E6%80%A7%E9%A2%84%E6%B5%8B2008%E5%B9%B4%E6%B1%B6%E5%B7%9DMS8.0%E5%9C%B0%E9%9C%87%E7%9A%84%E6%8E%A2%E7%B4%A2%22">Google Scholar</a> · <a href="https://xueshu.baidu.com/s?wd=%E8%BF%90%E7%94%A8%20LSTM%20%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%E5%AF%B9%E5%B7%9D%E6%BB%87%E5%9C%B0%E5%8C%BA%E7%9A%84%E5%9C%B0%E9%9C%87%E4%B8%AD%E6%9C%9F%E9%A2%84%E6%8A%A5%E2%80%94%E2%80%94%E5%9B%9E%E6%BA%AF%E6%80%A7%E9%A2%84%E6%B5%8B%202008%20%E5%B9%B4%E6%B1%B6%E5%B7%9D%20Ms%208.0%20%E5%9C%B0%E9%9C%87%E7%9A%84%E6%8E%A2%E7%B4%A2">百度学术检索 / Baidu Scholar</a>
+      <a href="https://scholar.google.com/scholar?q=%22%E8%BF%90%E7%94%A8LSTM%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%E5%AF%B9%E5%B7%9D%E6%BB%87%E5%9C%B0%E5%8C%BA%E7%9A%84%E5%9C%B0%E9%9C%87%E4%B8%AD%E6%9C%9F%E9%A2%84%E6%8A%A5%E2%80%94%E2%80%94%E5%9B%9E%E6%BA%AF%E6%80%A7%E9%A2%84%E6%B5%8B2008%E5%B9%B4%E6%B1%B6%E5%B7%9DMS8.0%E5%9C%B0%E9%9C%87%E7%9A%84%E6%8E%A2%E7%B4%A2%22">Google Scholar</a>
       <details><summary>研究方法与结果 · Methods and findings</summary>
         <p>把 1970 至 2019 年地震目录转成包含 16 项指标的时空序列，训练 LSTM 估计随后一年的最大震级。通过扩大区域、改变损失函数中大震样本的权重进行对照。</p>
         <p>按时间顺序用前 70% 的数据训练，后 30% 测试。测试集中，70.2% 的样本震级误差在 ±0.5 级以内，18.7% 的样本高估超过 0.5 级，11.1% 的样本低估超过 0.5 级。三项比例描述整个测试集，不能解释为 2008 年汶川地震的发生概率。</p>
