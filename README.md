@@ -262,7 +262,7 @@ To shortlist policies for single-arm litter pickup, I compared **19 VLA/WAM mode
 | **多模态感知与理解**<br>Multimodal perception &amp; understanding | `Qwen3-VL` `SAM 2.1` `Sensor Fusion` |
 | **机器人视觉感知**<br>Robot vision | `OpenCV` `OpenCV DNN` `Object Detection` `YOLO` `Instance Segmentation` `Pose Estimation` `Camera Calibration` |
 | **物理仿真与迁移学习**<br>Physics simulation &amp; transfer learning | `Isaac Lab` `Isaac Sim` `MuJoCo` `Sim-to-Real` `Transfer Learning` `Domain Randomization` |
-| **机器人系统与部署**<br>Robotic systems &amp; deployment | `ROS 2` `ONNX` `ONNX Runtime` `Linux` `SSH` `Git` `CMake` `colcon` `Docker` |
+| **机器人系统与部署**<br>Robotic systems &amp; deployment | `ROS 2` `ONNX` `ONNX Runtime` `CUDA` `TensorRT` `Orin` `Jetson` `Linux` `SSH` `Git` `CMake` `colcon` `Docker` |
 
 </details>
 
