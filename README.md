@@ -196,8 +196,6 @@ During integration, I compared the same observation across the **vision test ben
 > `Shower head placement` `Toiletry counts` `Geometric checks` `ROS 2 service` `Offline replay`<br>
 > I built a ROS 2 service to check shower head placement and correctly classified **16/16 validation and 15/15 test cases** in offline replay using **manual annotations**.
 
-[花洒归位规则 · Placement checks](https://chengshu228.github.io/articles/shower-geometry/)
-
 <details>
 <summary>样本与验证范围 · Samples and evaluation scope</summary>
 
@@ -206,14 +204,14 @@ During integration, I compared the same observation across the **vision test ben
 
 我负责识别客房物品，检查花洒是否归位，并按房型核对洗护用品的数量和摆放位置。
 
-判断[花洒是否归位](https://chengshu228.github.io/articles/shower-geometry/)时，我检查手柄与支架的夹角、交点位置和交点到手柄的距离。我把几何规则封装为 ROS 2 服务，用 **31 个手工标注的支架样本**做了离线验证。缺少有效标注时，服务返回“未知”。
+判断花洒是否归位时，我检查手柄与支架的夹角、交点位置和交点到手柄的距离。我把几何规则封装为 ROS 2 服务，用 **31 个手工标注的支架样本**做了离线验证。缺少有效标注时，服务返回“未知”。
 
 我还核查了 **252 张图片中的 630 个洗护用品标注框**。按原始场景划分数据后，花洒归位规则在验证集上判对 **16/16**，在测试集上判对 **15/15**。这项结果仅适用于人工标注下的几何规则，从原始图像到归位判断的端到端准确率尚未验证。
 
 **Zhonglu** · *Development · Oct 2026 – Present*<br>
 **Algorithm Engineer · Object recognition and placement checks**
 
-I check whether shower heads are back in their holders and whether toiletries are present and correctly placed. I tested the [shower head placement rules](https://chengshu228.github.io/articles/shower-geometry/) offline on 31 manually annotated holder samples. The ROS 2 service returns “unknown” if required points are missing. I audited **630 bounding boxes for toiletries across 252 images**. With manually annotated geometry, the service classified **16/16 validation samples** and **15/15 test samples** correctly. This test covered the geometric rule alone. End-to-end performance on raw images remains unmeasured.
+I check whether shower heads are back in their holders and whether toiletries are present and correctly placed. I tested the shower head placement rules offline on 31 manually annotated holder samples. The ROS 2 service returns “unknown” if required points are missing. I audited **630 bounding boxes for toiletries across 252 images**. With manually annotated geometry, the service classified **16/16 validation samples** and **15/15 test samples** correctly. This test covered the geometric rule alone. End-to-end performance on raw images remains unmeasured.
 
 </details>
 
@@ -222,7 +220,6 @@ I check whether shower heads are back in their holders and whether toiletries ar
 - [如何用 RoboTwin 为单臂垃圾拾取筛选策略？](https://chengshu228.github.io/articles/robotwin/)　Shortlisting policies for single-arm pickup
 - [用 GPU 服务器远程控制宇树 G1 挥手](https://chengshu228.github.io/articles/g1-wave/)　Remote control of the G1 on hardware
 - [迎宾机器人如何避免反复问好？](https://chengshu228.github.io/articles/greeting-agent/)　Avoiding repeated greetings
-- [花洒挂好了吗？用两条线段判断是否归位](https://chengshu228.github.io/articles/shower-geometry/)　Checking placement with two line segments
 
 <details>
 <summary>RoboTwin 评测方法与样本范围 · Benchmark design and coverage</summary>
