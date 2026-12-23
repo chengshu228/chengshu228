@@ -300,12 +300,12 @@ To shortlist policies for single-arm litter pickup, I compared **19 VLA/WAM mode
     <td valign="top" width="76%">
       <strong>2025.12 – 2026.08</strong>　香港沙田区 / Sha Tin District, Hong Kong<br>
       <a href="https://chengshu228.github.io/#experience/job/hyele"><strong>HYELE Limited</strong></a><br>
-      数据科学家（兼职）<br>
-      Data Scientist (part-time)
+      数据科学家<br>
+      Data Scientist
     </td>
     <td align="right" valign="top">
-      <code>兼职</code><br>
-      <code>Part-time</code>
+      <code>外部顾问（兼职）</code><br>
+      <code>Part-time external consultant</code>
     </td>
   </tr>
   <tr>
