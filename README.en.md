@@ -50,6 +50,7 @@ A leak detector pretrained on hydraulic simulations and fine-tuned with a small 
 
 ## Selected writing
 
+- [An Embodied AI Roadmap for ACT, VLA, WAM and Robot Evaluation](https://chengshu228.github.io/en/articles/embodied-ai-roadmap/)
 - [How to read robotics papers in English: Three passes and the Feynman technique](https://chengshu228.github.io/en/articles/robotics-paper-reading/)
 - [Collecting data for embodied AI at scale](https://chengshu228.github.io/en/articles/embodied-data/)
 - [Comparing policies with unequal task coverage](https://chengshu228.github.io/en/articles/robotwin-coverage/)
