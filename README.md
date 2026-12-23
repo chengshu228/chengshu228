@@ -712,8 +712,8 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
         <p>China granted an invention patent for the system and method for detecting leaks in residential water supply networks (application No. 202610610104.7).</p>
       </details>
       <details><summary>引用格式 · Cite this patent</summary>
-        <p>Louati, M., Choura, O., Cheng, S., &amp; Li, S. (2026). <em>System and method for detecting leaks in the water supply network of a residential building</em> (Granted Chinese invention patent, application No. 202610610104.7). The Hong Kong University of Science and Technology.</p>
-        <details><summary>BibTeX</summary><pre>@misc{Louati2026Residential,&#10;  author = {Louati, Moez and Choura, Oussama and Cheng, Shu and Li, Sen},&#10;  title = {{System and method for detecting leaks in the water supply network of a residential building}},&#10;  year = {2026},&#10;  howpublished = {Granted Chinese invention patent, application No. 202610610104.7},&#10;  note = {Filed May 6, 2026 by The Hong Kong University of Science and Technology}&#10;}</pre></details>
+        <p>Louati, M., Choura, O., <strong>Cheng, S.</strong>, &amp; Li, S. (2026). <em>System and method for detecting leaks in the water supply network of a residential building</em> (Granted Chinese invention patent, application No. 202610610104.7). The Hong Kong University of Science and Technology.</p>
+        <details><summary>BibTeX</summary><pre>@misc{Louati2026Residential,&#10;  author = {Louati, Moez and Choura, Oussama and <strong>Cheng, Shu</strong> and Li, Sen},&#10;  title = {{System and method for detecting leaks in the water supply network of a residential building}},&#10;  year = {2026},&#10;  howpublished = {Granted Chinese invention patent, application No. 202610610104.7},&#10;  note = {Filed May 6, 2026 by The Hong Kong University of Science and Technology}&#10;}</pre></details>
         <a href="https://chengshu228.github.io/papers/patent/">复制 APA、BibTeX 或申请号 · Copy APA, BibTeX or application number</a>
       </details>
     </td>
@@ -734,7 +734,8 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
       We reviewed 179 studies, including 138 identified through database searches and 41 through citation tracking. We examined how limited field data, noise and other sources of uncertainty affect leak detection.<br>
       <a href="https://github.com/chengshu228/Challenges-in-Leak-Detection">8 张文献附表 / 8 supplementary tables</a> · <a href="https://scholar.google.com/scholar?q=%22AI-Based%20Leak%20Detection%20in%20Water%20Distribution%20Systems%3A%20A%20Review%20of%20Challenges%20and%20Future%20Directions%22">Google Scholar</a> · <a href="https://search.crossref.org/search/works?q=10.1061%2FJPSEA2%2FPSENG-2298">Crossref</a>
       <details><summary>引用格式 · Cite this paper</summary>
-        <p>Cheng, S., &amp; Louati, M. (in press). AI-based leak detection in water distribution systems: A review of challenges and future directions. <em>Journal of Pipeline Systems Engineering and Practice</em>. https://doi.org/10.1061/JPSEA2/PSENG-2298</p>
+        <p><strong>Cheng, S.</strong>, &amp; Louati, M. (in press). AI-based leak detection in water distribution systems: A review of challenges and future directions. <em>Journal of Pipeline Systems Engineering and Practice</em>. https://doi.org/10.1061/JPSEA2/PSENG-2298</p>
+        <details><summary>BibTeX</summary><pre>@article{ChengLouatiLeakDetection,&#10;  author = {<strong>Cheng, Shu</strong> and Louati, Moez},&#10;  title = {{AI}-Based Leak Detection in Water Distribution Systems: A Review of Challenges and Future Directions},&#10;  journal = {Journal of Pipeline Systems Engineering and Practice},&#10;  year = {in press},&#10;  doi = {10.1061/JPSEA2/PSENG-2298}&#10;}</pre></details>
         <a href="https://chengshu228.github.io/papers/review/">复制 APA、BibTeX 或 DOI · Copy APA, BibTeX or DOI</a>
       </details>
     </td>
@@ -761,8 +762,8 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
         <p>Field F1 exceeded 0.90 with the valve open and with it closed in the high-rise building tested. The experiment showed that limited local labels could adapt the simulation-trained model at this site. Other networks require independent validation.</p>
       </details>
       <details><summary>引用格式 · Cite this paper</summary>
-        <p>Cheng, S., Choura, O., &amp; Louati, M. (2026). <em>A transfer learning-based leak detection solution for field application in high-rise building water networks</em> [Manuscript submitted for publication].</p>
-        <details><summary>BibTeX</summary><pre>@unpublished{Cheng2026Transfer,&#10;  author = {Cheng, Shu and Choura, Oussama and Louati, Moez},&#10;  title = {{A Transfer Learning-Based Leak Detection Solution for Field Application in High-Rise Building Water Networks}},&#10;  year = {2026},&#10;  note = {Manuscript submitted for publication, under review}&#10;}</pre></details>
+        <p><strong>Cheng, S.</strong>, Choura, O., &amp; Louati, M. (2026). <em>A transfer learning-based leak detection solution for field application in high-rise building water networks</em> [Manuscript submitted for publication].</p>
+        <details><summary>BibTeX</summary><pre>@unpublished{Cheng2026Transfer,&#10;  author = {<strong>Cheng, Shu</strong> and Choura, Oussama and Louati, Moez},&#10;  title = {{A Transfer Learning-Based Leak Detection Solution for Field Application in High-Rise Building Water Networks}},&#10;  year = {2026},&#10;  note = {Manuscript submitted for publication, under review}&#10;}</pre></details>
         <a href="https://chengshu228.github.io/papers/transfer/">复制 APA 或 BibTeX · Copy APA or BibTeX</a>
       </details>
     </td>
@@ -789,8 +790,8 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
         <p>With the valve closed, pressure alone yielded 97.53% classification accuracy and an F1 score of 0.9851. With both pressure and flow signals, the F1 score was 0.9924.</p>
       </details>
       <details><summary>引用格式 · Cite this paper</summary>
-        <p>Cheng, S., Choura, O., &amp; Louati, M. (2026). <em>Beyond multimodal fusion: The cost-effectiveness of single signals for leak detection in high-rise buildings</em> [Manuscript submitted for publication].</p>
-        <details><summary>BibTeX</summary><pre>@unpublished{Cheng2026Signals,&#10;  author = {Cheng, Shu and Choura, Oussama and Louati, Moez},&#10;  title = {{Beyond Multimodal Fusion: The Cost-Effectiveness of Single Signals for Leak Detection in High-Rise Buildings}},&#10;  year = {2026},&#10;  note = {Manuscript submitted for publication, under review}&#10;}</pre></details>
+        <p><strong>Cheng, S.</strong>, Choura, O., &amp; Louati, M. (2026). <em>Beyond multimodal fusion: The cost-effectiveness of single signals for leak detection in high-rise buildings</em> [Manuscript submitted for publication].</p>
+        <details><summary>BibTeX</summary><pre>@unpublished{Cheng2026Signals,&#10;  author = {<strong>Cheng, Shu</strong> and Choura, Oussama and Louati, Moez},&#10;  title = {{Beyond Multimodal Fusion: The Cost-Effectiveness of Single Signals for Leak Detection in High-Rise Buildings}},&#10;  year = {2026},&#10;  note = {Manuscript submitted for publication, under review}&#10;}</pre></details>
         <a href="https://chengshu228.github.io/papers/fusion/">复制 APA 或 BibTeX · Copy APA or BibTeX</a>
       </details>
     </td>
@@ -818,8 +819,8 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
         <p>The first three CNNs estimated the physical quantities studied, while the fourth located the transition region through threshold classification. The first principal component showed a statistically significant linear correlation with the percolation parameter p, but no significant linear correlation with either order parameter. The preprint and code were released in 2021 and 2022, respectively.</p>
       </details>
       <details><summary>引用格式 · Cite this paper</summary>
-        <p>Cheng, S., He, F., Zhang, H., Zhu, K.-D., &amp; Shi, Y. (2021). <em>Machine learning percolation model</em> [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2101.08928</p>
-        <details><summary>BibTeX</summary><pre>@misc{Cheng2021Percolation,&#10;  author = {Cheng, Shu and He, Fei and Zhang, Huai and Zhu, Ka-Di and Shi, Yaolin},&#10;  title = {{Machine Learning Percolation Model}},&#10;  year = {2021},&#10;  eprint = {2101.08928},&#10;  archivePrefix = {arXiv},&#10;  doi = {10.48550/arXiv.2101.08928},&#10;  url = {https://arxiv.org/abs/2101.08928}&#10;}</pre></details>
+        <p><strong>Cheng, S.</strong>, He, F., Zhang, H., Zhu, K.-D., &amp; Shi, Y. (2021). <em>Machine learning percolation model</em> [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2101.08928</p>
+        <details><summary>BibTeX</summary><pre>@misc{Cheng2021Percolation,&#10;  author = {<strong>Cheng, Shu</strong> and He, Fei and Zhang, Huai and Zhu, Ka-Di and Shi, Yaolin},&#10;  title = {{Machine Learning Percolation Model}},&#10;  year = {2021},&#10;  eprint = {2101.08928},&#10;  archivePrefix = {arXiv},&#10;  doi = {10.48550/arXiv.2101.08928},&#10;  url = {https://arxiv.org/abs/2101.08928}&#10;}</pre></details>
         <a href="https://chengshu228.github.io/papers/percolation/">复制 APA、BibTeX 或 DOI · Copy APA, BibTeX or DOI</a>
       </details>
     </td>
@@ -846,8 +847,8 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
         <p>The paper proposed using 30% of the field measurements from Tower 4 at HKUST for model adaptation and reserving 70% for validation. Field validation was ongoing at publication, and the paper reported no final field accuracy.</p>
       </details>
       <details><summary>引用格式 · Cite this paper</summary>
-        <p>Cheng, S., Choura, O., &amp; Louati, M. (2025). Physics-informed hybrid learning for predictive leak diagnostics in high-rise water systems. In <em>Proceedings of the 1st International Meeting on Transient Flows</em>. IAHR. https://anais.abrhidro.org.br/job.php?Job=18789</p>
-        <details><summary>BibTeX</summary><pre>@inproceedings{Cheng2025Vitoria,&#10;  author = {Cheng, Shu and Choura, Oussama and Louati, Moez},&#10;  title = {{Physics-Informed Hybrid Learning for Predictive Leak Diagnostics in High-Rise Water Systems}},&#10;  booktitle = {Proceedings of the 1st International Meeting on Transient Flows},&#10;  year = {2025},&#10;  address = {Vitória, Brazil},&#10;  url = {https://anais.abrhidro.org.br/job.php?Job=18789}&#10;}</pre></details>
+        <p><strong>Cheng, S.</strong>, Choura, O., &amp; Louati, M. (2025). Physics-informed hybrid learning for predictive leak diagnostics in high-rise water systems. In <em>Proceedings of the 1st International Meeting on Transient Flows</em>. IAHR. https://anais.abrhidro.org.br/job.php?Job=18789</p>
+        <details><summary>BibTeX</summary><pre>@inproceedings{Cheng2025Vitoria,&#10;  author = {<strong>Cheng, Shu</strong> and Choura, Oussama and Louati, Moez},&#10;  title = {{Physics-Informed Hybrid Learning for Predictive Leak Diagnostics in High-Rise Water Systems}},&#10;  booktitle = {Proceedings of the 1st International Meeting on Transient Flows},&#10;  year = {2025},&#10;  address = {Vitória, Brazil},&#10;  url = {https://anais.abrhidro.org.br/job.php?Job=18789}&#10;}</pre></details>
         <a href="https://chengshu228.github.io/papers/iahr-br/">复制 APA 或 BibTeX · Copy APA or BibTeX</a>
       </details>
     </td>
@@ -874,8 +875,8 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
         <p>In the noise-free simulation, all three labels were correct in 95.33% of cases. This figure applies to that simulation setting only.</p>
       </details>
       <details><summary>引用格式 · Cite this paper</summary>
-        <p>Cheng, S., Choura, O., &amp; Louati, M. (2025, June 22–27). <em>Machine learning for building water pipeline leak detection</em> [Poster presentation]. 41st IAHR World Congress, Singapore.</p>
-        <details><summary>BibTeX</summary><pre>@misc{Cheng2025Singapore,&#10;  author = {Cheng, Shu and Choura, Oussama and Louati, Moez},&#10;  title = {{Machine Learning for Building Water Pipeline Leak Detection}},&#10;  howpublished = {Poster presented at the 41st {IAHR} World Congress, Singapore},&#10;  month = {June},&#10;  year = {2025}&#10;}</pre></details>
+        <p><strong>Cheng, S.</strong>, Choura, O., &amp; Louati, M. (2025, June 22–27). <em>Machine learning for building water pipeline leak detection</em> [Poster presentation]. 41st IAHR World Congress, Singapore.</p>
+        <details><summary>BibTeX</summary><pre>@misc{Cheng2025Singapore,&#10;  author = {<strong>Cheng, Shu</strong> and Choura, Oussama and Louati, Moez},&#10;  title = {{Machine Learning for Building Water Pipeline Leak Detection}},&#10;  howpublished = {Poster presented at the 41st {IAHR} World Congress, Singapore},&#10;  month = {June},&#10;  year = {2025}&#10;}</pre></details>
         <a href="https://chengshu228.github.io/papers/iahr-sg/">复制 APA 或 BibTeX · Copy APA or BibTeX</a>
       </details>
     </td>
@@ -903,8 +904,8 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
         <p>For events of magnitude 6 or higher, model 2 achieved a retrospective R score of 0.62 on the March 2002 to September 2021 test period. The study also examined the April 2010 magnitude 7.2 event. These historical results do not establish real-time forecasting skill.</p>
       </details>
       <details><summary>引用格式 · Cite this paper</summary>
-        <p>Wang, Y., Zhang, H., Shi, Y., &amp; Cheng, S. (2025). Medium-term prediction of earthquakes in Southern California using LSTM neural network. <em>Journal of University of Chinese Academy of Sciences, 42</em>(2), 199–208. https://doi.org/10.7523/j.ucas.2023.068</p>
-        <details><summary>BibTeX</summary><pre>@article{Wang2025California,&#10;  author = {Wang, Yixuan and Zhang, Huai and Shi, Yaolin and Cheng, Shu},&#10;  title = {{Medium-term prediction of earthquakes in Southern California using LSTM neural network}},&#10;  journal = {Journal of University of Chinese Academy of Sciences},&#10;  year = {2025},&#10;  volume = {42},&#10;  number = {2},&#10;  pages = {199--208},&#10;  doi = {10.7523/j.ucas.2023.068},&#10;  language = {Chinese}&#10;}</pre></details>
+        <p>Wang, Y., Zhang, H., Shi, Y., &amp; <strong>Cheng, S.</strong> (2025). Medium-term prediction of earthquakes in Southern California using LSTM neural network. <em>Journal of University of Chinese Academy of Sciences, 42</em>(2), 199–208. https://doi.org/10.7523/j.ucas.2023.068</p>
+        <details><summary>BibTeX</summary><pre>@article{Wang2025California,&#10;  author = {Wang, Yixuan and Zhang, Huai and Shi, Yaolin and <strong>Cheng, Shu</strong>},&#10;  title = {{Medium-term prediction of earthquakes in Southern California using LSTM neural network}},&#10;  journal = {Journal of University of Chinese Academy of Sciences},&#10;  year = {2025},&#10;  volume = {42},&#10;  number = {2},&#10;  pages = {199--208},&#10;  doi = {10.7523/j.ucas.2023.068},&#10;  language = {Chinese}&#10;}</pre></details>
         <a href="https://chengshu228.github.io/papers/california/">复制 APA、BibTeX 或 DOI · Copy APA, BibTeX or DOI</a>
       </details>
     </td>
@@ -932,8 +933,8 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
         <p>The model reconstructed a butterfly diagram of sunspot area over time and latitude. For solar cycle 25, the paper forecast an annual mean peak of 163.4 in 2025 and a monthly mean peak of 245.9 in October 2024. Both figures are forecasts made at publication and refer to different averaging periods.</p>
       </details>
       <details><summary>引用格式 · Cite this paper</summary>
-        <p>Cheng, S., Shi, Y., &amp; Zhang, H. (2022). Predicting sunspot variations through neural network. <em>Journal of University of Chinese Academy of Sciences, 39</em>(5), 615–626. https://doi.org/10.7523/j.ucas.2021.0068</p>
-        <details><summary>BibTeX</summary><pre>@article{Cheng2022Sun,&#10;  author = {Cheng, Shu and Shi, Yaolin and Zhang, Huai},&#10;  title = {{Predicting sunspot variations through neural network}},&#10;  journal = {Journal of University of Chinese Academy of Sciences},&#10;  year = {2022},&#10;  volume = {39},&#10;  number = {5},&#10;  pages = {615--626},&#10;  doi = {10.7523/j.ucas.2021.0068},&#10;  language = {Chinese}&#10;}</pre></details>
+        <p><strong>Cheng, S.</strong>, Shi, Y., &amp; Zhang, H. (2022). Predicting sunspot variations through neural network. <em>Journal of University of Chinese Academy of Sciences, 39</em>(5), 615–626. https://doi.org/10.7523/j.ucas.2021.0068</p>
+        <details><summary>BibTeX</summary><pre>@article{Cheng2022Sun,&#10;  author = {<strong>Cheng, Shu</strong> and Shi, Yaolin and Zhang, Huai},&#10;  title = {{Predicting sunspot variations through neural network}},&#10;  journal = {Journal of University of Chinese Academy of Sciences},&#10;  year = {2022},&#10;  volume = {39},&#10;  number = {5},&#10;  pages = {615--626},&#10;  doi = {10.7523/j.ucas.2021.0068},&#10;  language = {Chinese}&#10;}</pre></details>
         <a href="https://chengshu228.github.io/papers/sun/">复制 APA、BibTeX 或 DOI · Copy APA, BibTeX or DOI</a>
       </details>
     </td>
@@ -961,8 +962,8 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
         <p>With an 80/20 training and test split, the retrospective R score was 0.407 for magnitude 6 or larger earthquakes during 2010–2019. This score is specific to that period, threshold and split.</p>
       </details>
       <details><summary>引用格式 · Cite this paper</summary>
-        <p>Li, L., Shi, Y., &amp; Cheng, S. (2022). Exploration of long short-term memory neural network in intermediate earthquake forecast: A case study in Sichuan-Yunnan region. <em>Chinese Journal of Geophysics, 65</em>(1), 12–25. https://doi.org/10.6038/cjg2022P0086</p>
-        <details><summary>BibTeX</summary><pre>@article{Li2022Sichuan,&#10;  author = {Li, Linfang and Shi, Yaolin and Cheng, Shu},&#10;  title = {{Exploration of long short-term memory neural network in intermediate earthquake forecast: A case study in Sichuan-Yunnan region}},&#10;  journal = {Chinese Journal of Geophysics},&#10;  year = {2022},&#10;  volume = {65},&#10;  number = {1},&#10;  pages = {12--25},&#10;  doi = {10.6038/cjg2022P0086},&#10;  language = {Chinese}&#10;}</pre></details>
+        <p>Li, L., Shi, Y., &amp; <strong>Cheng, S.</strong> (2022). Exploration of long short-term memory neural network in intermediate earthquake forecast: A case study in Sichuan-Yunnan region. <em>Chinese Journal of Geophysics, 65</em>(1), 12–25. https://doi.org/10.6038/cjg2022P0086</p>
+        <details><summary>BibTeX</summary><pre>@article{Li2022Sichuan,&#10;  author = {Li, Linfang and Shi, Yaolin and <strong>Cheng, Shu</strong>},&#10;  title = {{Exploration of long short-term memory neural network in intermediate earthquake forecast: A case study in Sichuan-Yunnan region}},&#10;  journal = {Chinese Journal of Geophysics},&#10;  year = {2022},&#10;  volume = {65},&#10;  number = {1},&#10;  pages = {12--25},&#10;  doi = {10.6038/cjg2022P0086},&#10;  language = {Chinese}&#10;}</pre></details>
         <a href="https://chengshu228.github.io/papers/sichuan/">复制 APA、BibTeX 或 DOI · Copy APA, BibTeX or DOI</a>
       </details>
     </td>
@@ -990,8 +991,8 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
         <p>The first 70% of the time series was used for training and the remaining 30% for testing. Of the test estimates, 70.2% were within ±0.5 magnitude units of the observed value, 18.7% were more than 0.5 units too high, and 11.1% were more than 0.5 units too low. These proportions describe the full test set and do not give the probability of the 2008 Wenchuan earthquake.</p>
       </details>
       <details><summary>引用格式 · Cite this paper</summary>
-        <p>Shi, Y., Li, L., &amp; Cheng, S. (2022). Application of LSTM neural network for intermediate-term earthquake prediction: Retrospective prediction of 2008 Wenchuan Mₛ8.0 earthquake. <em>Journal of University of Chinese Academy of Sciences, 39</em>(1), 1–12. https://doi.org/10.7523/j.ucas.2021.0063</p>
-        <details><summary>BibTeX</summary><pre>@article{Shi2022Wenchuan,&#10;  author = {Shi, Yaolin and Li, Linfang and Cheng, Shu},&#10;  title = {{Application of LSTM neural network for intermediate-term earthquake prediction: Retrospective prediction of 2008 Wenchuan $M_{S}$8.0 earthquake}},&#10;  journal = {Journal of University of Chinese Academy of Sciences},&#10;  year = {2022},&#10;  volume = {39},&#10;  number = {1},&#10;  pages = {1--12},&#10;  doi = {10.7523/j.ucas.2021.0063},&#10;  language = {Chinese}&#10;}</pre></details>
+        <p>Shi, Y., Li, L., &amp; <strong>Cheng, S.</strong> (2022). Application of LSTM neural network for intermediate-term earthquake prediction: Retrospective prediction of 2008 Wenchuan Mₛ8.0 earthquake. <em>Journal of University of Chinese Academy of Sciences, 39</em>(1), 1–12. https://doi.org/10.7523/j.ucas.2021.0063</p>
+        <details><summary>BibTeX</summary><pre>@article{Shi2022Wenchuan,&#10;  author = {Shi, Yaolin and Li, Linfang and <strong>Cheng, Shu</strong>},&#10;  title = {{Application of LSTM neural network for intermediate-term earthquake prediction: Retrospective prediction of 2008 Wenchuan $M_{S}$8.0 earthquake}},&#10;  journal = {Journal of University of Chinese Academy of Sciences},&#10;  year = {2022},&#10;  volume = {39},&#10;  number = {1},&#10;  pages = {1--12},&#10;  doi = {10.7523/j.ucas.2021.0063},&#10;  language = {Chinese}&#10;}</pre></details>
         <a href="https://chengshu228.github.io/papers/wenchuan/">复制 APA、BibTeX 或 DOI · Copy APA, BibTeX or DOI</a>
       </details>
     </td>
@@ -1019,8 +1020,8 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
         <p>On the normalized scale, RMSE was 0.0318 for the MLP, 0.0329 for the LSTM and 0.1991 for SVR. Both neural networks had lower RMSE than SVR. On this dataset, the MLP’s RMSE was 0.0011 lower than the LSTM’s. Normalized mean absolute error (MAE) was 0.0254 for the MLP and 0.0272 for the LSTM.</p>
       </details>
       <details><summary>引用格式 · Cite this paper</summary>
-        <p>Cheng, S., Qiao, X., Shi, Y., &amp; Wang, D. (2021). Machine learning for predicting discharge fluctuation of a karst spring in North China. <em>Acta Geophysica, 69</em>(1), 257–270. https://doi.org/10.1007/s11600-020-00522-0</p>
-        <details><summary>BibTeX</summary><pre>@article{Cheng2021Karst,&#10;  author = {Cheng, Shu and Qiao, Xiaojuan and Shi, Yaolin and Wang, Dawei},&#10;  title = {{Machine learning for predicting discharge fluctuation of a karst spring in North China}},&#10;  journal = {Acta Geophysica},&#10;  year = {2021},&#10;  volume = {69},&#10;  number = {1},&#10;  pages = {257--270},&#10;  doi = {10.1007/s11600-020-00522-0}&#10;}</pre></details>
+        <p><strong>Cheng, S.</strong>, Qiao, X., Shi, Y., &amp; Wang, D. (2021). Machine learning for predicting discharge fluctuation of a karst spring in North China. <em>Acta Geophysica, 69</em>(1), 257–270. https://doi.org/10.1007/s11600-020-00522-0</p>
+        <details><summary>BibTeX</summary><pre>@article{Cheng2021Karst,&#10;  author = {<strong>Cheng, Shu</strong> and Qiao, Xiaojuan and Shi, Yaolin and Wang, Dawei},&#10;  title = {{Machine learning for predicting discharge fluctuation of a karst spring in North China}},&#10;  journal = {Acta Geophysica},&#10;  year = {2021},&#10;  volume = {69},&#10;  number = {1},&#10;  pages = {257--270},&#10;  doi = {10.1007/s11600-020-00522-0}&#10;}</pre></details>
         <a href="https://chengshu228.github.io/papers/karst/">复制 APA、BibTeX 或 DOI · Copy APA, BibTeX or DOI</a>
       </details>
     </td>
@@ -1051,8 +1052,8 @@ The citation follows the December 2021 title page. The degree was awarded in 202
 [博士论文 LaTeX 源码 · Dissertation source](https://github.com/chengshu228/phd-thesis) · [论文详情 · Dissertation details](https://chengshu228.github.io/index.html#papers/study/thesis) · <a href="https://scholar.google.com/scholar?q=%22%E5%9F%BA%E4%BA%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%9A%84%E6%97%B6%E9%97%B4%E5%BA%8F%E5%88%97%E5%88%86%E6%9E%90%EF%BC%9A%E4%BB%A5%E5%A4%AA%E9%98%B3%E9%BB%91%E5%AD%90%E3%80%81%E6%B3%89%E6%B5%81%E9%87%8F%E5%92%8C%E5%9C%B0%E9%9C%87%E9%A2%84%E6%8A%A5%E4%B8%BA%E4%BE%8B%22">Google Scholar</a> · <a href="https://xueshu.baidu.com/s?wd=%E5%9F%BA%E4%BA%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%9A%84%E6%97%B6%E9%97%B4%E5%BA%8F%E5%88%97%E5%88%86%E6%9E%90%EF%BC%9A%E4%BB%A5%E5%A4%AA%E9%98%B3%E9%BB%91%E5%AD%90%E3%80%81%E6%B3%89%E6%B5%81%E9%87%8F%E5%92%8C%E5%9C%B0%E9%9C%87%E9%A2%84%E6%8A%A5%E4%B8%BA%E4%BE%8B">百度学术检索 / Baidu Scholar</a>
 
 <details><summary>引用格式 · Cite this dissertation</summary>
-        <p>Cheng, S. (2021). <em>Time series analysis based on machine learning: The cases of sunspot, spring discharge and earthquake prediction</em> [Doctoral dissertation, University of Chinese Academy of Sciences]. GitHub. https://github.com/chengshu228/phd-thesis</p>
-        <details><summary>BibTeX</summary><pre>@phdthesis{Cheng2021TimeSeries,&#10;  author = {Cheng, Shu},&#10;  title = {{Time series analysis based on machine learning: The cases of sunspot, spring discharge and earthquake prediction}},&#10;  school = {University of Chinese Academy of Sciences},&#10;  year = {2021},&#10;  month = {December},&#10;  language = {Chinese},&#10;  url = {https://github.com/chengshu228/phd-thesis}&#10;}</pre></details>
+        <p><strong>Cheng, S.</strong> (2021). <em>Time series analysis based on machine learning: The cases of sunspot, spring discharge and earthquake prediction</em> [Doctoral dissertation, University of Chinese Academy of Sciences]. GitHub. https://github.com/chengshu228/phd-thesis</p>
+        <details><summary>BibTeX</summary><pre>@phdthesis{Cheng2021TimeSeries,&#10;  author = {<strong>Cheng, Shu</strong>},&#10;  title = {{Time series analysis based on machine learning: The cases of sunspot, spring discharge and earthquake prediction}},&#10;  school = {University of Chinese Academy of Sciences},&#10;  year = {2021},&#10;  month = {December},&#10;  language = {Chinese},&#10;  url = {https://github.com/chengshu228/phd-thesis}&#10;}</pre></details>
         <a href="https://chengshu228.github.io/index.html#papers/study/thesis">复制 APA 或 BibTeX · Copy APA or BibTeX</a>
       </details>
 
