@@ -318,8 +318,8 @@ To shortlist policies for single-arm litter pickup, I compared **19 VLA/WAM mode
     <td valign="top" width="76%">
       <strong>2024.09 – 2025.12</strong>　香港西贡区 / Sai Kung District, Hong Kong<br>
       <a href="https://chengshu228.github.io/#experience/job/hkust"><strong>香港科技大学</strong> · The Hong Kong University of Science and Technology</a><br>
-      博士后 · 多模态算法<br>
-      Postdoctoral Researcher · Multimodal learning
+      博士后 · 多模态感知与智能诊断<br>
+      Postdoctoral Researcher · Multimodal sensing and intelligent diagnostics
     </td>
     <td align="right" valign="top">
       <code>任职</code><br>
@@ -328,8 +328,12 @@ To shortlist policies for single-arm litter pickup, I compared **19 VLA/WAM mode
   </tr>
   <tr>
     <td colspan="2">
-      主导香港 ITF 智能管网项目的算法研究，协调政府、企业与高校的实验需求。<br>
-      I led algorithm research for an ITF-funded smart water network project and coordinated experiments with government, industry and university partners.
+      <p>
+        <code>1D-CNN</code> <code>LSTM</code> <code>Transformer</code> <code>多传感器融合</code> <code>迁移学习</code> <code>多任务学习</code><br>
+        <code>Sensor fusion</code> <code>Transfer learning</code> <code>Multitask learning</code>
+      </p>
+      <p>作为香港 ITF 智能管网项目的<strong>子课题负责人</strong>，我主导高层住宅供水管网的泄漏检测与定位研究。为解决真实泄漏样本不足的问题，我用水力仿真数据预训练 1D-CNN，再用少量现场标注数据微调。模型在高层住宅现场测试中的泄漏检测 <strong>F1 达到 0.94</strong>。</p>
+      <p>I <strong>led a subproject</strong> on detecting and locating leaks in high-rise residential buildings as part of Hong Kong’s ITF-funded Smart Pipes project. Because labeled examples were scarce, I pretrained a 1D-CNN on hydraulic simulations and fine-tuned it on a small set of labeled field measurements. In field testing, the model achieved <strong>an F1 score of 0.94</strong> for leak detection.</p>
     </td>
   </tr>
   <tr>
