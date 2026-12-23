@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://chengshu228.github.io/">中文主页</a> ·
   <a href="https://chengshu228.github.io/en/">Portfolio</a> ·
-  <a href="https://chengshu228.github.io/en/papers/">Publications</a> ·
+  <a href="https://chengshu228.github.io/en/papers/">Papers</a> ·
   <a href="https://www.linkedin.com/in/shu-cheng-06986b335/">LinkedIn</a> ·
   <a href="mailto:cheng.shu228@mail.com">Email</a>
 </p>
@@ -19,20 +19,20 @@
 
 I build perception and motion control systems for service robots in Shanghai. My work spans robot learning, world models and vision, from comparing manipulation policies in simulation to testing how a robot responds to visitors.
 
-`Isaac Lab`　`MuJoCo`　`RoboTwin 2.0`　`ROS 2`　`PyTorch`　`ONNX`
+`Isaac Lab` `MuJoCo` `RoboTwin 2.0` `ROS 2` `PyTorch` `ONNX`
 
 ## 代表项目 · Selected work
 
 <a href="https://chengshu228.github.io/assets/g1-six.mp4"><img align="right" width="31%" src="https://raw.githubusercontent.com/chengshu228/chengshu228.github.io/main/assets/g1-six-cover.webp" alt="宇树 G1 六段连跳仿真视频 · Watch the G1 dance in MuJoCo"></a>
 
 **[宇树 G1 舞蹈与平衡控制](https://chengshu228.github.io/projects/g1/) · [Humanoid motion control](https://chengshu228.github.io/en/projects/g1/)**  
-一套策略控制 29 个关节，在 MuJoCo 中完成 41.2 秒六段连跳，1,152 次主测试均跟踪至结束。  
-One policy tracked the six-part dance in all 1,152 main simulation trials.  
-[播放仿真视频 · Watch simulation](https://chengshu228.github.io/assets/g1-six.mp4) · [独立真机实验 · Hardware waving test](https://chengshu228.github.io/articles/g1-wave/)
+一套策略控制 29 个关节，在 MuJoCo 中完成 41.2 秒六段连跳。1,152 次主测试均完成全程跟踪。  
+One policy controlled 29 joints through a 41.2-second routine in all 1,152 main simulation trials.  
+[播放仿真视频 · Watch simulation](https://chengshu228.github.io/assets/g1-six.mp4) · [真机挥手 · Hardware test](https://chengshu228.github.io/articles/g1-wave/)
 
 **[单臂垃圾拾取与投放](https://chengshu228.github.io/projects/arm/) · [Robot manipulation](https://chengshu228.github.io/en/projects/arm/)**  
 我独立搭建 RoboTwin 2.0 评测环境，试测了 19 个 VLA/WAM 候选模型，其中 12 个在相同条件下完成全部 50 项任务。随后在 MuJoCo 中对比 π0.5 与 GR00T 的抓取与投放表现。  
-I screened 19 VLA/WAM models, compared 12 on the same 50 tasks and tested π0.5 and GR00T in a dual-camera MuJoCo scene. [评测方法 · Benchmark design](https://chengshu228.github.io/en/articles/robotwin/)
+I screened 19 VLA/WAM models in RoboTwin, compared 12 on the same 50 tasks and tested π0.5 and GR00T in MuJoCo. [评测方法 · Benchmark design](https://chengshu228.github.io/en/articles/robotwin/)
 
 **[迎宾机器人视觉感知](https://chengshu228.github.io/projects/vision/) · [Robot vision](https://chengshu228.github.io/en/projects/vision/)**  
 我用距离、朝向和停留时间判断访客是否在等候，也研究客房物品检测与实例分割，用几何规则判断花洒是否归位。  
@@ -42,9 +42,9 @@ I used orientation and dwell time to identify waiting visitors. My room inspecti
 用水力仿真数据预训练模型，再用少量实测数据微调，高层住宅现场泄漏检测 F1 达到 0.94。  
 A leak detector trained on hydraulic simulations and fine-tuned on field data achieved an F1 of 0.94 in a high-rise building. [综述附表 · Review tables](https://github.com/chengshu228/Challenges-in-Leak-Detection)
 
-[项目与实验记录 · Experiments](https://github.com/chengshu228/chengshu228/blob/main/docs/projects.md) · [全部项目 · All projects](https://chengshu228.github.io/en/projects/)
+[实验记录 · Experiments](https://github.com/chengshu228/chengshu228/blob/main/docs/projects.md) · [全部项目 · Projects](https://chengshu228.github.io/en/projects/)
 
-## 开源研究 · Research repositories
+## 开源研究 · Research code
 
 - **地学时间序列 · Time series**　[地震目录 · Seismicity](https://github.com/chengshu228/Earthquake_LSTM) · [太阳黑子 · Sunspots](https://github.com/chengshu228/Sunspot_ANN) · [泉流量 · Spring discharge](https://github.com/chengshu228/Spring_LSTM)
 - **物理建模 · Physics**　[断层反演 · Fault inversion](https://github.com/chengshu228/Fault_Inverse_CNN) · [渗流相变 · Percolation](https://github.com/chengshu228/Percolation_Model_ML)
