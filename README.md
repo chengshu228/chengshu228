@@ -319,7 +319,7 @@ To shortlist policies for single-arm litter pickup, I compared **19 VLA/WAM mode
       <strong>2024.09 – 2025.12</strong>　香港西贡区 / Sai Kung District, Hong Kong<br>
       <a href="https://chengshu228.github.io/#experience/job/hkust"><strong>香港科技大学</strong> · The Hong Kong University of Science and Technology</a><br>
       博士后 · 多模态感知与智能诊断<br>
-      Postdoctoral Researcher · Multimodal sensing and intelligent diagnostics
+      Postdoc · Multimodal sensing and intelligent diagnostics
     </td>
     <td align="right" valign="top">
       <code>任职</code><br>
@@ -403,7 +403,7 @@ To shortlist policies for single-arm litter pickup, I compared **19 VLA/WAM mode
       <strong>2022.03 – 2023.04</strong>　上海市杨浦区 / Yangpu District, Shanghai<br>
       <a href="https://chengshu228.github.io/#experience/job/fudan"><strong>复旦大学</strong> · Fudan University</a><br>
       博士后 · 计算机视觉、医学影像分析与质谱建模<br>
-      Postdoctoral Researcher · Computer vision, medical imaging and mass spectral modeling
+      Postdoc · Computer vision, medical imaging and mass spectral modeling
     </td>
     <td align="right" valign="top">
       <code>任职</code><br>
@@ -543,12 +543,12 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 **关键词 / Keywords**　`水力仿真 / Hydraulic simulation` `多传感器融合 / Sensor fusion` `Sim-to-Real 迁移 / Sim-to-real transfer` `1D-CNN 检漏 / 1D-CNN leak detection` `多任务漏点定位 / Multitask leak localization`
 
 - **仿真到现场**　在香港创新及科技基金（ITF）资助的智能管网项目中，我主导算法研究，对接政府、高校和企业。我用水力仿真数据预训练一维卷积神经网络（1D-CNN），再用少量现场标注数据微调。高层住宅现场测试中，泄漏检测 **F1 达到 0.94**。
-- **多模态融合**　我用多模态卷积神经网络（MCNN）比较压力、振动和流量信号的不同组合。在另一组关阀实验中，仅用压力信号时，分类准确率为 **97.53%**，F1 为 **0.9851**。加入流量信号后，F1 升至 **0.9924**。我据此权衡 F1 的绝对增量（**+0.0073**）与加装流量传感器的成本。
+- **多模态融合**　我用多模态卷积神经网络（MCNN）比较压力、振动和流量信号的不同组合。在另一组关阀实验中，仅用压力信号时，分类准确率为 **97.53%**，F1 为 **0.9851**。加入流量信号后，F1 升至 **0.9924**。我结合检测效果与部署成本，评估是否需要加装流量传感器。
 - **泄漏定位与物理约束**　在覆盖 **4 层、12 户**的住宅管网仿真中，多任务模型同时预测楼层、住户和泄漏点。无噪声测试中，三项全部判对的样本占 **95.33%**。我还评估了噪声对定位的影响，探索将水力学约束引入神经网络，用于异常检测、故障定位和泄漏量估计。
 - [**管网泄漏检测方法综述**](https://chengshu228.github.io/projects/pipes/#review)　作为第一作者，我系统梳理了 **179 篇同行评议研究**，按泄漏检测、区域定位、漏点精确定位和漏损特征估计四类任务，比较仿真、实验管网与现场数据上的验证结果。2026 年 6 月，我公开了 **8 张文献附表**（S1–S8）。
 
 - **Sim-to-real transfer**　I led algorithm research for a smart water network project funded by Hong Kong’s Innovation and Technology Fund (ITF) and worked with government, university and industry partners. I pretrained a 1D convolutional neural network (1D-CNN) on hydraulic simulations and fine-tuned it with a small labeled field dataset. Leak detection reached **an F1 score of 0.94** in a high-rise residential field trial.
-- **Sensor fusion**　I compared combinations of pressure, vibration and flow signals using a multimodal convolutional neural network (MCNN). In a separate closed-valve experiment, pressure alone achieved **97.53%** classification accuracy and an F1 score of **0.9851**. Adding flow raised F1 to **0.9924**. I weighed the absolute F1 gain (**+0.0073**) against the cost of installing a flow sensor.
+- **Sensor fusion**　I compared combinations of pressure, vibration and flow signals using a multimodal convolutional neural network (MCNN). In a separate closed-valve experiment, pressure alone achieved **97.53%** classification accuracy and an F1 score of **0.9851**. Adding flow raised F1 to **0.9924**. I considered both detection performance and deployment costs when assessing whether to add a flow sensor.
 - **Leak localization and physics-informed learning**　In a simulated network serving **12 households on 4 floors**, a multitask model identified the floor, household and leak point together in **95.33%** of noise-free test cases. I also assessed how noise affected localization and explored adding hydraulic constraints to neural networks to detect anomalies, locate faults and estimate leak rates.
 - [**Review of water network leak detection methods**](https://chengshu228.github.io/projects/pipes/#review)　As first author, I reviewed **179 peer-reviewed studies** on leak detection, area localization, pinpointing and leak characterization. For each task, I compared results from simulations, test rigs and operating networks. In June 2026, I published **eight supplementary tables** (S1–S8).
 
@@ -590,7 +590,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 
 #### 复旦大学 · Fudan University
 
-**2022.03 – 2023.04**　·　`博士后研究员` / Postdoctoral Researcher
+**2022.03 – 2023.04**　·　`博士后` / Postdoc
 
 `参与人` / Contributor　·　项目类别 / Category　国家级项目 / National research project
 
@@ -758,9 +758,9 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
       <a href="https://scholar.google.com/scholar?q=%22Beyond%20Multimodal%20Fusion%3A%20The%20Cost-Effectiveness%20of%20Single%20Signals%20for%20Leak%20Detection%20in%20High-Rise%20Buildings%22">Google Scholar</a> · <a href="https://search.crossref.org/search/works?q=Beyond%20Multimodal%20Fusion%3A%20The%20Cost-Effectiveness%20of%20Single%20Signals%20for%20Leak%20Detection%20in%20High-Rise%20Buildings">Crossref 检索 / Search Crossref</a>
       <details><summary>研究方法与结果 · Methods and findings</summary>
         <p>在相同阀门状态下，以压力模型为基线，逐一对照其他传感器组合。用分类准确率衡量整体判对比例，用 F1 考察泄漏识别的精确率和召回率。</p>
-        <p>关阀时，单压力模型准确率为 97.53%，F1 为 0.9851。加入流量信号后 F1 提高至 0.9924，绝对增量为 0.0073。这个差值只反映关阀实验。</p>
+        <p>关阀实验中，仅用压力信号时，分类准确率为 97.53%，F1 为 0.9851。加入流量信号后，F1 为 0.9924。</p>
         <p>I used pressure alone as the baseline and compared sensor combinations under the same valve condition. Accuracy measures overall correct classifications, while F1 combines precision and recall for leak detection.</p>
-        <p>With the valve closed, pressure alone yielded 97.53% accuracy and an F1 of 0.9851. Adding flow raised F1 to 0.9924, an absolute gain of 0.0073 in this setting.</p>
+        <p>With the valve closed, pressure alone yielded 97.53% classification accuracy and an F1 score of 0.9851. With both pressure and flow signals, the F1 score was 0.9924.</p>
       </details>
       <details><summary>引用格式 · Cite this paper</summary>
         <p>Cheng, S., Choura, O., &amp; Louati, M. (2026). <em>Beyond multimodal fusion: The cost-effectiveness of single signals for leak detection in high-rise buildings</em> [Manuscript submitted for publication].</p>
