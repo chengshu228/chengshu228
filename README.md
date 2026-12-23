@@ -780,14 +780,14 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
       <code>住宅供水管网 / Residential water networks</code> <code>泄漏监测 / Leak monitoring</code> <code>仿真预训练 / Simulation pretraining</code> <code>现场微调 / Field fine-tuning</code><br>
       Moez Louati, Oussama Choura, <strong>程术</strong>（<strong>Shu Cheng</strong>） and Sen Li<br>
       <em>中国发明专利申请号 / Chinese patent application No. 202610610104.7</em><br>
-      用仿真样本训练检测模型，再以楼宇实测数据校准。香港科技大学于 2026 年 5 月 6 日提交住宅供水管网泄漏检测系统及方法的发明专利申请。<br>
-      The system trains a detector on simulated leaks and calibrates it with building measurements. The Hong Kong University of Science and Technology filed the application on May 6, 2026.<br>
+      用仿真样本训练检测模型，再以楼宇实测数据校准。国家知识产权局于 2026 年 5 月 6 日受理了香港科技大学的这项发明专利申请。<br>
+      The system trains a detector on simulated leaks and calibrates it with building measurements. On May 6, 2026, the China National Intellectual Property Administration accepted the Hong Kong University of Science and Technology’s application for filing.<br>
       <a href="https://patents.google.com/?q=202610610104.7">按申请号检索 / Search by application number</a> · <a href="https://patents.google.com/?q=%22%E7%94%A8%E4%BA%8E%E6%A3%80%E6%B5%8B%E4%BD%8F%E5%AE%85%E6%A5%BC%E4%BE%9B%E6%B0%B4%E7%AE%A1%E7%BD%91%E6%B3%84%E6%BC%8F%E7%9A%84%E7%B3%BB%E7%BB%9F%E5%8F%8A%E6%96%B9%E6%B3%95%22">按中文题名检索 / Search by Chinese title</a>
       <details><summary>研究方法与结果 · Methods and findings</summary>
         <p>用物理仿真生成带标签的运行与泄漏样本，训练基础网络。部署到目标建筑前，再利用现场观测校准网络参数，随后对运行数据进行异常识别。</p>
-        <p>已提交 1 项发明专利申请（202610610104.7），涵盖住宅供水管网泄漏检测系统及其使用方法。申请方案将仿真训练、现场适配与运行监测连接起来。</p>
+        <p>这项发明专利申请（申请号 202610610104.7）已获受理，涵盖住宅楼供水管网泄漏检测系统及其使用方法。</p>
         <p>Physical simulations generate labelled operating and leak scenarios for pretraining. Measurements from the target building then adapt the network before it classifies anomalies in operational data.</p>
-        <p>One invention patent application (202610610104.7) covers the residential leak detection system and its operating method, linking simulation-based training, local adaptation and operational monitoring.</p>
+        <p>Invention patent application No. 202610610104.7 has been accepted for filing. It covers a system and method for detecting leaks in residential water supply networks.</p>
       </details>
       <details><summary>引用格式 · Cite this application</summary>
         <p>Louati, M., Choura, O., Cheng, S., &amp; Li, S. (2026). <em>System and method for detecting leaks in the water supply network of a residential building</em> (Chinese patent application No. 202610610104.7). The Hong Kong University of Science and Technology.</p>
@@ -796,8 +796,8 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
       </details>
     </td>
     <td align="right" valign="top">
-      <code>专利申请</code><br>
-      <code>Patent application</code>
+      <code>申请已受理</code><br>
+      <code>Accepted for filing</code>
     </td>
   </tr>
   <tr>
