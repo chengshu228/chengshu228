@@ -61,27 +61,28 @@ A leak detector pretrained on hydraulic simulations and fine-tuned with a small 
 - [Remote control of a physical G1](https://chengshu228.github.io/en/articles/g1-wave/)
 
 <details>
-<summary>All 19 articles</summary>
+<summary>All 20 articles</summary>
 
-1. [Teleoperation Data Collection with PICO 4 Ultra and Unitree G1](https://chengshu228.github.io/en/articles/pico-g1-teleoperation/)
-2. [An Embodied AI Roadmap for ACT, VLA, WAM and Robot Evaluation](https://chengshu228.github.io/en/articles/embodied-ai-roadmap/)
-3. [How to read robotics papers in English: Three passes and the Feynman technique](https://chengshu228.github.io/en/articles/robotics-paper-reading/)
-4. [A Review of Simulators for Robot Reinforcement Learning](https://chengshu228.github.io/en/articles/robot-rl-simulators/)
-5. [Collecting data for embodied AI at scale](https://chengshu228.github.io/en/articles/embodied-data/)
-6. [Robot hardware basics for a 0.5 kg lift](https://chengshu228.github.io/en/articles/robot-hardware/)
-7. [AI-assisted annotation with X-AnyLabeling and YOLO model training](https://chengshu228.github.io/en/articles/room-annotation/)
-8. [Before a big decision, ask AI to argue against you](https://chengshu228.github.io/en/articles/decision-prompts/)
-9. [Three prompts for paper presentations and codebase walkthroughs](https://chengshu228.github.io/en/articles/research-prompts/)
-10. [Object recognition and segmentation · Why does a stationary basket get 255?](https://chengshu228.github.io/en/articles/object-segmentation/)
-11. [Using RoboTwin to shortlist policies for single-arm litter pickup](https://chengshu228.github.io/en/articles/robotwin/)
-12. [How should an LLM look up two accuracies from the same paper?](https://chengshu228.github.io/en/articles/review-retrieval/)
-13. [How long should a VLA action chunk run in MuJoCo?](https://chengshu228.github.io/en/articles/action-clock/)
-14. [Using an LLM to label ESG topics in job postings](https://chengshu228.github.io/en/articles/esg-labeling/)
-15. [Does 83.3% beat 70% in a RoboTwin evaluation?](https://chengshu228.github.io/en/articles/robotwin-coverage/)
-16. [How can a reception agent avoid greeting the same visitor twice?](https://chengshu228.github.io/en/articles/greeting-agent/)
-17. [How agents make decisions in vision testing and robot grasping](https://chengshu228.github.io/en/articles/agent-loop/)
-18. [Two ways to update robot software](https://chengshu228.github.io/en/articles/robot-updates/)
-19. [How to make a Unitree G1 wave from a remote GPU server](https://chengshu228.github.io/en/articles/g1-wave/)
+1. [Robot Paper List](https://chengshu228.github.io/en/articles/robot-paper-list/)
+2. [Teleoperation Data Collection with PICO 4 Ultra and Unitree G1](https://chengshu228.github.io/en/articles/pico-g1-teleoperation/)
+3. [An Embodied AI Roadmap for ACT, VLA, WAM and Robot Evaluation](https://chengshu228.github.io/en/articles/embodied-ai-roadmap/)
+4. [How to read robotics papers in English: Three passes and the Feynman technique](https://chengshu228.github.io/en/articles/robotics-paper-reading/)
+5. [A Review of Simulators for Robot Reinforcement Learning](https://chengshu228.github.io/en/articles/robot-rl-simulators/)
+6. [Collecting data for embodied AI at scale](https://chengshu228.github.io/en/articles/embodied-data/)
+7. [Robot hardware basics for a 0.5 kg lift](https://chengshu228.github.io/en/articles/robot-hardware/)
+8. [AI-assisted annotation with X-AnyLabeling and YOLO model training](https://chengshu228.github.io/en/articles/room-annotation/)
+9. [Before a big decision, ask AI to argue against you](https://chengshu228.github.io/en/articles/decision-prompts/)
+10. [Three prompts for paper presentations and codebase walkthroughs](https://chengshu228.github.io/en/articles/research-prompts/)
+11. [Object recognition and segmentation · Why does a stationary basket get 255?](https://chengshu228.github.io/en/articles/object-segmentation/)
+12. [Using RoboTwin to shortlist policies for single-arm litter pickup](https://chengshu228.github.io/en/articles/robotwin/)
+13. [How should an LLM look up two accuracies from the same paper?](https://chengshu228.github.io/en/articles/review-retrieval/)
+14. [How long should a VLA action chunk run in MuJoCo?](https://chengshu228.github.io/en/articles/action-clock/)
+15. [Using an LLM to label ESG topics in job postings](https://chengshu228.github.io/en/articles/esg-labeling/)
+16. [Does 83.3% beat 70% in a RoboTwin evaluation?](https://chengshu228.github.io/en/articles/robotwin-coverage/)
+17. [How can a reception agent avoid greeting the same visitor twice?](https://chengshu228.github.io/en/articles/greeting-agent/)
+18. [How agents make decisions in vision testing and robot grasping](https://chengshu228.github.io/en/articles/agent-loop/)
+19. [Two ways to update robot software](https://chengshu228.github.io/en/articles/robot-updates/)
+20. [How to make a Unitree G1 wave from a remote GPU server](https://chengshu228.github.io/en/articles/g1-wave/)
 
 </details>
 

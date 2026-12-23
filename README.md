@@ -61,27 +61,28 @@
 - [从 GPU 服务器向 G1 下发挥手任务](https://chengshu228.github.io/articles/g1-wave/)
 
 <details>
-<summary>全部 19 篇技术文章</summary>
+<summary>全部 20 篇技术文章</summary>
 
-1. [PICO 4 Ultra 与宇树 G1 遥操作数据采集](https://chengshu228.github.io/articles/pico-g1-teleoperation/)
-2. [具身智能学习路线｜ACT、VLA、WAM 与机器人评测](https://chengshu228.github.io/articles/embodied-ai-roadmap/)
-3. [机器人英文论文精读｜三遍阅读、费曼讲解与学术英语](https://chengshu228.github.io/articles/robotics-paper-reading/)
-4. [机器人强化学习仿真平台综述](https://chengshu228.github.io/articles/robot-rl-simulators/)
-5. [具身智能数据采集｜路线、方法与规模化思考](https://chengshu228.github.io/articles/embodied-data/)
-6. [机器人硬件概览｜以机械臂抓取为例](https://chengshu228.github.io/articles/robot-hardware/)
-7. [基于 X-AnyLabeling 的 AI 辅助标注与 YOLO模型训练](https://chengshu228.github.io/articles/room-annotation/)
-8. [重大决策前，先让 AI 唱反调](https://chengshu228.github.io/articles/decision-prompts/)
-9. [论文汇报与代码库解读｜三组可直接复制的提示词](https://chengshu228.github.io/articles/research-prompts/)
-10. [物品识别与分割｜篮子没动，为什么权重也是 255？](https://chengshu228.github.io/articles/object-segmentation/)
-11. [如何用 RoboTwin 为单臂垃圾拾取筛选策略？](https://chengshu228.github.io/articles/robotwin/)
-12. [同一篇论文有两个准确率，大模型该怎么查表？](https://chengshu228.github.io/articles/review-retrieval/)
-13. [在 MuJoCo 里，VLA 的一段动作该跑多久？](https://chengshu228.github.io/articles/action-clock/)
-14. [怎样用大语言模型给招聘文本标注 ESG 议题](https://chengshu228.github.io/articles/esg-labeling/)
-15. [RoboTwin 评测中，83.3% 的成功率一定比 70% 好吗？](https://chengshu228.github.io/articles/robotwin-coverage/)
-16. [迎宾 Agent 如何避免向同一位访客反复问好？](https://chengshu228.github.io/articles/greeting-agent/)
-17. [Agent 如何做决策？从视觉模型评测到机器人抓取](https://chengshu228.github.io/articles/agent-loop/)
-18. [机器人代码库的两种更新方式](https://chengshu228.github.io/articles/robot-updates/)
-19. [用 GPU 服务器远程控制宇树 G1 挥手](https://chengshu228.github.io/articles/g1-wave/)
+1. [Robot Paper List](https://chengshu228.github.io/articles/robot-paper-list/)
+2. [PICO 4 Ultra 与宇树 G1 遥操作数据采集](https://chengshu228.github.io/articles/pico-g1-teleoperation/)
+3. [具身智能学习路线｜ACT、VLA、WAM 与机器人评测](https://chengshu228.github.io/articles/embodied-ai-roadmap/)
+4. [机器人英文论文精读｜三遍阅读、费曼讲解与学术英语](https://chengshu228.github.io/articles/robotics-paper-reading/)
+5. [机器人强化学习仿真平台综述](https://chengshu228.github.io/articles/robot-rl-simulators/)
+6. [具身智能数据采集｜路线、方法与规模化思考](https://chengshu228.github.io/articles/embodied-data/)
+7. [机器人硬件概览｜以机械臂抓取为例](https://chengshu228.github.io/articles/robot-hardware/)
+8. [基于 X-AnyLabeling 的 AI 辅助标注与 YOLO模型训练](https://chengshu228.github.io/articles/room-annotation/)
+9. [重大决策前，先让 AI 唱反调](https://chengshu228.github.io/articles/decision-prompts/)
+10. [论文汇报与代码库解读｜三组可直接复制的提示词](https://chengshu228.github.io/articles/research-prompts/)
+11. [物品识别与分割｜篮子没动，为什么权重也是 255？](https://chengshu228.github.io/articles/object-segmentation/)
+12. [如何用 RoboTwin 为单臂垃圾拾取筛选策略？](https://chengshu228.github.io/articles/robotwin/)
+13. [同一篇论文有两个准确率，大模型该怎么查表？](https://chengshu228.github.io/articles/review-retrieval/)
+14. [在 MuJoCo 里，VLA 的一段动作该跑多久？](https://chengshu228.github.io/articles/action-clock/)
+15. [怎样用大语言模型给招聘文本标注 ESG 议题](https://chengshu228.github.io/articles/esg-labeling/)
+16. [RoboTwin 评测中，83.3% 的成功率一定比 70% 好吗？](https://chengshu228.github.io/articles/robotwin-coverage/)
+17. [迎宾 Agent 如何避免向同一位访客反复问好？](https://chengshu228.github.io/articles/greeting-agent/)
+18. [Agent 如何做决策？从视觉模型评测到机器人抓取](https://chengshu228.github.io/articles/agent-loop/)
+19. [机器人代码库的两种更新方式](https://chengshu228.github.io/articles/robot-updates/)
+20. [用 GPU 服务器远程控制宇树 G1 挥手](https://chengshu228.github.io/articles/g1-wave/)
 
 </details>
 
