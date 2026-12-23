@@ -57,9 +57,12 @@ Earlier, at Southern University of Science and Technology, I fine-tuned FinBERT 
 
 ### [迎宾机器人｜舞蹈与平衡控制](https://chengshu228.github.io/projects/g1/index.html)
 
+`宇树 G1` `动作重定向` `PPO 强化学习` `全身动作跟踪` `重心转移`
+
 用一套策略控制 G1 的 29 个关节，在 MuJoCo 中完成 **41.2 秒六段连跳**，在 **1,152 次主测试**中均保持全程跟踪。
 
 > [**Reception robot · Dance and balance**](https://chengshu228.github.io/projects/g1/index.html)<br>
+> `Unitree G1` `Motion retargeting` `PPO training` `Whole-body tracking` `Weight transfer`<br>
 > In MuJoCo, one policy controlled all 29 G1 joints through a **41.2-second, six-part dance** and maintained tracking throughout **all 1,152 main trials**.
 
 [仿真视频 · Demo](https://chengshu228.github.io/assets/g1-six.mp4) &nbsp; · &nbsp; [跟踪分析示例 · Code](https://github.com/chengshu228/g1-motion-lab)
@@ -68,7 +71,7 @@ Earlier, at Southern University of Science and Technology, I fine-tuned FinBERT 
 <summary>舞段测试与独立真机实验 · Dance trials and hardware waving test</summary>
 
 `中露科技`　·　**研发时期 · 2026.12 – 至今**　·　[项目详情](https://chengshu228.github.io/projects/g1/index.html)<br>
-**算法工程师 · 动作重定向与全身控制** · `Isaac Lab` `PPO` `MuJoCo` `ONNX`
+**算法工程师 · 动作重定向与全身控制**
 
 我正在为我们的迎宾机器人编排舞蹈，用宇树 G1 测试不同舞步之间的衔接。我把单目视频中的人体动作映射到机器人的 **29 个关节**，用强化学习训练跟踪策略，重点解决起舞、转身换步和收势时的平衡问题。
 
@@ -91,7 +94,7 @@ Earlier, at Southern University of Science and Technology, I fine-tuned FinBERT 
 [**GitHub · g1-motion-lab**](https://github.com/chengshu228/g1-motion-lab)　用合成轨迹离线比较全程跟踪误差与动作收尾时的波动。
 
 **Zhonglu** · *Development · Dec 2026 – Present*<br>
-**Algorithm Engineer · Motion retargeting and whole-body control** · `Isaac Lab` `PPO` `MuJoCo` `ONNX`
+**Algorithm Engineer · Motion retargeting and whole-body control**
 
 I’m choreographing dances for our reception robot. I use the Unitree G1 to study balance at the start, between steps and at the end of a routine. In one MuJoCo experiment, a single policy controlled all 29 joints through a [41.2-second six-part dance](https://chengshu228.github.io/assets/g1-six.mp4). This routine has only been tested in simulation. In the [Whip evaluation](https://chengshu228.github.io/assets/whip.mp4) with threefold mid-motion perturbations, the motion ended stably in 62 of 64 trials in Isaac Lab and 56 of 64 in MuJoCo. In a separate [hardware test](https://chengshu228.github.io/articles/g1-wave/), G1 completed 50 consecutive waves using arm control alone. Its built-in controller maintained balance.
 
@@ -103,9 +106,12 @@ I’m choreographing dances for our reception robot. I use the Unitree G1 to stu
 
 ### [查房机器人｜垃圾识别与定位、单臂拾取与投放](https://chengshu228.github.io/projects/arm/index.html)
 
+`垃圾识别与定位` `VLA/WAM 评测` `单臂抓取` `夹爪接触建模` `双相机验证`
+
 我用 RoboTwin 2.0 评测了 **19 个 VLA/WAM 模型**，提出选型和 GPU 配置建议。随后在 MuJoCo 中接入 **π0.5 和 GR00T**，用两路相机核对单臂抓取、移动和投放垃圾的过程。
 
 > [**Room inspection robot · Litter detection and localization, single-arm pickup and disposal**](https://chengshu228.github.io/projects/arm/index.html)<br>
+> `Litter detection and localization` `VLA/WAM evaluation` `Single-arm grasping` `Gripper contact modeling` `Dual-camera validation`<br>
 > I evaluated **19 VLA and WAM models** in RoboTwin 2.0 and recommended policies and GPU configurations. I then integrated **π0.5 and GR00T** in MuJoCo and checked each grasp, transfer and release from two camera views.
 
 [模型评测 · Benchmark](https://chengshu228.github.io/articles/robotwin/) &nbsp; · &nbsp; [评测示例 · Code](https://github.com/chengshu228/robotwin-eval-kit)
@@ -114,7 +120,7 @@ I’m choreographing dances for our reception robot. I use the Unitree G1 to stu
 <summary>选型与仿真验证 · Policy selection and simulation</summary>
 
 `中露科技`　·　**研发时期 · 2026.10 – 至今**<br>
-**算法工程师 · 垃圾识别与定位、模型选型及单臂抓取** · `RoboTwin 2.0` `VLA/WAM` `MuJoCo` `π0.5` `GR00T`
+**算法工程师 · 垃圾识别与定位、模型选型及单臂抓取**
 
 我负责查房机器人的**垃圾识别与定位**，研究如何结合客房图像中的目标位置和清理指令生成单臂抓取动作。
 
@@ -123,7 +129,7 @@ I’m choreographing dances for our reception robot. I use the Unitree G1 to stu
 为了验证单臂能否夹稳垃圾并送到指定位置，我在 MuJoCo 的同一场景中接入 **π0.5 和 GR00T**，对照两路相机画面与物体运动，逐步检查抓取、移动和投放。我交付了仿真代码、场景配置和操作文档。真实客房中的垃圾识别、定位与抓取仍在联调，尚未统计真机拾取成功率。
 
 **Zhonglu** · *Development · Oct 2026 – Present*<br>
-**Algorithm Engineer · Litter detection, localization, policy selection and single-arm grasping** · `RoboTwin 2.0` `VLA/WAM` `MuJoCo` `π0.5` `GR00T`
+**Algorithm Engineer · Litter detection, localization, policy selection and single-arm grasping**
 
 I work on identifying and locating litter in guest-room images and using cleanup instructions to guide a single-arm grasp. I tested **19 VLA and WAM models** on the RoboTwin tasks each supported. I [compared the 12 models with complete runs](https://chengshu228.github.io/articles/robotwin/) under identical conditions and recommended policies and GPU configurations.
 
@@ -131,13 +137,30 @@ To check the actual pickup sequence, I integrated **π0.5 and GR00T** into the s
 
 </details>
 
+<a href="https://chengshu228.github.io/projects/pipes/index.html"><img align="right" width="25%" src="https://raw.githubusercontent.com/chengshu228/chengshu228.github.io/main/assets/scene-5.webp" alt="供水管网泄漏示意图 · Water pipe leak illustration"></a>
+
+### [香港 ITF 智能管道项目｜多模态感知与泄漏诊断](https://chengshu228.github.io/projects/pipes/index.html)
+
+`水力仿真` `多传感器融合` `Sim-to-Real 迁移` `1D-CNN 检漏` `多任务漏点定位`
+
+我用水力仿真数据预训练 1D-CNN，再用少量现场数据微调。模型在高层住宅现场测试中的泄漏检测 **F1 达到 0.94**。
+
+> [**Hong Kong ITF Smart Pipes · Multimodal sensing and leak diagnosis**](https://chengshu228.github.io/projects/pipes/index.html)<br>
+> `Hydraulic simulation` `Sensor fusion` `Sim-to-real transfer` `1D-CNN leak detection` `Multitask leak localization`<br>
+> I pretrained a 1D CNN on hydraulic simulations and fine-tuned it with a small field dataset. It detected leaks in a high-rise residential building with an **F1 score of 0.94**.
+
+[迁移学习 · Transfer learning](https://chengshu228.github.io/papers/transfer/) &nbsp; · &nbsp; [多传感器融合 · Sensor fusion](https://chengshu228.github.io/papers/fusion/)
+
 <a href="https://chengshu228.github.io/projects/vision/index.html"><img align="right" width="25%" src="https://raw.githubusercontent.com/chengshu228/chengshu228.github.io/main/assets/scene-1.webp" alt="访客跟踪示意图 · Visitor tracking illustration"></a>
 
 ### [迎宾机器人｜视觉感知与意图判断](https://chengshu228.github.io/projects/vision/index.html)
 
+`相机标定` `地面投影测距` `人体朝向判断` `停留时间分析` `等候意图判断`
+
 结合访客的距离、朝向和停留时间区分路过与等候，并在**视觉测试台、ROS 2 消息和接收端**逐项核对同一次观测。
 
 > [**Reception robot · Vision and visitor intent**](https://chengshu228.github.io/projects/vision/index.html)<br>
+> `Camera calibration` `Ground-plane ranging` `Body orientation` `Dwell time analysis` `Waiting vs. passing`<br>
 > I used distance, orientation and dwell time to identify waiting visitors, then checked each observation across **the vision test bench, ROS 2 messages and receiving service**.
 
 [访客跟踪与问候 · Greeting logic](https://chengshu228.github.io/articles/greeting-agent/)
@@ -146,14 +169,14 @@ To check the actual pickup sequence, I integrated **π0.5 and GR00T** into the s
 <summary>判定规则与联调 · Decision rules and integration</summary>
 
 `中露科技`　·　**研发时期 · 2026.11 – 至今**<br>
-**算法工程师 · 视觉感知与意图判断** · `OpenCV DNN` `ONNX` `ROS 2`
+**算法工程师 · 视觉感知与意图判断**
 
 我结合相机标定、人体朝向和停留时间，区分路过的行人和等候的访客。远场判定要求访客在 **1.5–2.5 米**范围内连续停留**超过 3 秒**。遇到漏检、跟踪歧义或时间戳异常时，系统重新计时，避免把两个人的停留时间相加。
 
 我还使用 Qwen3-VL 和 SAM 2.1 在图像和视频中定位目标、分割物体并逐帧提取轮廓。联调时，我在**视觉测试台、ROS 2 消息和下游接收端**逐项核对同一条观测，区分识别误差和传输问题。
 
 **Zhonglu** · *Development · Nov 2026 – Present*<br>
-**Algorithm Engineer · Vision and visitor intent** · `OpenCV DNN` `ONNX` `ROS 2`
+**Algorithm Engineer · Vision and visitor intent**
 
 I use calibrated cameras to distinguish guests waiting for help from passersby. The far-field rule checks whether the same person stays **1.5–2.5 meters** from the robot for **more than three seconds**. I also check body orientation and reset the timer when tracking is ambiguous.
 
@@ -163,9 +186,12 @@ I use calibrated cameras to distinguish guests waiting for help from passersby. 
 
 ### [查房机器人｜物品检测](https://chengshu228.github.io/projects/inspect/index.html)
 
+`花洒归位` `洗护用品清点` `几何判定` `ROS 2 服务` `离线回放`
+
 将花洒归位规则封装为 ROS 2 服务，离线回放**人工标注的支架样本**，验证集 **16/16、测试集 15/15** 均判定正确。
 
 > [**Room inspection robot · Object detection**](https://chengshu228.github.io/projects/inspect/index.html)<br>
+> `Shower head placement` `Toiletry counts` `Geometric checks` `ROS 2 service` `Offline replay`<br>
 > I built a ROS 2 service to check shower head placement and correctly classified **16/16 validation and 15/15 test cases** in offline replay using **manual annotations**.
 
 [花洒归位规则 · Placement checks](https://chengshu228.github.io/articles/shower-geometry/)
@@ -174,7 +200,7 @@ I use calibrated cameras to distinguish guests waiting for help from passersby. 
 <summary>样本与验证范围 · Samples and evaluation scope</summary>
 
 `中露科技`　·　**研发时期 · 2026.10 – 至今**<br>
-**算法工程师 · 客房物品识别与归位判断** · `目标检测` `几何判定` `ROS 2`
+**算法工程师 · 客房物品识别与归位判断**
 
 我负责识别客房物品，检查花洒是否归位，并按房型核对洗护用品的数量和摆放位置。
 
@@ -183,7 +209,7 @@ I use calibrated cameras to distinguish guests waiting for help from passersby. 
 我还核查了 **252 张图片中的 630 个洗护用品标注框**。按原始场景划分数据后，花洒归位规则在验证集上判对 **16/16**，在测试集上判对 **15/15**。这项结果仅适用于人工标注下的几何规则，从原始图像到归位判断的端到端准确率尚未验证。
 
 **Zhonglu** · *Development · Oct 2026 – Present*<br>
-**Algorithm Engineer · Object recognition and placement checks** · `Object detection` `Geometric checks` `ROS 2`
+**Algorithm Engineer · Object recognition and placement checks**
 
 I check whether shower heads are back in their holders and whether toiletries are present and correctly placed. I tested the [shower head placement rules](https://chengshu228.github.io/articles/shower-geometry/) offline on 31 manually annotated holder samples. The ROS 2 service returns “unknown” if required points are missing. I audited **630 bounding boxes for toiletries across 252 images**. With manually annotated geometry, the service classified **16/16 validation samples** and **15/15 test samples** correctly. This test covered the geometric rule alone. End-to-end performance on raw images remains unmeasured.
 
@@ -456,7 +482,7 @@ At Yunnan University, I studied econometrics and multivariable analysis. During 
 **AI for Science 与多模态融合的智能泄漏检测**<br>
 *AI for Science and multimodal learning for leak detection*
 
-**关键词 / Keywords**　`高层住宅供水 / High-rise water supply` `泄漏诊断 / Leak diagnosis` `多传感器融合 / Sensor fusion` `多任务学习 / Multitask learning`
+**关键词 / Keywords**　`水力仿真 / Hydraulic simulation` `多传感器融合 / Sensor fusion` `Sim-to-Real 迁移 / Sim-to-real transfer` `1D-CNN 检漏 / 1D-CNN leak detection` `多任务漏点定位 / Multitask leak localization`
 
 - **仿真到现场**　在香港创新及科技基金（ITF）资助的智能管网项目中，我主导算法研究，对接政府、高校和企业。我用水力仿真数据预训练一维卷积神经网络（1D-CNN），再用少量现场标注数据微调。高层住宅现场测试中，泄漏检测 **F1 达到 0.94**。
 - **多模态融合**　我用多模态卷积神经网络（MCNN）比较压力、振动和流量信号的不同组合。在另一组关阀实验中，仅用压力信号时，分类准确率为 **97.53%**，F1 为 **0.9851**。加入流量信号后，F1 升至 **0.9924**。我据此权衡 F1 的绝对增量（**+0.0073**）与加装流量传感器的成本。
