@@ -10,8 +10,11 @@
 </p>
 
 <p align="center">
-  <a href="https://chengshu228.github.io/">个人主页</a> ·
-  <a href="https://chengshu228.github.io/papers/">学术研究</a> ·
+  <a href="https://chengshu228.github.io/projects/"><strong>机器人与工程项目</strong></a> ·
+  <a href="https://chengshu228.github.io/papers/"><strong>学术研究与论文</strong></a>
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/shu-cheng-06986b335/">LinkedIn</a> ·
   <a href="mailto:cheng.shu228@mail.com">邮箱</a>
 </p>

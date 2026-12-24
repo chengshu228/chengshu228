@@ -10,8 +10,11 @@
 </p>
 
 <p align="center">
-  <a href="https://chengshu228.github.io/en/">Portfolio</a> ·
-  <a href="https://chengshu228.github.io/en/papers/">Papers</a> ·
+  <a href="https://chengshu228.github.io/en/projects/"><strong>Robotics &amp; Engineering</strong></a> ·
+  <a href="https://chengshu228.github.io/en/papers/"><strong>Research &amp; Publications</strong></a>
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/shu-cheng-06986b335/">LinkedIn</a> ·
   <a href="mailto:cheng.shu228@mail.com">Email</a>
 </p>
