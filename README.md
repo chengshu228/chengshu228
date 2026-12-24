@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://chengshu228.github.io/projects/"><strong>机器人与工程项目</strong></a> ·
-  <a href="https://chengshu228.github.io/papers/"><strong>学术研究与论文</strong></a>
+  <a href="https://chengshu228.github.io/shucheng/"><strong>机器学习与数据科学 · 求职简介</strong></a> ·
+  <a href="https://chengshu228.github.io/"><strong>机器人研发 · 完整作品集</strong></a>
 </p>
 
 <p align="center">

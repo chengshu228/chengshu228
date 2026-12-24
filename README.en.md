@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://chengshu228.github.io/en/projects/"><strong>Robotics &amp; Engineering</strong></a> ·
-  <a href="https://chengshu228.github.io/en/papers/"><strong>Research &amp; Publications</strong></a>
+  <a href="https://chengshu228.github.io/shucheng/en/"><strong>ML &amp; Data Science</strong></a> ·
+  <a href="https://chengshu228.github.io/en/"><strong>Full Robotics Portfolio</strong></a>
 </p>
 
 <p align="center">
